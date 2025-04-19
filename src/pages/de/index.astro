@@ -1,0 +1,42 @@
+---
+import Container from "@/components/container.astro";
+import Postlist from "@/components/postlist.astro";
+import Layout from "@/layouts/Layout.astro";
+import type { BlogPost } from "@/types";
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+  return [{ params: { lang: 'de' } }];
+}
+
+const posts = await getCollection("blog", ({ id }) => id.startsWith('de/'));
+const latestPosts = posts.sort((a, b) => new Date(b.data.publishDate).valueOf() - new Date(a.data.publishDate).valueOf());
+
+interface Props {
+  posts: { data: BlogPost; slug: string }[];
+}
+
+---
+
+<Layout title="" lang="de">
+  <Container>
+    <main>
+      <div class="grid gap-10 lg:gap-10 md:grid-cols-2">
+        {
+          latestPosts && latestPosts
+            .slice(0, 2)
+            .map((post: { data: BlogPost; slug: string }) => (
+              <Postlist post={post} aspect="landscape" preloadImage={true} />
+            ))
+        }
+      </div>
+      <div class="grid gap-10 mt-10 lg:gap-10 md:grid-cols-2 xl:grid-cols-3">
+        {
+          latestPosts && latestPosts
+            .slice(2)
+            .map((post: { data: BlogPost; slug: string }) => <Postlist post={post} aspect="square" />)
+        }
+      </div>
+    </main>
+  </Container>
+</Layout>

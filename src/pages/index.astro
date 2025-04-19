@@ -1,0 +1,7 @@
+---
+import { getPreferredLocale } from "@/utils/locale";
+
+const preferredLocale = getPreferredLocale(Astro.request.headers.get("accept-language"));
+---
+
+<meta http-equiv="refresh" content={`0; url=/${preferredLocale}`} />

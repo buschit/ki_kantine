@@ -1,0 +1,47 @@
+---
+import { Image } from "astro:assets";
+import { getCollection } from "astro:content";
+import Layout from "@/layouts/Layout.astro";
+import Container from "@/components/container.astro";
+import Authorcard from "@/components/authorcard.astro";
+import Label from "@/components/ui/label.astro";
+import { authors } from "@/data/authors";
+import { categories } from "@/data/category";
+import { getFormattedDate } from "@/utils/all";
+import type { Author, Category } from "@/types";
+
+const author = authors.find((item) => item.slug === "Architektourist") as Author | undefined;
+const category = categories.find(
+  (item) => item.slug === "podcast"
+) as Category | undefined;
+---
+
+<Layout title="Impressum">
+  <Container>
+    <div class="max-w-3xl mx-auto">
+      
+
+      <div class="mt-8 prose prose-lg dark:prose-invert prose-img:rounded-md prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-brand-primary dark:prose-headings:text-white">
+        <h1>Impressum</h1>
+        <div>Inhaltlich verantwortlich gemäß § 6 MDStV: <br><br>
+        </div><div>Alexandra Busch<br>Dipl.-Ing. Architektur | Baufachjournalistin <br><br>
+        </div><div>Magdalenenstr. 3 | 64289 Darmstadt <br><br>
+        </div><div>T 06151.3 65 20 74<br>M 0178.5 64 82 66 <br><br>
+        </div><div>busch(at)kontaktraum.com<br>www.kontaktraum.com <br><br>
+        </div><div></div><div>
+        <strong>Haftungsausschluss</strong> </div><div>Die Inhalte dieser Website werden mit größtmöglicher Sorgfalt erstellt. Wir übernehmen jedoch keine Gewähr für die Aktualität, Richtigkeit, Vollständigkeit oder Qualität der bereitgestellten Informationen. <br><br>
+        </div><div><strong>Externe Links </strong></div><div>Wir haften nicht für den Inhalt, die Verfügbarkeit, die Richtigkeit und die Genauigkeit der verlinkten Seiten. Für den Inhalt der verlinkten Seiten sind ausschließlich deren Betreiber verantwortlich. Bei der erstmaligen Verknüpfung der externen Links haben wir die fremden Inhalte daraufhin überprüft, ob etwaige Rechtsverstöße bestehen. Zu dem Zeitpunkt waren keine Rechtsverstöße ersichtlich. Auf die aktuelle zukünftige Gestaltung, die Inhalte oder die Urheberschaft der externen Links haben wir aber keinerlei Einfluss. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Kenntnis von Rechtsverstößen werden wir derartige externe Links jedoch unverzüglich löschen. <br><br>
+        </div><div>
+        <strong>Urheberrechte</strong> </div><div>Die auf dieser Website veröffentlichten Inhalte unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen unserer schriftlichen Zustimmung. Inhalte und Rechte Dritter sind als solche gekennzeichnet. Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet. <br><br>
+        </div><div>
+        <strong>Datenschutz</strong> </div><div>Die Nutzung dieser Webseite ist in der Regel ohne Angabe personenbezogener Daten möglich. Soweit auf diesen Seiten personenbezogene Daten (beispielsweise Name, Anschrift oder E-Mail-Adressen) erhoben werden, erfolgt dies, soweit möglich, stets auf freiwilliger Basis. Diese Daten werden ohne Ihre ausdrückliche Zustimmung nicht an Dritte weitergegeben. <br><br>
+        </div><div>Sie können die Installation der Cookies durch eine entsprechende Einstellung Ihrer Browser Software verhindern; wir weisen Sie jedoch darauf hin, dass Sie in diesem Fall gegebenenfalls nicht sämtliche Funktionen dieser Website voll umfänglich nutzen können. <br><br>
+        </div><div>Quellverweis: eRecht24 Disclaimer </div><div></div>
+      </div>
+
+      <div class="mt-8">
+        <Authorcard author={author} />
+      </div>
+    </div>
+  </Container>
+</Layout>
