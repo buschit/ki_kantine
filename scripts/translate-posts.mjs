@@ -4,13 +4,18 @@ import { fileURLToPath } from 'url';
 import axios from 'axios';
 import matter from 'gray-matter';
 import yaml from 'js-yaml';
+import dotenv from 'dotenv';
+
+// Load environment variables
+dotenv.config();
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DE_BLOG_DIR = path.join(__dirname, '../src/content/blog/de');
 const EN_BLOG_DIR = path.join(__dirname, '../src/content/blog/en');
-const OLLAMA_API_URL = 'http://localhost:11434/api/generate';
-//const OLLAMA_MODEL = 'llama3.2';
-const OLLAMA_MODEL = 'dorian2b/vera';
+
+// OpenRouter configuration
+const OPENROUTER_API_URL = 'https://openrouter.ai/api/v1/chat/completions';
+const OPENROUTER_MODEL = process.env.OPENROUTER_MODEL || 'mistralai/mistral-small-3.1-24b-instruct:free';
 
 async function getExistingEpisodeNumbers(dir) {
   const files = fs.readdirSync(dir);
@@ -37,15 +42,31 @@ async function translateText(text) {
   for (let i = 0; i < text.length; i += chunkSize) {
     const chunk = text.substring(i, i + chunkSize);
     try {
-      const response = await axios.post(OLLAMA_API_URL, {
-       // prompt: `Return the English translation of the following German text.Do not add any explanations or additional text: ${chunk}.  `,
-       prompt: `Translate the following text from German to English. Do not translate the word Architektourist. Do not add any explanations or additional text: ${chunk}.  `,
-       
-       model: OLLAMA_MODEL,
-        stream: false,
-      });
+      const response = await axios.post(
+        OPENROUTER_API_URL,
+        {
+          model: OPENROUTER_MODEL,
+          messages: [
+            {
+              role: 'system',
+              content: 'You are a professional translator. Translate the following text from German to English. Do not translate the word "Architektourist". Do not add any explanations or additional text.'
+            },
+            {
+              role: 'user',
+              content: chunk
+            }
+          ]
+        },
+        {
+          headers: {
+            'Authorization': `Bearer ${process.env.OPENROUTER_API_KEY}`,
+            'HTTP-Referer': 'https://architektourist.de',
+            'X-Title': 'Architektourist'
+          }
+        }
+      );
 
-      const translatedChunk = response.data.response;
+      const translatedChunk = response.data.choices[0].message.content;
       translatedText += translatedChunk;
     } catch (error) {
       console.error('Error translating text:', error);

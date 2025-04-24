@@ -12,17 +12,30 @@ import type { BlogPost, Author, Category } from "@/types";
 
 interface Props {
     post: { data: BlogPost; slug: string };
+    lang: string;
 }
 
 export async function getStaticPaths() {
-    const posts = await getCollection("blog");
-    return posts.map((post: { slug: string; data: BlogPost }) => ({
-        params: { slug: post.slug },
-        props: { post },
-    }));
+    const dePosts = await getCollection("blog", (post) =>
+        post.slug.startsWith("de/")
+    );
+    const enPosts = await getCollection("blog", (post) =>
+        post.slug.startsWith("en/")
+    );
+
+    return [
+        ...dePosts.map((post) => ({
+            params: { slug: post.slug },
+            props: { post, lang: "de" },
+        })),
+        ...enPosts.map((post) => ({
+            params: { slug: post.slug },
+            props: { post, lang: "en" },
+        })),
+    ];
 }
 
-const { post } = Astro.props as Props;
+const { post, lang } = Astro.props as Props;
 const { Content } = await post.render();
 
 const author = authors.find((item) => item.slug === post.data.author) as
@@ -31,6 +44,40 @@ const author = authors.find((item) => item.slug === post.data.author) as
 const category = categories.find((item) => item.slug === post.data.category) as
     | Category
     | undefined;
+
+// Texte je nach Sprache
+const footerText = {
+    de: {
+        duration: "Dauer",
+        description: `Die KI-Kantine ist ein Projekt von Michael Busch – Entwickler, Unternehmer und neugieriger Kantinenphilosoph.
+
+Hier geht es regelmäßig zur Mittagspause um Künstliche Intelligenz im echten Entwickleralltag – verständlich, praxisnah und mit einer Prise Skepsis.
+
+Neue Folgen erscheinen regelmäßig – meistens genau dann, wenn du dir eh gerade ein Tablett schnappst.
+
+📬 Fragen, Feedback oder eigene KI-Erlebnisse?
+Schreib mir an podcast@ki-kantine.de
+
+Alle Folgen & mehr:
+https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
+        episodeButton: "Zur Episode",
+    },
+    en: {
+        duration: "Duration",
+        description: `The AI Canteen is a project by Michael Busch - developer, entrepreneur, and curious canteen philosopher.
+
+Join us regularly during lunch break for discussions about Artificial Intelligence in real developer life - understandable, practical, and with a pinch of skepticism.
+
+New episodes are released regularly - usually just when you're grabbing a tray.
+
+📬 Questions, feedback, or your own AI experiences?
+Write to me at podcast@ki-kantine.de
+
+All episodes & more:
+https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
+        episodeButton: "Go to Episode",
+    },
+};
 ---
 
 <Layout title={post.data.title}>
@@ -93,23 +140,18 @@ const category = categories.find((item) => item.slug === post.data.category) as
                 {
                     post.data.duration && (
                         <div class="mt-4 flex items-center space-x-2 text-gray-500 dark:text-gray-400">
-                            <span class="font-medium">Dauer:</span>
+                            <span class="font-medium">
+                                {footerText[lang].duration}:
+                            </span>
                             <span>{post.data.duration}</span>
                         </div>
                     )
                 }
                 <div>
                     <hr />
-                    Die KI-Kantine ist ein Projekt von Michael Busch – Entwickler,
-                    Unternehmer und neugieriger Kantinenphilosoph.<br /><br />
-                    Hier geht es regelmäßig zur Mittagspause um Künstliche Intelligenz
-                    im echten Entwickleralltag – verständlich, praxisnah und mit
-                    einer Prise Skepsis.<br /><br /> Neue Folgen erscheinen regelmäßig
-                    – meistens genau dann, wenn du dir eh gerade ein Tablett schnappst.<br
-                    /><br />
-                    📬 Fragen, Feedback oder eigene KI-Erlebnisse?<br /> Schreib
-                    mir an podcast@ki-kantine.de<br /><br /> Alle Folgen & mehr:
-                    https://letscast.fm/sites/die-ki-kantine-ecf77ca9
+                    <div class="whitespace-pre-wrap">
+                        {footerText[lang].description}
+                    </div>
                     <hr />
                 </div>
 
@@ -119,7 +161,7 @@ const category = categories.find((item) => item.slug === post.data.category) as
                         target="_blank"
                         rel="noopener noreferrer"
                         class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-purple-600 rounded-md hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">
-                        Zur Episode
+                        {footerText[lang].episodeButton}
                         <svg
                             class="w-4 h-4 ml-2"
                             fill="none"
