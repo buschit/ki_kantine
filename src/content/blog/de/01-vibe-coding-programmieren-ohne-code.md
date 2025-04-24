@@ -1,12 +1,12 @@
 ---
 title: "Vibe Coding – Programmieren ohne Code?"
 excerpt: "In der heutigen Mittagspause geht’s um ein neues Buzzword aus der KI-Welt: Vibe Coding. Buschi erzählt, was sich dahinter verbirgt – Programmieren nur mit Gefühlen statt mit Code. Klingt absurd? Ein b..."
-description: "Architektourist Podcast: Vibe Coding – Programmieren ohne Code? - Der Podcast für Architektur, Baustoffe und Bausysteme. Experten-Gespräche über künstliche intelligenz, vibe coding, programmieren mit ki, coding ohne code, ki in der softwareentwicklung, cursor ide, entwickler ü40, zukunft der programmierung, arbeiten mit ki, buschi lernt ki, mittagspausen-podcast."
+description: "KI Kantine Podcast: Vibe Coding – Programmieren ohne Code? - Ein Podcast für die Mittagspause, der hilft, bei Themen wie künstliche intelligenz, vibe coding, programmieren mit ki, coding ohne code, ki in der softwareentwicklung, cursor ide, entwickler ü40, zukunft der programmierung, arbeiten mit ki, buschi lernt ki, mittagspausen-podcast am Ball zu bleiben."
 publishDate: "2025-04-09"
 image: "/images/episodes/01-vibe-coding-programmieren-ohne-code.jpg"
 category: "podcast"
-author: "architektourist"
-tags: ["künstliche intelligenz","vibe coding","programmieren mit ki","coding ohne code","ki in der softwareentwicklung","cursor ide","entwickler ü40","zukunft der programmierung","arbeiten mit ki","buschi lernt ki","mittagspausen-podcast","baustoffe podcast","bausysteme podcast","architektur podcast","architektourist","bautechnik podcast","baukultur podcast"]
+author: "michael_busch"
+tags: ["künstliche intelligenz","vibe coding","programmieren mit ki","coding ohne code","ki in der softwareentwicklung","cursor ide","entwickler ü40","zukunft der programmierung","arbeiten mit ki","buschi lernt ki","mittagspausen-podcast"]
 duration: "00:05:29"
 episode: 1
 link: "https://letscast.fm/sites/die-ki-kantine-ecf77ca9/episode/vibe-coding-programmieren-ohne-code"

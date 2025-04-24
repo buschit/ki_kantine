@@ -226,12 +226,12 @@ async function generatePost(item, index, feed) {
   const content = `---
 title: "${escapeYaml(item.title)}"
 excerpt: "${escapeYaml(summary)}..."
-description: "Architektourist Podcast: ${escapeYaml(item.title)} - Der Podcast für Architektur, Baustoffe und Bausysteme. Experten-Gespräche über ${keywords.join(', ')}."
+description: "KI Kantine Podcast: ${escapeYaml(item.title)} - Ein Podcast für die Mittagspause, der hilft, bei Themen wie ${keywords.join(', ')} am Ball zu bleiben."
 publishDate: "${date}"
 image: "${imageUrl}"
 category: "podcast"
-author: "architektourist"
-tags: ${JSON.stringify([...keywords, 'baustoffe podcast', 'bausysteme podcast', 'architektur podcast', 'architektourist', 'bautechnik podcast', 'baukultur podcast'])}
+author: "michael_busch"
+tags: ${JSON.stringify([...keywords])}
 duration: "${item.duration || 'N/A'}"
 episode: ${episodeNumber}
 link: "${item.link}"

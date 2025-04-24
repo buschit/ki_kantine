@@ -7,15 +7,15 @@ export interface Author {
 
 export const authors: Author[] = [
   {
-    name: "Architektourist",
-    slug: "architektourist",
+    name: "KI Kantine",
+    slug: "ki_kantine",
     image: "/images/channel-logo.jpg",
-    bio: "Der Podcast für Architektur, Bautechnik und Baukultur"
+    bio: "Der KI-Podcast für die Mittagspause, der hilft, am Ball zu bleiben. Ohne Hype, aber mit viel echtem Lernwert."
   },
   {
-    name: "Alexandra Busch",
-    slug: "Architektourist",
+    name: "Michael Busch",
+    slug: "michael_busch",
     image: "/images/channel-logo.jpg",
-    bio: "Der Podcast für Architektur, Bautechnik und Baukultur"
+    bio: "Der KI-Podcast für die Mittagspause, der hilft, am Ball zu bleiben. Ohne Hype, aber mit viel echtem Lernwert."
   }
 ];

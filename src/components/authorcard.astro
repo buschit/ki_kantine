@@ -5,37 +5,37 @@ const { author } = Astro.props;
 
 // Ensure we have an author and provide defaults if needed
 const defaultAuthor = {
-  name: "Architektourist",
-  slug: "architektourist",
-  image: "/images/channel-logo.jpg",
-  bio: "Der Podcast für Architektur, Bautechnik und Baukultur"
+    name: "Michael Busch",
+    slug: "ki_kantine",
+    image: "/images/channel-logo.jpg",
+    bio: "Der KI-Podcast für die Mittagspause, der hilft, am Ball zu bleiben. Ohne Hype, aber mit viel echtem Lernwert.",
 };
 
 const currentAuthor = author || defaultAuthor;
 ---
 
 <div
-  class="px-8 py-8 mt-3 text-gray-500 rounded-2xl bg-gray-50 dark:bg-gray-900 dark:text-gray-400">
-  <div class="flex flex-wrap items-start gap-3 sm:flex-nowrap sm:gap-6">
-    <div class="relative flex-shrink-0 mt-1">
-      <img
-        src="/images/channel-logo.jpg"
-        alt={`${currentAuthor.name} Photo`}
-    width="96"
-    height="96"
-    loading="eager"
-    class="object-cover w-24 h-24"
-  />
-</div>
-    <div>
-      <div>
-        <p class="text-lg font-medium text-gray-800 dark:text-gray-300">
-          About {currentAuthor.name}
-        </p>
-      </div>
-      <div class="mt-3">
-        {currentAuthor.bio && <p>{currentAuthor.bio}</p>}
-      </div>
+    class="px-8 py-8 mt-3 text-gray-500 rounded-2xl bg-gray-50 dark:bg-gray-900 dark:text-gray-400">
+    <div class="flex flex-wrap items-start gap-3 sm:flex-nowrap sm:gap-6">
+        <div class="relative flex-shrink-0 mt-1">
+            <img
+                src="/images/channel-logo.jpg"
+                alt={`${currentAuthor.name} Photo`}
+                width="96"
+                height="96"
+                loading="eager"
+                class="object-cover w-24 h-24"
+            />
+        </div>
+        <div>
+            <div>
+                <p class="text-lg font-medium text-gray-800 dark:text-gray-300">
+                    Über {currentAuthor.name}
+                </p>
+            </div>
+            <div class="mt-3">
+                {currentAuthor.bio && <p>{currentAuthor.bio}</p>}
+            </div>
+        </div>
     </div>
-  </div>
 </div>

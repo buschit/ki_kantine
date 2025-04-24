@@ -10,6 +10,6 @@ export const categories: Category[] = [
     title: "Podcast",
     slug: "podcast",
     color: "purple",
-    description: "Architektourist - Der Podcast für Architektur, Bautechnik und Baukultur"
+    description: "KI Katine - Der Podcast für die Mittagspause"
   }
 ];

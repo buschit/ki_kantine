@@ -11,111 +11,135 @@ import { getFormattedDate } from "@/utils/all";
 import type { BlogPost, Author, Category } from "@/types";
 
 interface Props {
-  post: { data: BlogPost; slug: string };
+    post: { data: BlogPost; slug: string };
 }
 
 export async function getStaticPaths() {
-  const posts = await getCollection("blog");
-  return posts.map((post: { slug: string; data: BlogPost }) => ({
-    params: { slug: post.slug },
-    props: { post },
-  }));
+    const posts = await getCollection("blog");
+    return posts.map((post: { slug: string; data: BlogPost }) => ({
+        params: { slug: post.slug },
+        props: { post },
+    }));
 }
 
 const { post } = Astro.props as Props;
 const { Content } = await post.render();
 
-const author = authors.find((item) => item.slug === post.data.author) as Author | undefined;
-const category = categories.find(
-  (item) => item.slug === post.data.category
-) as Category | undefined;
+const author = authors.find((item) => item.slug === post.data.author) as
+    | Author
+    | undefined;
+const category = categories.find((item) => item.slug === post.data.category) as
+    | Category
+    | undefined;
 ---
 
 <Layout title={post.data.title}>
-  <Container>
-    <div class="max-w-3xl mx-auto">
-      <div class="text-center">
-        <Label color={category?.color || "purple"}>{category?.title || "Podcast"}</Label>
+    <Container>
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center">
+                <Label color={category?.color || "purple"}
+                    >{category?.title || "Podcast"}</Label
+                >
 
-        <h1 class="mt-2 text-3xl font-bold tracking-tight text-center text-brand-primary dark:text-white md:text-4xl">
-          {post.data.title}
-        </h1>
+                <h1
+                    class="mt-2 text-3xl font-bold tracking-tight text-center text-brand-primary dark:text-white md:text-4xl">
+                    {post.data.title}
+                </h1>
 
-        <div class="mt-3 flex justify-center items-center space-x-3 text-gray-500 dark:text-gray-400">
-          <div class="flex items-center gap-3">
-            <div class="relative flex-shrink-0 w-5 h-5">
-              {
-                author?.image && (
-                  <img
-                    src={author.image}
-                    alt="Author"
-                    width={20}
-                    height={20}
-                    loading="lazy"
-                    class="rounded-full"
-                  />
-                )
-              }
+                <div
+                    class="mt-3 flex justify-center items-center space-x-3 text-gray-500 dark:text-gray-400">
+                    <div class="flex items-center gap-3">
+                        <div class="relative flex-shrink-0 w-5 h-5">
+                            {
+                                author?.image && (
+                                    <img
+                                        src={author.image}
+                                        alt="Author"
+                                        width={20}
+                                        height={20}
+                                        loading="lazy"
+                                        class="rounded-full"
+                                    />
+                                )
+                            }
+                        </div>
+                        <span class="text-sm">{author?.name}</span>
+                    </div>
+                    <span class="text-xs text-gray-300 dark:text-gray-600">
+                        &bull;</span
+                    >
+                    <time class="text-sm" datetime={post.data.publishDate}>
+                        {getFormattedDate(post.data.publishDate)}
+                    </time>
+                </div>
             </div>
-            <span class="text-sm">{author?.name}</span>
-          </div>
-          <span class="text-xs text-gray-300 dark:text-gray-600"> &bull;</span>
-          <time class="text-sm" datetime={post.data.publishDate}>
-            {getFormattedDate(post.data.publishDate)}
-          </time>
+
+            {
+                post.data.image && (
+                    <div class="mt-8 aspect-square">
+                        <img
+                            src={post.data.image}
+                            alt="Featured Image"
+                            loading="eager"
+                            class="w-full h-full object-cover rounded-md"
+                        />
+                    </div>
+                )
+            }
+
+            <div
+                class="mt-8 prose prose-lg dark:prose-invert prose-img:rounded-md prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-brand-primary dark:prose-headings:text-white">
+                <Content />
+                {
+                    post.data.duration && (
+                        <div class="mt-4 flex items-center space-x-2 text-gray-500 dark:text-gray-400">
+                            <span class="font-medium">Dauer:</span>
+                            <span>{post.data.duration}</span>
+                        </div>
+                    )
+                }
+                <div>
+                    <hr />
+                    Die KI-Kantine ist ein Projekt von Michael Busch – Entwickler,
+                    Unternehmer und neugieriger Kantinenphilosoph.<br /><br />
+                    Hier geht es regelmäßig zur Mittagspause um Künstliche Intelligenz
+                    im echten Entwickleralltag – verständlich, praxisnah und mit
+                    einer Prise Skepsis.<br /><br /> Neue Folgen erscheinen regelmäßig
+                    – meistens genau dann, wenn du dir eh gerade ein Tablett schnappst.<br
+                    /><br />
+                    📬 Fragen, Feedback oder eigene KI-Erlebnisse?<br /> Schreib
+                    mir an podcast@ki-kantine.de<br /><br /> Alle Folgen & mehr:
+                    https://letscast.fm/sites/die-ki-kantine-ecf77ca9
+                    <hr />
+                </div>
+
+                <div class="mt-4">
+                    <a
+                        href={post.data.link || "#"}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-purple-600 rounded-md hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">
+                        Zur Episode
+                        <svg
+                            class="w-4 h-4 ml-2"
+                            fill="none"
+                            stroke="currentColor"
+                            viewBox="0 0 24 24"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+                            ></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <div class="mt-8">
+                <Authorcard author={author} />
+            </div>
         </div>
-      </div>
-
-      {
-        post.data.image && (
-          <div class="mt-8 aspect-square">
-            <img
-              src={post.data.image}
-              alt="Featured Image"
-              loading="eager"
-              class="w-full h-full object-cover rounded-md"
-            />
-          </div>
-        )
-      }
-
-      <div class="mt-8 prose prose-lg dark:prose-invert prose-img:rounded-md prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-brand-primary dark:prose-headings:text-white">
-        <Content />
-
-        {post.data.duration && (
-          <div class="mt-4 flex items-center space-x-2 text-gray-500 dark:text-gray-400">
-            <span class="font-medium">Dauer:</span>
-            <span>{post.data.duration}</span>
-          </div>
-        )}
-
-        <div class="mt-4">
-<a
-  href={post.data.link || "#"}
-  target="_blank"
-  rel="noopener noreferrer"
-  class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-purple-600 rounded-md hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500">
-  Zur Episode
-  <svg
-              class="w-4 h-4 ml-2"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-              xmlns="http://www.w3.org/2000/svg">
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-              />
-            </svg>
-          </a>
-        </div>
-      </div>
-
-      <div class="mt-8">
-        <Authorcard author={author} />
-      </div>
-    </div>
-  </Container>
+    </Container>
 </Layout>
