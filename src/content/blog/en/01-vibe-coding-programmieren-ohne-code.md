@@ -1,15 +1,16 @@
 ---
-title: Vibe Coding – Programming without code?
-excerpt: >-
-  During today's lunch break, the topic is a new buzzword from the world of AI:
-  Vibe Coding. Buschi explains what it entails – programming only with feelings
-  instead of code. Sounds absurd? A...
-description: >-
+title: |
+  Vibe Coding – Programming without code?
+excerpt: >
+  In today's lunch break, a new buzzword from the AI world is on the table: Vibe
+  Coding. Buschi explains what it's about – programming only with feelings
+  instead of code. Sounds absurd? A b...
+description: >
   KI Kantine Podcast: Vibe Coding – Programming without Code? - A podcast for
-  lunch breaks that helps with topics like artificial intelligence, vibe coding,
-  programming with AI, coding without code, AI in software development, cursor
-  IDE, developers over 40, the future of programming, working with AI, Buschi
-  learns AI, staying on top of lunch break podcasts.
+  your lunch break, helping you stay on top of topics like artificial
+  intelligence, vibe coding, programming with AI, code-free coding, AI in
+  software development, Cursor IDE, developers over 40, the future of
+  programming, working with AI, Buschi learns AI, and midday-pause podcasts.
 publishDate: '2025-04-09'
 image: /images/episodes/01-vibe-coding-programmieren-ohne-code.jpg
 category: podcast
@@ -31,8 +32,8 @@ episode: 1
 link: >-
   https://letscast.fm/sites/die-ki-kantine-ecf77ca9/episode/vibe-coding-programmieren-ohne-code
 ---
-In today's lunch break, the topic is a new buzzword from the world of AI: _Vibe Coding_. Buschi explains what it entails – programming only with feelings instead of code. Sounds absurd? Maybe a little. But the term comes from no less than a former OpenAI developer.
+In today's lunch break, we're discussing a new buzzword from the AI world: _Vibe Coding_. Buschi explains what it's all about – programming with feelings instead of code. Sounds absurd? Perhaps a little. But the term comes from none other than a former OpenAI developer.
 
-Buschi talks about his own skepticism about whether this new paradigm might not be suitable for every developer – and tells a story about a no-code colleague who built a SaaS overnight with just a cursor and a prompt… and then reality caught up with him.
+Buschi talks about his own skepticism, why this new paradigm might not be suitable for every developer – and tells a story of a no-code colleague who built a SaaS overnight using cursor and prompts... and then was brought back down to earth by reality.
 
-A story between wonder, chuckles, and a lot of "But…"
+An episode filled with amazement, amusement, and a whole lot of "Yes, but...".

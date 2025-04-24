@@ -1,15 +1,16 @@
 ---
-title: If the AI really researches – Deep Research explained
-excerpt: >-
+title: |
+  If the AI really researches – Deep Research explained
+excerpt: >
   During today's lunch break, Buschi takes us into the world of "Deep Research."
-  What exactly happens when a AI not only reacts to questions but also
-  beforehand considers how it can respond...
-description: >-
-  KI Kantine Podcast: When AI really researches – Deep Research explained – A
-  podcast for lunch breaks that helps with topics like #kikantine #deepresearch
-  #ki #künstlicheintelligenz #chatgpt #perplexity #promptengineering #reasoning
-  #kiimalltag #kiverstehen #arbeitenmitki #ü40entwickler #codingmitki to stay on
-  top of.
+  What exactly happens when an AI doesn't just respond to questions, but first
+  considers how it should even answer...
+description: >
+  KI Kantine Podcast: When the AI Really Researches – Deep Research Explained -
+  A podcast for your lunch break, helping you stay on top of topics like
+  #kikantine #deepresearch #ki #artificialintelligence #chatgpt #perplexity
+  #promptengineering #reasoning #kiimalltag #kiverstehen #arbeitenmitki
+  #ü40entwickler #codingmitki
 publishDate: '2025-04-24'
 image: >-
   /images/episodes/04-wenn-die-ki-wirklich-recherchiert-deep-research-erklaert.jpg
@@ -25,4 +26,4 @@ episode: 4
 link: >-
   https://letscast.fm/sites/die-ki-kantine-ecf77ca9/episode/wenn-die-ki-wirklich-recherchiert-deep-research-erklaert
 ---
-During today's lunch break, Buschi takes us into the world of "Deep Research." What happens when a AI not only reacts to questions but also beforehand considers how it should respond? How do research plans function, and what tools offer this capability – and where are the boundaries? With concrete examples and practical tips, Buschi shows why Deep Research is particularly exciting for developers and knowledge workers. And as always, the question remains: What does it actually do for our everyday lives?
+In today's lunch break, Buschi takes us into the world of "Deep Research". What exactly happens when an AI doesn't just react to questions, but first considers _how_ it should answer them? How do research plans work, which tools already offer this – and where are the limitations? With concrete examples and practical tips, Buschi shows why Deep Research is so exciting for developers and knowledge workers. And as always, the question remains: What does this actually do to our daily lives?

@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://stablo-astro.web3templates.com/sitemap-index.xml
