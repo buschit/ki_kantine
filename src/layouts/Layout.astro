@@ -5,45 +5,44 @@ import Navbar from "@/components/navbar.astro";
 import { SEO } from "astro-seo";
 
 export interface Props {
-  title?: string;
-  desc?: string;
-  lang?: string;
+    title?: string;
+    desc?: string;
+    lang?: string;
 }
 
 const canonicalURL = new URL(Astro.url.pathname, Astro.site).toString();
 
 const { title, desc, lang = "de" } = Astro.props;
 
-
 const makeTitle = title
-  ? title + " | " + "Architektourist"
-  : "Architektourist — Entdecke die Welt der Architektur, Bautechnik und Baukultur";
+    ? title + " | " + "Ki Kantine "
+    : "KI Kantine â€“ Dein Podcast Ã¼ber KÃ¼nstliche Intelligenz fÃ¼r Entwickler und Unternehmer";
 ---
 
-<!DOCTYPE html>
+<!doctype html>
 <html lang={lang}>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width" />
-    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
-    <meta name="generator" content={Astro.generator} />
-    <SEO
-      title={makeTitle}
-      description={desc ||
-        "Architektourist - Der Podcast für Architektur, Bautechnik und Baukultur - von und mit Alexandra Busch."}
-      canonical={canonicalURL}
-    />
-  </head>
-  <body>
-    <Navbar />
-    <slot />
-    <Footer />
-    <style is:global>
-      /* Improve Page speed */
-      /* https://css-tricks.com/almanac/properties/c/content-visibility/ */
-      img {
-        content-visibility: auto;
-      }
-    </style>
-  </body>
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width" />
+        <link rel="icon" type="image/x-icon" href="/ki_kantine_logo.ico" />
+        <meta name="generator" content={Astro.generator} />
+        <SEO
+            title={makeTitle}
+            description={desc ||
+                "In der KI Kantine erklärt Buschi Künstliche Intelligenz alltagstauglich: für Entwickler, Unternehmer und alle, die smart mit KI arbeiten wollen."}
+            canonical={canonicalURL}
+        />
+    </head>
+    <body>
+        <Navbar />
+        <slot />
+        <Footer />
+        <style is:global>
+            /* Improve Page speed */
+            /* https://css-tricks.com/almanac/properties/c/content-visibility/ */
+            img {
+                content-visibility: auto;
+            }
+        </style>
+    </body>
 </html>

@@ -17,6 +17,7 @@ export interface BlogPost {
   category: string;
   image?: string;
   excerpt?: string;
+  description?: string;
   duration?: string;
 }
 

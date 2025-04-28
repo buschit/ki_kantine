@@ -6,37 +6,69 @@ import type { BlogPost } from "@/types";
 import { getCollection } from "astro:content";
 
 export async function getStaticPaths() {
-  return [{ params: { lang: 'en' } }];
+    return [{ params: { lang: "en" } }];
 }
 
-const posts = await getCollection("blog", ({ id }) => id.startsWith('en/'));
-const latestPosts = posts.sort((a, b) => new Date(b.data.publishDate).valueOf() - new Date(a.data.publishDate).valueOf());
+const posts = await getCollection("blog", ({ id }) => id.startsWith("en/"));
+const latestPosts = posts.sort(
+    (a, b) =>
+        new Date(b.data.publishDate).valueOf() -
+        new Date(a.data.publishDate).valueOf()
+);
 
 interface Props {
-  posts: { data: BlogPost; slug: string }[];
+    posts: { data: BlogPost; slug: string }[];
 }
-
 ---
 
-<Layout title="" lang="en">
-  <Container>
-    <main>
-      <div class="grid gap-10 lg:gap-10 md:grid-cols-2">
-        {
-          latestPosts && latestPosts
-            .slice(0, 2)
-            .map((post: { data: BlogPost; slug: string }) => (
-              <Postlist post={post} aspect="landscape" preloadImage={true} />
-            ))
-        }
-      </div>
-      <div class="grid gap-10 mt-10 lg:gap-10 md:grid-cols-2 xl:grid-cols-3">
-        {
-          latestPosts && latestPosts
-            .slice(2)
-            .map((post: { data: BlogPost; slug: string }) => <Postlist post={post} aspect="square" />)
-        }
-      </div>
-    </main>
-  </Container>
+<Layout
+    title="The podcast for everyone who finally wants to understand Artificial Intelligence in a practical way"
+    lang="en">
+    <Container>
+        <main>
+            <h1
+                class="mt-2 mb-3 text-3xl font-bold tracking-tight text-brand-primary dark:text-white md:text-4xl">
+                Welcome to the AI Canteen – the podcast for everyone who finally
+                wants to understand Artificial Intelligence in a practical way.
+            </h1>
+
+            <p class="mb-3">
+                Here you'll learn how AI is changing our everyday lives as
+                developers, entrepreneurs, and knowledge workers –
+                understandable, down-to-earth, and without unnecessary hype.
+            </p>
+
+            <p class="mb-3">
+                In short lunch break episodes, Buschi explains current AI
+                trends, new tools, and real application ideas. Whether it's Deep
+                Research, AI agents, or Vibe Coding – here you'll learn what's
+                really important.
+            </p>
+            <div class="grid gap-10 lg:gap-10 md:grid-cols-2">
+                {
+                    latestPosts &&
+                        latestPosts
+                            .slice(0, 2)
+                            .map((post: { data: BlogPost; slug: string }) => (
+                                <Postlist
+                                    post={post}
+                                    aspect="landscape"
+                                    preloadImage={true}
+                                />
+                            ))
+                }
+            </div>
+            <div
+                class="grid gap-10 mt-10 lg:gap-10 md:grid-cols-2 xl:grid-cols-3">
+                {
+                    latestPosts &&
+                        latestPosts
+                            .slice(2)
+                            .map((post: { data: BlogPost; slug: string }) => (
+                                <Postlist post={post} aspect="square" />
+                            ))
+                }
+            </div>
+        </main>
+    </Container>
 </Layout>
