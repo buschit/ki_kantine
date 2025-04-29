@@ -4,12 +4,17 @@ import { ThemeSwitch } from "astro-color-scheme";
 ---
 
 <ThemeSwitch strategy="select" defaultTheme="dark">
-  <div class="inline-flex items-center">
-    <Icon class="w-4 h-4 mr-2" name="heroicons:sun" />
-    <select name="themeSwitch" id="themeSwitch">
-      <option value="system">System</option>
-      <option value="dark">Dark</option>
-      <option value="light">Light</option>
-    </select>
-  </div>
+    <div class="inline-flex items-center">
+        <Icon class="w-4 h-4 mr-2" name="heroicons:sun" aria-hidden="true" />
+        <label for="themeSwitch" class="sr-only"> Theme auswählen </label>
+        <select
+            name="themeSwitch"
+            id="themeSwitch"
+            class="text-gray-600 dark:text-gray-300 bg-transparent border-0 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 rounded"
+            aria-label="Theme auswählen">
+            <option value="system">System</option>
+            <option value="dark">Dark</option>
+            <option value="light">Light</option>
+        </select>
+    </div>
 </ThemeSwitch>

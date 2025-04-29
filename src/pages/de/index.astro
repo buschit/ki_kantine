@@ -24,53 +24,68 @@ interface Props {
 <Layout
     title="KI Kantine – Der Podcast, der Entwicklern Künstliche Intelligenz näher bringt"
     lang="de">
+    <a
+        href="#main-content"
+        class="sr-only focus:not-sr-only focus:absolute focus:p-4">
+        Zum Hauptinhalt springen
+    </a>
     <Container>
-        <main>
-            <div class="mb-10">
+        <main id="main-content" aria-label="Hauptinhalt">
+            <div class="mb-10" role="region" aria-label="Einführung">
                 <h1
                     class="mt-2 mb-3 text-3xl font-bold tracking-tight text-brand-primary dark:text-white md:text-4xl">
                     Willkommen in der KI Kantine – dem Podcast für alle, die
                     Künstliche Intelligenz endlich praxisnah verstehen wollen.
                 </h1>
 
-                <p class="mb-3">
+                <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
                     Hier erfährst du, wie KI unseren Alltag als Entwickler,
                     Unternehmer und Wissensarbeiter verändert – verständlich,
                     bodenständig und ohne unnötigen Hype.
                 </p>
 
-                <p class="mb-3">
+                <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
                     In kurzen Mittagspausen-Episoden erklärt Buschi aktuelle
                     KI-Trends, neue Tools und echte Anwendungsideen. Egal ob
-                    Deep Research, AI-Agenten oder Vibe Coding – hier lernst du,
-                    was wirklich wichtig ist.
+                    <span lang="en">Deep Research</span>, AI-Agenten oder
+                    <span lang="en">Vibe Coding</span> – hier lernst du, was wirklich
+                    wichtig ist.
                 </p>
             </div>
-            <div class="grid gap-10 lg:gap-10 md:grid-cols-2">
+
+            <section
+                aria-label="Neueste Episoden"
+                class="grid gap-10 lg:gap-10 md:grid-cols-2">
                 {
                     latestPosts &&
                         latestPosts
                             .slice(0, 2)
                             .map((post: { data: BlogPost; slug: string }) => (
-                                <Postlist
-                                    post={post}
-                                    aspect="landscape"
-                                    preloadImage={true}
-                                />
+                                <article aria-labelledby={`title-${post.slug}`}>
+                                    <Postlist
+                                        post={post}
+                                        aspect="landscape"
+                                        preloadImage={true}
+                                    />
+                                </article>
                             ))
                 }
-            </div>
-            <div
+            </section>
+
+            <section
+                aria-label="Weitere Episoden"
                 class="grid gap-10 mt-10 lg:gap-10 md:grid-cols-2 xl:grid-cols-3">
                 {
                     latestPosts &&
                         latestPosts
                             .slice(2)
                             .map((post: { data: BlogPost; slug: string }) => (
-                                <Postlist post={post} aspect="square" />
+                                <article aria-labelledby={`title-${post.slug}`}>
+                                    <Postlist post={post} aspect="square" />
+                                </article>
                             ))
                 }
-            </div>
+            </section>
         </main>
     </Container>
 </Layout>

@@ -1,13 +1,24 @@
 ---
-const { align = "center" } = Astro.props;
+const {
+    align = "center",
+    titleId = "page-title",
+    descId = "page-description",
+} = Astro.props;
 ---
 
-<div class:list={[align === "center" && "text-center"]}>
-  <h1
-    class="text-3xl font-semibold tracking-tight text-center lg:leading-snug text-brand-primary lg:text-4xl dark:text-white">
-    <slot name="title">Title</slot>
-  </h1>
-  <p class="text-lg mt-3 text-gray-600 dark:text-gray-400">
-    <slot name="desc">Some description goes here</slot>
-  </p>
+<div
+    class:list={[align === "center" && "text-center"]}
+    role="region"
+    aria-labelledby={titleId}>
+    <h1
+        id={titleId}
+        class="text-3xl font-semibold tracking-tight text-center lg:leading-snug text-brand-primary lg:text-4xl dark:text-white">
+        <slot name="title">Title</slot>
+    </h1>
+    <p
+        id={descId}
+        class="text-lg mt-3 text-gray-600 dark:text-gray-400"
+        aria-describedby={titleId}>
+        <slot name="desc">Some description goes here</slot>
+    </p>
 </div>

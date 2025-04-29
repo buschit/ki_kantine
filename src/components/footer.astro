@@ -4,53 +4,68 @@ import Themeswitch from "./themeswitch.astro";
 ---
 
 <Container class="mt-10 border-t border-gray-100 dark:border-gray-800">
-  <footer class="flex flex-col items-center">
-    <div class="text-sm text-center">
-      Copyright © {new Date().getFullYear()} Stablo. All rights reserved.
-    </div>
-    <div
-      class="flex justify-center gap-1 mt-1 text-sm text-center text-gray-500 dark:text-gray-600">
-      <span>
-        Made by{" "}
-        <a
-          href="https://web3templates.com/?ref=stablo-astro"
-          rel="noopener"
-          target="_blank">
-          Web3Templates
-        </a>
-        <!--
+    <footer class="flex flex-col items-center" role="contentinfo">
+        <div class="text-sm text-center text-gray-600 dark:text-gray-300">
+            Copyright © {new Date().getFullYear()} Stablo. All rights reserved.
+        </div>
+        <div
+            class="flex justify-center gap-1 mt-1 text-sm text-center text-gray-600 dark:text-gray-300"
+            role="contentinfo"
+            aria-label="Credits">
+            <span>
+                Made by{" "}
+                <a
+                    href="https://web3templates.com/?ref=stablo-astro"
+                    rel="noopener"
+                    target="_blank"
+                    class="hover:text-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 rounded"
+                    aria-label="Web3Templates (öffnet in neuem Tab)">
+                    Web3Templates
+                </a>
+                <!--
     Can we ask you a favor 🙏
     Please keep this backlink on your website if possible.
     or Purchase a commercial license from https://web3templates.com
   -->
-      </span>
-      <span>&middot;</span>
-      <span>
-        <a
-          href="https://github.com/web3templates/stablo-astro"
-          rel="noopener"
-          target="_blank">
-          Github
-        </a>
-      </span>
-    </div>
-    <div class="flex items-center justify-between mt-2">
-      <Themeswitch />
-    </div>
-    <div class="mt-4 flex items-center space-x-3 text-gray-500 dark:text-gray-400">
-      <div class="flex items-center gap-3">
-        <div class="relative flex-shrink-0 w-5 h-5">
-          <img
-            src="/images/channel-logo.jpg"
-            alt="Author"
-            width={20}
-            height={20}
-            loading="lazy"
-            class="rounded-full"
-          />
+            </span>
+            <span aria-hidden="true">&middot;</span>
+            <span>
+                <a
+                    href="https://github.com/web3templates/stablo-astro"
+                    rel="noopener"
+                    target="_blank"
+                    class="hover:text-blue-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2 rounded"
+                    aria-label="GitHub Repository (öffnet in neuem Tab)">
+                    Github
+                </a>
+            </span>
         </div>
-        <span class="text-sm">Architektourist</span>
-      </div>
-    </div>
-  </footer>
+        <div
+            class="flex items-center justify-between mt-2"
+            role="complementary"
+            aria-label="Theme Einstellungen">
+            <Themeswitch />
+        </div>
+        <div
+            class="mt-4 flex items-center space-x-3 text-gray-600 dark:text-gray-300"
+            role="contentinfo"
+            aria-label="Autor Information">
+            <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0 w-5 h-5">
+                    <img
+                        src="/images/channel-logo.jpg"
+                        alt="Profilbild von Architektourist"
+                        width={20}
+                        height={20}
+                        loading="lazy"
+                        class="rounded-full"
+                    />
+                </div>
+                <span class="text-sm">
+                    <span class="sr-only">Autor: </span>
+                    Architektourist
+                </span>
+            </div>
+        </div>
+    </footer>
 </Container>
