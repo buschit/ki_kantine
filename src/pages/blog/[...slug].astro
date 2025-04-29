@@ -45,6 +45,33 @@ const category = categories.find((item) => item.slug === post.data.category) as
     | Category
     | undefined;
 
+const episodeSchema = {
+    "@context": "https://schema.org",
+    "@type": "PodcastEpisode",
+    name: post.data.title,
+    description: post.data.excerpt,
+    datePublished: post.data.publishDate,
+    duration: post.data.duration,
+    url: `https://ki-kantine.de/blog/${post.slug}`,
+    image: post.data.image,
+    inLanguage: lang === "de" ? "de-DE" : "en-US",
+    author: {
+        "@type": "Person",
+        name: author?.name,
+        image: author?.image,
+    },
+    isPartOf: {
+        "@type": "PodcastSeries",
+        name: "KI Kantine",
+        url: "https://ki-kantine.de",
+    },
+    partOfSeries: {
+        "@type": "PodcastSeries",
+        name: "KI Kantine",
+        url: "https://ki-kantine.de",
+    },
+};
+
 // Texte je nach Sprache
 const footerText = {
     de: {
@@ -81,6 +108,11 @@ https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
 ---
 
 <Layout title={post.data.title} desc={post.data.excerpt}>
+    <script
+        type="application/ld+json"
+        set:html={JSON.stringify(episodeSchema)}
+    />
+
     <a
         href="#main-content"
         class="sr-only focus:not-sr-only focus:absolute focus:p-4">
