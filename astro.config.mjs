@@ -26,8 +26,9 @@ export default defineConfig({
     },
   },
   redirects: {
-    '/': '/de',
-    '/index': '/de',
-    '/index.html': '/de'
+    '/': {
+      status: 301,
+      destination: '/de'
+    }
   },
 });
