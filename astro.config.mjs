@@ -11,7 +11,7 @@ import rehypePluginImageNativeLazyLoading from 'rehype-plugin-image-native-lazy-
 import { remarkReadingTime } from "./src/utils/all";
 
 export default defineConfig({
-  site: "https://architektourist.vercel.app",
+  site: "https://ki-kantine.de",
   markdown: {
     remarkPlugins: [remarkReadingTime],
     rehypePlugins: [rehypePluginImageNativeLazyLoading],
@@ -24,5 +24,10 @@ export default defineConfig({
         "@": path.resolve("./src"),
       },
     },
+  },
+  redirects: {
+    '/': '/de',
+    '/index': '/de',
+    '/index.html': '/de'
   },
 });
