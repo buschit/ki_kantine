@@ -1,73 +1,186 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:xhtml="http://www.w3.org/1999/xhtml"
+    xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+    xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
     <loc>https://ki-kantine.de</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ki-kantine.de/de"/>
   </url>
   <url>
-    <loc>https://ki-kantine.de/blog</loc>
+    <loc>https://ki-kantine.de/de</loc>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ki-kantine.de/de"/>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ki-kantine.de/de"/>
   </url>
   <url>
     <loc>https://ki-kantine.de/blog/de/00-buschi-lernt-ki-die-ki-kantine-oeffnet</loc>
-    <lastmod>2025-04-02</lastmod>
+    <lastmod>2025-04-02T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/blog/de/00-buschi-lernt-ki-die-ki-kantine-oeffnet"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/00-buschi-lernt-ki-die-ki-kantine-oeffnet.jpg</image:loc>
+      <image:title>🎙 Buschi lernt KI – Die KI-Kantine öffnet!</image:title>
+      <image:caption>Mahlzeit! 🍽️ Ich mache jetzt also einen Podcast – aber warum eigentlich? Ganz einfach: Weil sich für uns Entwickler gerade alles verändert. Früher haben wir mit Google und Stack Overflow gearbeitet,...</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://ki-kantine.de/blog/de/01-vibe-coding-programmieren-ohne-code</loc>
-    <lastmod>2025-04-09</lastmod>
+    <lastmod>2025-04-09T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/blog/de/01-vibe-coding-programmieren-ohne-code"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/01-vibe-coding-programmieren-ohne-code.jpg</image:loc>
+      <image:title>Vibe Coding – Programmieren ohne Code?</image:title>
+      <image:caption>In der heutigen Mittagspause geht’s um ein neues Buzzword aus der KI-Welt: Vibe Coding. Buschi erzählt, was sich dahinter verbirgt – Programmieren nur mit Gefühlen statt mit Code. Klingt absurd? Ein b...</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://ki-kantine.de/blog/de/02-ich-habs-mal-ausprobiert-vibe-coding-in-der-praxis</loc>
-    <lastmod>2025-04-15</lastmod>
+    <lastmod>2025-04-15T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/blog/de/02-ich-habs-mal-ausprobiert-vibe-coding-in-der-praxis"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/02-ich-habs-mal-ausprobiert-vibe-coding-in-der-praxis.jpg</image:loc>
+      <image:title>Ich hab’s mal ausprobiert – Vibe Coding in der Praxis</image:title>
+      <image:caption>Buschi berichtet in der Mittagspause von seinen ersten Selbstversuchen als Vibe-Coder. Mit dabei: Tony Sestilli, ein YouTube-Sketch über Vibe Reviewing, die Plattform Firebase Studio – und der ganz re...</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://ki-kantine.de/blog/de/03-agenten-uebernehmen-aber-nur-die-nervigen-aufgaben</loc>
-    <lastmod>2025-04-17</lastmod>
+    <lastmod>2025-04-17T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/blog/de/03-agenten-uebernehmen-aber-nur-die-nervigen-aufgaben"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/03-agenten-uebernehmen-aber-nur-die-nervigen-aufgaben.jpg</image:loc>
+      <image:title>Agenten übernehmen – aber nur die nervigen Aufgaben</image:title>
+      <image:caption>Was können AI-Agenten eigentlich wirklich? In dieser Folge der KI Kantine erzählt Buschi beim Mittagessen, was es mit dieser neuen Art von KI-Helfern auf sich hat – und warum sie mehr als nur Chatbots...</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://ki-kantine.de/blog/de/04-wenn-die-ki-wirklich-recherchiert-deep-research-erklaert</loc>
-    <lastmod>2025-04-24</lastmod>
+    <lastmod>2025-04-24T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/blog/de/04-wenn-die-ki-wirklich-recherchiert-deep-research-erklaert"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/04-wenn-die-ki-wirklich-recherchiert-deep-research-erklaert.jpg</image:loc>
+      <image:title>Wenn die KI wirklich recherchiert – Deep Research erklärt</image:title>
+      <image:caption>In der heutigen Mittagspause nimmt uns Buschi mit in die Welt des „Deep Research“. Was genau passiert, wenn eine KI nicht nur auf Fragen reagiert, sondern sich vorher überlegt, wie sie überhaupt antwo...</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://ki-kantine.de/blog/en/00-buschi-lernt-ki-die-ki-kantine-oeffnet</loc>
-    <lastmod>2025-04-02</lastmod>
+    <loc>https://ki-kantine.de/blog/de/05-prompt-engineering-wie-du-der-ki-klare-anweisungen-gibst</loc>
+    <lastmod>2025-04-30T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/blog/de/05-prompt-engineering-wie-du-der-ki-klare-anweisungen-gibst"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/05-prompt-engineering-wie-du-der-ki-klare-anweisungen-gibst.jpg</image:loc>
+      <image:title>Prompt Engineering: Wie du der KI klare Anweisungen gibst</image:title>
+      <image:caption>In dieser Folge der KI Kantine erfährst du, warum nicht die KI selbst, sondern oft unsere Anfragen das eigentliche Problem sind.Buschi zeigt anhand praktischer Beispiele, wie du mit strukturierten Pro...</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://ki-kantine.de/blog/en/01-vibe-coding-programmieren-ohne-code</loc>
-    <lastmod>2025-04-09</lastmod>
+    <loc>https://ki-kantine.de/blog/en/00-buschi-learns-ki-the-ki-canteen-opens</loc>
+    <lastmod>2025-04-02T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/blog/en/00-buschi-learns-ki-the-ki-canteen-opens"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/00-buschi-lernt-ki-die-ki-kantine-oeffnet.jpg</image:loc>
+      <image:title>🎙 Buschi learns AI – The AI Kantine opens!
+</image:title>
+      <image:caption>Mealtime! 🍽️ I'm making a podcast now – but why? Quite simply: Because everything is changing for us developers right now.  Previously, we worked with Google and Stack Overflow,...
+</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://ki-kantine.de/blog/en/02-ich-habs-mal-ausprobiert-vibe-coding-in-der-praxis</loc>
-    <lastmod>2025-04-15</lastmod>
+    <loc>https://ki-kantine.de/blog/en/01-vibe-coding-programming-without-code</loc>
+    <lastmod>2025-04-09T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/blog/en/01-vibe-coding-programming-without-code"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/01-vibe-coding-programmieren-ohne-code.jpg</image:loc>
+      <image:title>Vibe Coding – Programming without code?
+</image:title>
+      <image:caption>In today's lunch break, a new buzzword from the AI world is being discussed: Vibe Coding. Buschi explains what it entails – programming using feelings instead of code. Sounds absurd? A b...
+</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://ki-kantine.de/blog/en/03-agenten-uebernehmen-aber-nur-die-nervigen-aufgaben</loc>
-    <lastmod>2025-04-17</lastmod>
+    <loc>https://ki-kantine.de/blog/en/02-i-tried-it-vibe-coding-in-practice</loc>
+    <lastmod>2025-04-15T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/blog/en/02-i-tried-it-vibe-coding-in-practice"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/02-ich-habs-mal-ausprobiert-vibe-coding-in-der-praxis.jpg</image:loc>
+      <image:title>I tried it – Vibe Coding in practice
+</image:title>
+      <image:caption>Buschi reports on his first self-experiments as a Vibe-Coder during the lunch break.  With him: Tony Sestilli, a YouTube sketch about Vibe Reviewing, the Firebase Studio platform – and the very...
+</image:caption>
+    </image:image>
   </url>
   <url>
-    <loc>https://ki-kantine.de/blog/en/04-wenn-die-ki-wirklich-recherchiert-deep-research-erklaert</loc>
-    <lastmod>2025-04-24</lastmod>
+    <loc>https://ki-kantine.de/blog/en/03-agents-take-on-but-only-the-annoying-tasks</loc>
+    <lastmod>2025-04-17T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/blog/en/03-agents-take-on-but-only-the-annoying-tasks"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/03-agenten-uebernehmen-aber-nur-die-nervigen-aufgaben.jpg</image:loc>
+      <image:title>Agents take over – but only the annoying tasks
+</image:title>
+      <image:caption>What can AI agents actually do? In this episode of the AI Kantine, Buschi tells us at lunchtime what this new type of AI helper is all about – and why they are more than just chatbots...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/blog/en/04-if-the-ai-really-researches-deep-research-explained</loc>
+    <lastmod>2025-04-24T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/blog/en/04-if-the-ai-really-researches-deep-research-explained"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/04-wenn-die-ki-wirklich-recherchiert-deep-research-erklaert.jpg</image:loc>
+      <image:title>If the AI truly researches – Deep Research explained
+</image:title>
+      <image:caption>During today's lunch break, Buschi takes us into the world of "Deep Research". What exactly happens when an AI doesn't just respond to questions, but first considers how it will even answer...?
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/blog/en/05-prompt-engineering-how-to-give-the-ai-clear-instructions</loc>
+    <lastmod>2025-04-30T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/blog/en/05-prompt-engineering-how-to-give-the-ai-clear-instructions"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/05-prompt-engineering-wie-du-der-ki-klare-anweisungen-gibst.jpg</image:loc>
+      <image:title>Prompt Engineering: How to give the AI clear instructions
+</image:title>
+      <image:caption>In this episode of the AI Kantine, you'll learn why it's often not the AI itself, but our requests, that are the real problem. Buschi demonstrates with practical examples how to use structured pro...
+</image:caption>
+    </image:image>
   </url>
 </urlset>

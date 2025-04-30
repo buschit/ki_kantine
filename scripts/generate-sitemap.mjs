@@ -10,6 +10,12 @@ const SITEMAP_PATH = path.join(__dirname, '../public/sitemap.xml');
 
 const BASE_URL = 'https://ki-kantine.de';
 
+// Erweiterte XML-Namensräume
+const XML_NAMESPACES = `xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+    xmlns:xhtml="http://www.w3.org/1999/xhtml"
+    xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+    xmlns:news="http://www.google.com/schemas/sitemap-news/0.9"`;
+
 async function getBlogPosts(dir) {
     if (!fs.existsSync(dir)) {
         console.error(`Directory does not exist: ${dir}`);
@@ -29,10 +35,7 @@ async function getBlogPosts(dir) {
             const content = fs.readFileSync(filePath, 'utf-8');
             const { data } = matter(content);
             
-            // Bestimme die Sprache basierend auf dem Verzeichnis
             const lang = dir.endsWith('/de') ? 'de' : 'en';
-            
-            // Erstelle den slug basierend auf der Episodennummer und dem Dateinamen
             const slug = file.replace('.md', '');
             const fullSlug = `${lang}/${slug}`;
             
@@ -44,67 +47,91 @@ async function getBlogPosts(dir) {
                 fullSlug,
                 lang,
                 publishDate: data.publishDate,
-                lastmod: data.lastmod || data.publishDate
+                lastmod: data.lastmod || data.publishDate,
+                title: data.title,
+                image: data.image,
+                excerpt: data.excerpt
             });
         }
     }
 
-    console.log(`\nProcessed ${posts.length} posts from ${dir}`);
-    posts.forEach(post => {
-        console.log(`- ${post.fullSlug} (${post.lang})`);
-    });
-    
     return posts;
+}
+
+function getAlternateLanguageUrl(post, allPosts) {
+    const targetLang = post.lang === 'de' ? 'en' : 'de';
+    const baseSlug = post.fullSlug.split('/')[1]; // Entferne Sprachpräfix
+    return allPosts.find(p => p.lang === targetLang && p.fullSlug.endsWith(baseSlug));
+}
+
+function formatISODate(date) {
+    return new Date(date).toISOString();
 }
 
 async function generateSitemap() {
     try {
-        // Hole alle Posts aus beiden Sprachverzeichnissen
-        console.log('\nGetting German posts...');
         const dePosts = await getBlogPosts(BLOG_DIR_DE);
-        
-        console.log('\nGetting English posts...');
         const enPosts = await getBlogPosts(BLOG_DIR_EN);
-        
-        // Kombiniere alle Posts
         const allPosts = [...dePosts, ...enPosts];
 
-        // Entferne echte Duplikate (gleicher fullSlug)
-        const uniquePosts = allPosts.filter((post, index, self) =>
-            index === self.findIndex((p) => p.fullSlug === post.fullSlug)
-        );
-
-        console.log('\nFinal post count:');
-        console.log('German posts:', dePosts.length);
-        console.log('English posts:', enPosts.length);
-        console.log('Total unique posts:', uniquePosts.length);
-
         // XML Header
-        let sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n';
-        sitemap += '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n';
+        let sitemap = `<?xml version="1.0" encoding="UTF-8"?>\n`;
+        sitemap += `<urlset ${XML_NAMESPACES}>\n`;
 
-        // Hauptseiten
+        // Hauptseiten mit Sprachvarianten
         sitemap += `  <url>
     <loc>${BASE_URL}</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="${BASE_URL}/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="${BASE_URL}/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}/de"/>
   </url>
   <url>
-    <loc>${BASE_URL}/blog</loc>
+    <loc>${BASE_URL}/de</loc>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="${BASE_URL}/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="${BASE_URL}/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}/de"/>
+  </url>
+  <url>
+    <loc>${BASE_URL}/en</loc>
+    <changefreq>daily</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="${BASE_URL}/de"/>
+    <xhtml:link rel="alternate" hreflang="en" href="${BASE_URL}/en"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="${BASE_URL}/de"/>
   </url>\n`;
 
-        // Blog Posts
-        for (const post of uniquePosts) {
-            const postDate = new Date(post.lastmod || post.publishDate);
-            console.log(`\nAdding to sitemap: ${post.fullSlug} (${post.lang})`);
+        // Blog Posts mit Sprachvarianten und Bildern
+        for (const post of allPosts) {
+            const postUrl = `${BASE_URL}/blog/${post.fullSlug}`;
+            const alternatePost = getAlternateLanguageUrl(post, allPosts);
+            
             sitemap += `  <url>
-    <loc>${BASE_URL}/blog/${post.fullSlug}</loc>
-    <lastmod>${postDate.toISOString().split('T')[0]}</lastmod>
+    <loc>${postUrl}</loc>
+    <lastmod>${formatISODate(post.lastmod || post.publishDate)}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-  </url>\n`;
+    <xhtml:link rel="alternate" hreflang="${post.lang}" href="${postUrl}"/>\n`;
+
+            // Füge Alternate-Language-Link hinzu, wenn verfügbar
+            if (alternatePost) {
+                const alternateUrl = `${BASE_URL}/blog/${alternatePost.fullSlug}`;
+                sitemap += `    <xhtml:link rel="alternate" hreflang="${alternatePost.lang}" href="${alternateUrl}"/>\n`;
+            }
+
+            // Füge Bild-Informationen hinzu, wenn verfügbar
+            if (post.image) {
+                sitemap += `    <image:image>
+      <image:loc>${post.image.startsWith('http') ? post.image : `${BASE_URL}${post.image}`}</image:loc>
+      <image:title>${post.title}</image:title>
+      <image:caption>${post.excerpt || ''}</image:caption>
+    </image:image>\n`;
+            }
+
+            sitemap += `  </url>\n`;
         }
 
         sitemap += '</urlset>';
@@ -112,7 +139,7 @@ async function generateSitemap() {
         // Schreibe die Sitemap
         fs.writeFileSync(SITEMAP_PATH, sitemap);
         console.log('\nSitemap wurde erfolgreich generiert!');
-        console.log(`Anzahl der Einträge: ${uniquePosts.length + 2}`); // +2 für Hauptseite und Blog-Übersicht
+        console.log(`Anzahl der Einträge: ${allPosts.length + 3}`); // +3 für Hauptseiten
 
     } catch (error) {
         console.error('\nFehler beim Generieren der Sitemap:', error);

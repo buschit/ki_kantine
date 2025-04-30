@@ -1,7 +1,11 @@
 ---
 import { getPreferredLocale } from "@/utils/locale";
 
-const preferredLocale = getPreferredLocale(Astro.request.headers.get("accept-language"));
----
+// Get the preferred locale from the Accept-Language header
+const preferredLocale = getPreferredLocale(
+    Astro.request.headers.get("accept-language")
+);
 
-<meta http-equiv="refresh" content={`0; url=/${preferredLocale}`} />
+// Perform server-side redirect
+return Astro.redirect(`/${preferredLocale}`, 302);
+---

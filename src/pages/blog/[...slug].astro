@@ -9,6 +9,7 @@ import { authors } from "@/data/authors";
 import { categories } from "@/data/category";
 import { getFormattedDate } from "@/utils/all";
 import type { BlogPost, Author, Category } from "@/types";
+import slugMapping from "@/data/slug-mapping.json";
 
 interface Props {
     post: { data: BlogPost; slug: string };
@@ -33,6 +34,24 @@ export async function getStaticPaths() {
             props: { post, lang: "en" },
         })),
     ];
+}
+
+// Hilfsfunktion zum Finden des entsprechenden Posts in der anderen Sprache
+function findAlternateLanguagePost(currentPost, allPosts) {
+    const currentLang = currentPost.slug.startsWith("de/") ? "de" : "en";
+    const targetLang = currentLang === "de" ? "en" : "de";
+
+    const baseSlug = currentPost.slug.split("/")[1];
+    const targetSlug =
+        currentLang === "de"
+            ? slugMapping[baseSlug] // DE -> EN
+            : Object.entries(slugMapping).find(
+                  ([_, enSlug]) => enSlug === baseSlug
+              )?.[0]; // EN -> DE
+
+    return targetSlug
+        ? allPosts.find((p) => p.slug === `${targetLang}/${targetSlug}`)
+        : null;
 }
 
 const { post, lang } = Astro.props as Props;

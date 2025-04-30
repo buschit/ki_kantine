@@ -5,6 +5,7 @@ import axios from 'axios';
 import matter from 'gray-matter';
 import yaml from 'js-yaml';
 import dotenv from 'dotenv';
+import slugify from 'slugify';
 
 // Load environment variables
 dotenv.config();
@@ -77,69 +78,73 @@ async function translateText(text) {
   return translatedText;
 }
 
+async function translateAndSlugify(text) {
+  const translated = await translateText(text);
+  return slugify(translated, {
+    lower: true,
+    strict: true,
+    locale: 'en',
+    remove: /[*+~.()'"!:@]/g
+  });
+}
+
 async function translatePost(filename) {
   const deFilePath = path.join(DE_BLOG_DIR, filename);
-  const enFilePath = path.join(EN_BLOG_DIR, filename);
+  const fileContent = fs.readFileSync(deFilePath, 'utf-8');
+  const { data, content } = matter(fileContent);
 
   try {
-    const fileContent = fs.readFileSync(deFilePath, 'utf-8');
-    const { data, content } = matter(fileContent);
+    // Übersetze den Titel für den neuen Slug
+    const baseSlug = filename.match(/^\d+-(.+)\.md$/)[1];
+    const translatedSlug = await translateAndSlugify(baseSlug);
+    const episodeNumber = filename.match(/^(\d+)-/)[1];
+    const newFilename = `${episodeNumber}-${translatedSlug}.md`;
+    const enFilePath = path.join(EN_BLOG_DIR, newFilename);
 
     // Translate frontmatter
     const translatedData = { ...data };
     if (translatedData.title) {
       translatedData.title = await translateText(translatedData.title);
-      translatedData.title = translatedData.title.replace(/([Aa])rchitectourist/g, (match, firstLetter) => 
-        firstLetter === 'A' ? 'Architektourist' : 'architektourist'
-      );
-      translatedData.title = translatedData.title.replace(/([Aa])rchitectourist/g, (match, firstLetter) => 
-        firstLetter === 'A' ? 'Architektourist' : 'architektourist'
-      );
     }
     if (translatedData.excerpt) {
       translatedData.excerpt = await translateText(translatedData.excerpt);
-      translatedData.excerpt = translatedData.excerpt.replace(/([Aa])rchitectourist/g, (match, firstLetter) => 
-        firstLetter === 'A' ? 'Architektourist' : 'architektourist'
-      );
-      translatedData.excerpt = translatedData.excerpt.replace(/([Aa])rchitectourist/g, (match, firstLetter) => 
-        firstLetter === 'A' ? 'Architektourist' : 'architektourist'
-      );
     }
     if (translatedData.description) {
       translatedData.description = await translateText(translatedData.description);
-      translatedData.description = translatedData.description.replace(/([Aa])rchitectourist/g, (match, firstLetter) => 
-        firstLetter === 'A' ? 'Architektourist' : 'architektourist'
-      );
-      translatedData.description = translatedData.description.replace(/([Aa])rchitectourist/g, (match, firstLetter) => 
-        firstLetter === 'A' ? 'Architektourist' : 'architektourist'
-      );
     }
-   
+
+    // Füge Original-Slug als Referenz hinzu
+    translatedData.originalSlug = baseSlug;
+    
     // Translate content
     let translatedContent = await translateText(content);
-
-    // Correct the spelling of "architektourist" and preserve capitalization
-    translatedContent = translatedContent.replace(/([Aa])rchitectourist/g, (match, firstLetter) => 
-      firstLetter === 'A' ? 'Architektourist' : 'architektourist'
-    );
-    translatedContent = translatedContent.replace(/([Aa])rchitectourist/g, (match, firstLetter) => 
-      firstLetter === 'A' ? 'Architektourist' : 'architektourist'
-    );
-
-    if (!translatedContent) {
-      console.warn(`Translation failed for ${filename}, skipping`);
-      return;
-    }
 
     // Reconstruct the file
     const newFrontmatter = yaml.dump(translatedData);
     const newFileContent = `---\n${newFrontmatter}---\n${translatedContent}`;
 
     fs.writeFileSync(enFilePath, newFileContent, 'utf-8');
-    console.log(`Translated and saved: ${filename}`);
+    console.log(`Translated and saved: ${newFilename} (from ${filename})`);
+    
+    // Erstelle eine Mapping-Datei für Slug-Referenzen
+    updateSlugMapping(baseSlug, translatedSlug);
+
   } catch (error) {
     console.error(`Error processing ${filename}:`, error);
   }
+}
+
+// Funktion zum Aktualisieren der Slug-Mapping-Datei
+function updateSlugMapping(deSlug, enSlug) {
+  const mappingFile = path.join(__dirname, '../src/data/slug-mapping.json');
+  let mapping = {};
+  
+  if (fs.existsSync(mappingFile)) {
+    mapping = JSON.parse(fs.readFileSync(mappingFile, 'utf-8'));
+  }
+  
+  mapping[deSlug] = enSlug;
+  fs.writeFileSync(mappingFile, JSON.stringify(mapping, null, 2));
 }
 
 async function main() {

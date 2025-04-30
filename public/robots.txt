@@ -1,2 +1,9 @@
 User-agent: *
 Allow: /
+
+# Hauptsprachen-Versionen
+Allow: /de/
+Allow: /en/
+
+# Sitemap
+Sitemap: https://ki-kantine.de/sitemap.xml
