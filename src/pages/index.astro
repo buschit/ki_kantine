@@ -1,0 +1,126 @@
+---
+import Container from "@/components/container.astro";
+import Postlist from "@/components/postlist.astro";
+import Layout from "@/layouts/Layout.astro";
+import type { BlogPost } from "@/types";
+import { getCollection } from "astro:content";
+
+export async function getStaticPaths() {
+    return [{ params: { lang: "de" } }];
+}
+
+const posts = await getCollection("blog", ({ id }) => id.startsWith("de/"));
+const latestPosts = posts.sort(
+    (a, b) =>
+        new Date(b.data.publishDate).valueOf() -
+        new Date(a.data.publishDate).valueOf()
+);
+
+interface Props {
+    posts: { data: BlogPost; slug: string }[];
+}
+
+// Schema.org data for the main page
+const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "KI Kantine",
+    description:
+        "Der Podcast, der Entwicklern Künstliche Intelligenz näher bringt",
+    url: "https://ki-kantine.de",
+    inLanguage: "de-DE",
+};
+
+const podcastSeriesSchema = {
+    "@context": "https://schema.org",
+    "@type": "PodcastSeries",
+    name: "KI Kantine",
+    description:
+        "Hier erfährst du, wie KI unseren Alltag als Entwickler, Unternehmer und Wissensarbeiter verändert – verständlich, bodenständig und ohne unnötigen Hype.",
+    url: "https://ki-kantine.de",
+    author: {
+        "@type": "Person",
+        name: "Michael Busch",
+        url: "https://ki-kantine.de",
+    },
+    inLanguage: "de-DE",
+    webFeed: "https://letscast.fm/sites/die-ki-kantine-ecf77ca9/feed.xml",
+};
+---
+
+<Layout
+    title="KI Kantine – Der Podcast, der Entwicklern Künstliche Intelligenz näher bringt"
+    lang="de">
+    <script
+        type="application/ld+json"
+        set:html={JSON.stringify(websiteSchema)}
+    />
+    <script
+        type="application/ld+json"
+        set:html={JSON.stringify(podcastSeriesSchema)}
+    />
+    <a
+        href="#main-content"
+        class="sr-only focus:not-sr-only focus:absolute focus:p-4">
+        Zum Hauptinhalt springen
+    </a>
+    <Container>
+        <main id="main-content" aria-label="Hauptinhalt">
+            <div class="mb-10" role="region" aria-label="Einführung">
+                <h1
+                    class="mt-2 mb-3 text-3xl font-bold tracking-tight text-brand-primary dark:text-white md:text-4xl">
+                    Willkommen in der KI Kantine – dem Podcast für alle, die
+                    Künstliche Intelligenz endlich praxisnah verstehen wollen.
+                </h1>
+
+                <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                    Hier erfährst du, wie KI unseren Alltag als Entwickler,
+                    Unternehmer und Wissensarbeiter verändert – verständlich,
+                    bodenständig und ohne unnötigen Hype.
+                </p>
+
+                <p class="mt-2 text-sm text-gray-600 dark:text-gray-300">
+                    In kurzen Mittagspausen-Episoden erklärt Buschi aktuelle
+                    KI-Trends, neue Tools und echte Anwendungsideen. Egal ob
+                    <span lang="en">Deep Research</span>, AI-Agenten oder
+                    <span lang="en">Vibe Coding</span> – hier lernst du, was wirklich
+                    wichtig ist.
+                </p>
+            </div>
+
+            <section
+                aria-label="Neueste Episoden"
+                class="grid gap-10 lg:gap-10 md:grid-cols-2">
+                {
+                    latestPosts &&
+                        latestPosts
+                            .slice(0, 2)
+                            .map((post: { data: BlogPost; slug: string }) => (
+                                <article aria-labelledby={`title-${post.slug}`}>
+                                    <Postlist
+                                        post={post}
+                                        aspect="landscape"
+                                        preloadImage={true}
+                                    />
+                                </article>
+                            ))
+                }
+            </section>
+
+            <section
+                aria-label="Weitere Episoden"
+                class="grid gap-10 mt-10 lg:gap-10 md:grid-cols-2 xl:grid-cols-3">
+                {
+                    latestPosts &&
+                        latestPosts
+                            .slice(2)
+                            .map((post: { data: BlogPost; slug: string }) => (
+                                <article aria-labelledby={`title-${post.slug}`}>
+                                    <Postlist post={post} aspect="square" />
+                                </article>
+                            ))
+                }
+            </section>
+        </main>
+    </Container>
+</Layout>

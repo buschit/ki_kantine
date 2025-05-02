@@ -11,11 +11,7 @@ const leftmenu: Menu[] = [
 ];
 
 const { pathname } = Astro.url;
-const currentLanguage = pathname.startsWith("/de")
-    ? "de"
-    : pathname.startsWith("/en")
-      ? "en"
-      : null;
+const currentLanguage = pathname.startsWith("/en") ? "en" : "de";
 
 let rightmenu: Menu[] = [
     {
@@ -32,12 +28,12 @@ if (currentLanguage === "de") {
 } else if (currentLanguage === "en") {
     rightmenu.push({
         label: "DE",
-        href: "/de",
+        href: "/",
     });
 } else {
     rightmenu.push({
         label: "DE",
-        href: "/de",
+        href: "/",
     });
     rightmenu.push({
         label: "EN",
