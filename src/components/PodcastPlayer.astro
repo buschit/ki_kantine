@@ -1,16 +1,15 @@
 ---
 interface Props {
     coverImage: string;
-    mp3Url: string;
+    audioUrl: string;
 }
 
-const { coverImage, mp3Url } = Astro.props as Props;
+const { coverImage, audioUrl } = Astro.props as Props;
 ---
 
 <div class="podcast-player">
-    <img src={coverImage} alt="Podcast Episode Cover" class="podcast-cover" />
     <audio controls class="podcast-audio">
-        <source src={mp3Url} type="audio/mpeg" />
+        <source src={audioUrl} type="audio/mpeg" />
         Your browser does not support the audio element.
     </audio>
 </div>

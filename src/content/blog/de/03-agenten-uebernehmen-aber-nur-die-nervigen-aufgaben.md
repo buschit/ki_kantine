@@ -9,7 +9,8 @@ author: "michael_busch"
 tags: ["ki","künstliche intelligenz","ai-agenten","agenten","autonome ki","gpt","ai tools","automatisierung","zukunft der arbeit","arbeiten mit ki","ki für entwickler","ki im alltag","productivity tools","ki-einsatz im büro","ki-assistenten"]
 duration: "00:04:19"
 episode: 3
-link: "https://letscast.fm/sites/die-ki-kantine-ecf77ca9/episode/agenten-uebernehmen-aber-nur-die-nervigen-aufgaben"
+link: "https://letscast.fm/sites/die-ki-kantine-9939bf3a/episode/agenten-uebernehmen-aber-nur-die-nervigen-aufgaben"
+audioUrl: "https://lcdn.letscast.fm/media/podcast/9939bf3a/episode/9d6deda7.mp3?t=1744815546"
 ---
 
 Was können AI-Agenten eigentlich wirklich? In dieser Folge der **KI Kantine** erzählt Buschi beim Mittagessen, was es mit dieser neuen Art von KI-Helfern auf sich hat – und warum sie mehr als nur Chatbots sind. Sie arbeiten selbstständig, erinnern sich an frühere Aufgaben, nutzen externe Tools und erledigen lästige Routinejobs – von Recherche bis Lead-Qualifizierung.

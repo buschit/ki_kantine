@@ -12,7 +12,8 @@ const blog = defineCollection({
     tags: z.array(z.string()),
     duration: z.string().optional(),
     link: z.string().optional(),
-    episode: z.number().optional()
+    episode: z.number().optional(),
+    audioUrl: z.string().optional(),
   }),
 });
 

@@ -193,7 +193,6 @@ https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
                     </div>
                 </header>
 
-                <PodcastPlayer coverImage={post.data.image} mp3Url="placeholder.mp3" />
 
                 {
                     post.data.image && (
@@ -212,18 +211,8 @@ https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
                     class="mt-8 prose prose-lg dark:prose-invert prose-img:rounded-md prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-brand-primary dark:prose-headings:text-white">
                     <Content />
 
-                    {
-                        post.data.duration && (
-                            <div
-                                class="mt-4 flex items-center space-x-2 text-gray-600 dark:text-gray-300"
-                                aria-label="Episodenlänge">
-                                <span class="font-medium">
-                                    {footerText[lang].duration}:
-                                </span>
-                                <span>{post.data.duration}</span>
-                            </div>
-                        )
-                    }
+                     <PodcastPlayer coverImage={post.data.image} audioUrl={post.data.audioUrl} />
+
 
                     <div role="complementary" aria-label="Podcast Information">
                         <hr aria-hidden="true" />

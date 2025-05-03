@@ -235,6 +235,7 @@ tags: ${JSON.stringify([...keywords])}
 duration: "${item.duration || 'N/A'}"
 episode: ${episodeNumber}
 link: "${item.link}"
+audioUrl: "${escapeYaml(audioUrl)}"
 ---
 
 ${mainContent}

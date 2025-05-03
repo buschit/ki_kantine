@@ -9,7 +9,8 @@ author: "michael_busch"
 tags: ["arbeiten mit ki","podcast für entwickler"]
 duration: "00:01:19"
 episode: 0
-link: "https://letscast.fm/sites/die-ki-kantine-ecf77ca9/episode/buschi-lernt-ki-die-ki-kantine-oeffnet"
+link: "https://letscast.fm/sites/die-ki-kantine-9939bf3a/episode/buschi-lernt-ki-die-ki-kantine-oeffnet"
+audioUrl: "https://lcdn.letscast.fm/media/podcast/9939bf3a/episode/b6e8a571.mp3?t=1743431180"
 ---
 
 Mahlzeit! 🍽️ Ich mache jetzt also einen Podcast – aber warum eigentlich? Ganz einfach: Weil sich für uns Entwickler gerade alles verändert. Früher haben wir mit Google und Stack Overflow gearbeitet, jetzt hilft KI beim Programmieren. Ich will verstehen, wie das funktioniert – und du kannst einfach mitlernen.
