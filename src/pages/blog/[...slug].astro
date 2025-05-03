@@ -10,6 +10,7 @@ import { categories } from "@/data/category";
 import { getFormattedDate } from "@/utils/all";
 import type { BlogPost, Author, Category } from "@/types";
 import slugMapping from "@/data/slug-mapping.json";
+import PodcastPlayer from "@/components/PodcastPlayer.astro";
 
 interface Props {
     post: { data: BlogPost; slug: string };
@@ -191,6 +192,8 @@ https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
                         </time>
                     </div>
                 </header>
+
+                <PodcastPlayer coverImage={post.data.image} mp3Url="placeholder.mp3" />
 
                 {
                     post.data.image && (
