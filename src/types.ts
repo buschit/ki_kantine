@@ -15,10 +15,14 @@ export interface BlogPost {
   publishDate: string;
   author: string;
   category: string;
+  tags: string[];
   image?: string;
   excerpt?: string;
   description?: string;
   duration?: string;
+  link?: string;
+  episode?: number;
+  audioUrl?: string;
 }
 
 export interface Menu {

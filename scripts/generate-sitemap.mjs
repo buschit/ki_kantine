@@ -106,7 +106,7 @@ async function generateSitemap() {
 
         // Blog Posts mit Sprachvarianten und Bildern
         for (const post of allPosts) {
-            const postUrl = `${BASE_URL}/blog/${post.fullSlug}`;
+            const postUrl = `${BASE_URL}/${post.fullSlug}`;
             const alternatePost = getAlternateLanguageUrl(post, allPosts);
             
             sitemap += `  <url>
@@ -118,7 +118,7 @@ async function generateSitemap() {
 
             // Füge Alternate-Language-Link hinzu, wenn verfügbar
             if (alternatePost) {
-                const alternateUrl = `${BASE_URL}/blog/${alternatePost.fullSlug}`;
+                const alternateUrl = `${BASE_URL}/${alternatePost.fullSlug}`;
                 sitemap += `    <xhtml:link rel="alternate" hreflang="${alternatePost.lang}" href="${alternateUrl}"/>\n`;
             }
 

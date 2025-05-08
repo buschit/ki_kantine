@@ -1,6 +1,6 @@
 ---
 import { Image } from "astro:assets";
-import { getCollection } from "astro:content";
+import { getCollection, type CollectionEntry } from "astro:content";
 import Layout from "@/layouts/Layout.astro";
 import Container from "@/components/container.astro";
 import Authorcard from "@/components/authorcard.astro";
@@ -13,49 +13,46 @@ import slugMapping from "@/data/slug-mapping.json";
 import PodcastPlayer from "@/components/PodcastPlayer.astro";
 
 interface Props {
-    post: { data: BlogPost; slug: string };
-    lang: string;
+    post: CollectionEntry<"blog">;
+    lang: "en"; // lang is always 'de' for this file
 }
 
 export async function getStaticPaths() {
     const dePosts = await getCollection("blog", (post) =>
-        post.slug.startsWith("de/")
-    );
-    const enPosts = await getCollection("blog", (post) =>
         post.slug.startsWith("en/")
     );
 
-    return [
-        ...dePosts.map((post) => ({
-            params: { slug: post.slug },
-            props: { post, lang: "de" },
-        })),
-        ...enPosts.map((post) => ({
-            params: { slug: post.slug },
-            props: { post, lang: "en" },
-        })),
-    ];
+    return dePosts.map((post) => ({
+        params: { slug: post.slug.replace(/^en\//, "") },
+        props: { post, lang: "en" as const },
+    }));
 }
 
 // Hilfsfunktion zum Finden des entsprechenden Posts in der anderen Sprache
-function findAlternateLanguagePost(currentPost, allPosts) {
+function findAlternateLanguagePost(
+    currentPost: CollectionEntry<"blog">,
+    allPosts: CollectionEntry<"blog">[]
+) {
     const currentLang = currentPost.slug.startsWith("de/") ? "de" : "en";
     const targetLang = currentLang === "de" ? "en" : "de";
 
     const baseSlug = currentPost.slug.split("/")[1];
     const targetSlug =
         currentLang === "de"
-            ? slugMapping[baseSlug] // DE -> EN
-            : Object.entries(slugMapping).find(
+            ? (slugMapping as Record<string, string>)[baseSlug] // DE -> EN
+            : Object.entries(slugMapping as Record<string, string>).find(
                   ([_, enSlug]) => enSlug === baseSlug
               )?.[0]; // EN -> DE
 
     return targetSlug
-        ? allPosts.find((p) => p.slug === `${targetLang}/${targetSlug}`)
+        ? allPosts.find(
+              (p: CollectionEntry<"blog">) =>
+                  p.slug === `${targetLang}/${targetSlug}`
+          )
         : null;
 }
 
-const { post, lang } = Astro.props as Props;
+const { post, lang } = Astro.props; // lang is now correctly typed via Props
 const { Content } = await post.render();
 
 const author = authors.find((item) => item.slug === post.data.author) as
@@ -72,7 +69,7 @@ const episodeSchema = {
     description: post.data.excerpt,
     datePublished: post.data.publishDate,
     duration: post.data.duration,
-    url: `https://ki-kantine.de/blog/${post.slug}`,
+    url: `https://ki-kantine.de/${post.slug}`,
     image: post.data.image,
     inLanguage: lang === "de" ? "de-DE" : "en-US",
     author: {
@@ -106,7 +103,7 @@ Neue Folgen erscheinen regelmäßig – meistens genau dann, wenn du dir eh gera
 Schreib mir an podcast@ki-kantine.de
 
 Alle Folgen & mehr:
-https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
+https://ki-kantine.letscast.fm/`,
         episodeButton: "Zur Episode",
     },
     en: {
@@ -121,7 +118,7 @@ New episodes are released regularly - usually just when you're grabbing a tray.
 Write to me at podcast@ki-kantine.de
 
 All episodes & more:
-https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
+https://ki-kantine.letscast.fm/`,
         episodeButton: "Go to Episode",
     },
 };
@@ -193,7 +190,6 @@ https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
                     </div>
                 </header>
 
-
                 {
                     post.data.image && (
                         <div class="mt-8 aspect-square">
@@ -206,19 +202,20 @@ https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
                         </div>
                     )
                 }
-                <br>
-              <PodcastPlayer coverImage={post.data.image} audioUrl={post.data.audioUrl} />
+                <br />
+                <PodcastPlayer
+                    coverImage={post.data.image || ""}
+                    audioUrl={post.data.audioUrl || ""}
+                />
 
                 <div
                     class="mt-8 prose prose-lg dark:prose-invert prose-img:rounded-md prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-brand-primary dark:prose-headings:text-white">
                     <Content />
 
-       
-
                     <div role="complementary" aria-label="Podcast Information">
                         <hr aria-hidden="true" />
                         <div class="whitespace-pre-wrap">
-                            {footerText[lang].description}
+                            {footerText.en.description}
                         </div>
                         <hr aria-hidden="true" />
                     </div>
@@ -229,8 +226,8 @@ https://letscast.fm/sites/die-ki-kantine-ecf77ca9`,
                             target="_blank"
                             rel="noopener noreferrer"
                             class="inline-flex items-center px-4 py-2 text-sm font-medium text-white bg-purple-600 rounded-md hover:bg-purple-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-purple-500"
-                            aria-label={`${footerText[lang].episodeButton} (öffnet in neuem Tab)`}>
-                            {footerText[lang].episodeButton}
+                            aria-label={`${footerText.en.episodeButton} (öffnet in neuem Tab)`}>
+                            {footerText.en.episodeButton}
                             <svg
                                 class="w-4 h-4 ml-2"
                                 fill="none"
