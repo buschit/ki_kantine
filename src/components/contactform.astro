@@ -4,84 +4,66 @@ import Button from "@/components/ui/button.astro";
 
 <!-- To make this contact form work, create your free access key from https://web3forms.com/
      Then you will get all form submissions in your email inbox. -->
-<form
-    action="https://api.web3forms.com/submit"
-    method="POST"
-    id="form"
-    class="needs-validation"
-    novalidate
-    aria-label="Kontaktformular">
-    <input type="hidden" name="access_key" value="YOUR_ACCESS_KEY_HERE" />
-    <!-- Create your free access key from https://web3forms.com/ -->
+<div class="mb-5">
+    <label for="name" class="sr-only">Name</label>
     <input
-        type="checkbox"
-        class="hidden"
-        style="display:none"
-        name="botcheck"
-        aria-hidden="true"
+        id="name"
+        type="text"
+        placeholder="Name"
+        required
+        class="w-full px-4 py-3 border-2 placeholder:text-gray-800 dark:text-white rounded-md outline-none dark:placeholder:text-gray-200 dark:bg-gray-900 focus:ring-4 border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
+        name="name"
+        aria-required="true"
+        aria-invalid="false"
     />
-
-    <div class="mb-5">
-        <label for="name" class="sr-only">Name</label>
-        <input
-            id="name"
-            type="text"
-            placeholder="Name"
-            required
-            class="w-full px-4 py-3 border-2 placeholder:text-gray-800 dark:text-white rounded-md outline-none dark:placeholder:text-gray-200 dark:bg-gray-900 focus:ring-4 border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
-            name="name"
-            aria-required="true"
-            aria-invalid="false"
-        />
-        <div
-            class="empty-feedback invalid-feedback text-red-400 text-sm mt-1"
-            role="alert">
-            Bitte geben Sie Ihren Namen ein.
-        </div>
+    <div
+        class="empty-feedback invalid-feedback text-red-400 text-sm mt-1"
+        role="alert">
+        Bitte geben Sie Ihren Namen ein.
     </div>
+</div>
 
-    <div class="mb-5">
-        <label for="email_address" class="sr-only">E-Mail Adresse</label>
-        <input
-            id="email_address"
-            type="email"
-            placeholder="E-Mail Adresse"
-            name="email"
-            required
-            class="w-full px-4 py-3 border-2 placeholder:text-gray-800 dark:text-white rounded-md outline-none dark:placeholder:text-gray-200 dark:bg-gray-900 focus:ring-4 border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
-            aria-required="true"
-            aria-invalid="false"
-        />
-        <div class="empty-feedback text-red-400 text-sm mt-1" role="alert">
-            Bitte geben Sie Ihre E-Mail Adresse ein.
-        </div>
-        <div class="invalid-feedback text-red-400 text-sm mt-1" role="alert">
-            Bitte geben Sie eine gültige E-Mail Adresse ein.
-        </div>
+<div class="mb-5">
+    <label for="email_address" class="sr-only">E-Mail Adresse</label>
+    <input
+        id="email_address"
+        type="email"
+        placeholder="E-Mail Adresse"
+        name="email"
+        required
+        class="w-full px-4 py-3 border-2 placeholder:text-gray-800 dark:text-white rounded-md outline-none dark:placeholder:text-gray-200 dark:bg-gray-900 focus:ring-4 border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
+        aria-required="true"
+        aria-invalid="false"
+    />
+    <div class="empty-feedback text-red-400 text-sm mt-1" role="alert">
+        Bitte geben Sie Ihre E-Mail Adresse ein.
     </div>
-
-    <div class="mb-3">
-        <label for="message" class="sr-only">Nachricht</label>
-        <textarea
-            id="message"
-            name="message"
-            required
-            placeholder="Ihre Nachricht"
-            class="w-full px-4 py-3 border-2 placeholder:text-gray-800 dark:text-white dark:placeholder:text-gray-200 dark:bg-gray-900 rounded-md outline-none h-36 focus:ring-4 border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
-            aria-required="true"
-            aria-invalid="false"></textarea>
-        <div
-            class="empty-feedback invalid-feedback text-red-400 text-sm mt-1"
-            role="alert">
-            Bitte geben Sie Ihre Nachricht ein.
-        </div>
+    <div class="invalid-feedback text-red-400 text-sm mt-1" role="alert">
+        Bitte geben Sie eine gültige E-Mail Adresse ein.
     </div>
+</div>
 
-    <Button type="submit" size="lg" block>Nachricht senden</Button>
-
-    <div id="result" class="mt-3 text-center" role="status" aria-live="polite">
+<div class="mb-3">
+    <label for="message" class="sr-only">Nachricht</label>
+    <textarea
+        id="message"
+        name="message"
+        required
+        placeholder="Ihre Nachricht"
+        class="w-full px-4 py-3 border-2 placeholder:text-gray-800 dark:text-white dark:placeholder:text-gray-200 dark:bg-gray-900 rounded-md outline-none h-36 focus:ring-4 border-gray-300 focus:border-gray-600 ring-gray-100 dark:border-gray-600 dark:focus:border-white dark:ring-0"
+        aria-required="true"
+        aria-invalid="false"></textarea>
+    <div
+        class="empty-feedback invalid-feedback text-red-400 text-sm mt-1"
+        role="alert">
+        Bitte geben Sie Ihre Nachricht ein.
     </div>
-</form>
+</div>
+
+<Button type="submit" size="lg" block>Nachricht senden</Button>
+
+<div id="result" class="mt-3 text-center" role="status" aria-live="polite">
+</div>
 
 <style>
     .invalid-feedback,
@@ -124,50 +106,5 @@ import Button from "@/components/ui/button.astro";
             }
             return;
         }
-
-        const formData = new FormData(form);
-        const object = Object.fromEntries(formData);
-        const json = JSON.stringify(object);
-
-        result.innerHTML = "Wird gesendet...";
-        result.setAttribute("aria-busy", "true");
-
-        fetch("https://api.web3forms.com/submit", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json",
-                Accept: "application/json",
-            },
-            body: json,
-        })
-            .then(async (response) => {
-                let json = await response.json();
-                if (response.status == 200) {
-                    result.classList.add("text-green-500");
-                    result.innerHTML = json.message;
-                } else {
-                    console.log(response);
-                    result.classList.add("text-red-500");
-                    result.innerHTML = json.message;
-                }
-            })
-            .catch((error) => {
-                console.log(error);
-                result.innerHTML = "Es ist ein Fehler aufgetreten!";
-            })
-            .then(function () {
-                form.reset();
-                form.classList.remove("was-validated");
-                result.setAttribute("aria-busy", "false");
-
-                // Reset aria-invalid state
-                form.querySelectorAll("input, textarea").forEach((field) => {
-                    field.setAttribute("aria-invalid", "false");
-                });
-
-                setTimeout(() => {
-                    result.style.display = "none";
-                }, 5000);
-            });
     });
 </script>
