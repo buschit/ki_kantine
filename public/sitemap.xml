@@ -112,6 +112,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/07-mcp-der-universaladapter-fuer-ki</loc>
+    <lastmod>2025-05-14T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/07-mcp-der-universaladapter-fuer-ki"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/07-mcp-der-universaladapter-fuer-ki.jpg</image:loc>
+      <image:title>MCP – Der Universaladapter für KI</image:title>
+      <image:caption>In dieser Folge der KI Kantine erklärt Buschi, was es mit dem neuen Standard MCP (Model Context Protocol) auf sich hat.Statt nur kluge Antworten zu geben, können KI-Modelle wie ChatGPT oder Claude dur...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/en/00-buschi-learns-ki-the-ki-canteen-opens</loc>
     <lastmod>2025-04-02T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -206,6 +218,20 @@
       <image:title>My AI toolkit – the tools I actually use
 </image:title>
       <image:caption>In this episode of the KI Kantine, Buschi gives an insight into his very personal tool collection. He talks about the AI tools he uses daily – from ChatGPT to Cursor – and what he uses them for...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/07-mcp-the-universal-adapter-for-ai</loc>
+    <lastmod>2025-05-14T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/07-mcp-the-universal-adapter-for-ai"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/07-mcp-der-universaladapter-fuer-ki.jpg</image:loc>
+      <image:title>MCP – The Universal Adapter for AI
+</image:title>
+      <image:caption>In this episode of the KI Kantine, Buschi explains what the new MCP (Model Context Protocol) standard is all about.  Instead of just giving clever answers, AI models like ChatGPT or Claude can...
 </image:caption>
     </image:image>
   </url>
