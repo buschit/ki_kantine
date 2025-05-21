@@ -19,7 +19,7 @@ export interface BlogPost {
   category: string;
   author: string;
   tags: string[];
-  duration: string;
+  duration?: string;
   episode: number;
   link: string;
 }

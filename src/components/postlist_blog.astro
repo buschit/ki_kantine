@@ -1,0 +1,137 @@
+---
+import cx from "classnames";
+import { Image } from "astro:assets";
+import Label from "@/components/ui/label.astro";
+import { authors } from "@/data/authors";
+import { categories } from "@/data/category";
+import { getFormattedDate } from "@/utils/all";
+import { Icon } from "astro-icon/components";
+import type { BlogPost, Author, Category } from "@/types";
+
+interface Props {
+    post: { data: BlogPost; slug: string };
+    aspect: "landscape" | "square";
+    preloadImage?: boolean;
+}
+
+const { post, aspect, preloadImage } = Astro.props;
+const author = authors.find((item) => item.slug === post.data.author) as
+    | Author
+    | undefined;
+const category = categories.find((item) => item.slug === post.data.category) as
+    | Category
+    | undefined;
+---
+
+<article class="cursor-pointer group" aria-labelledby={`title-${post.slug}`}>
+    <div
+        class={cx(
+            "relative overflow-hidden transition-all bg-gray-100 rounded-md dark:bg-gray-800 hover:scale-105 aspect-square"
+        )}>
+        <a
+            href={post.slug}
+            class={aspect === "landscape" ? "block h-full" : ""}
+            aria-label={`Episode ansehen: ${post.data.title}`}>
+            {
+                post.data.image ? (
+                    <img
+                        src={post.data.image}
+                        alt={`Titelbild für Episode: ${post.data.title}`}
+                        loading={preloadImage ? "eager" : "lazy"}
+                        class="w-full h-full rounded-md object-cover"
+                    />
+                ) : (
+                    <span
+                        class="absolute w-16 h-16 text-gray-200 -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2"
+                        aria-hidden="true">
+                        <Icon
+                            class="w-4 h-4 text-black"
+                            name="heroicons:musical-note"
+                            aria-hidden="true"
+                        />
+                    </span>
+                )
+            }
+        </a>
+    </div>
+
+    <div class="mt-4">
+        <div class="flex items-center space-x-2">
+            <Label
+                color={category?.color || "purple"}
+                aria-label={`Kategorie: ${category?.title || "Podcast"}`}>
+                {category?.title || "Podcast"}
+            </Label>
+            {
+                post.data.duration && (
+                    <span
+                        class="text-sm text-gray-600 dark:text-gray-300"
+                        aria-label={`Dauer: ${post.data.duration}`}>
+                        {post.data.duration}
+                    </span>
+                )
+            }
+        </div>
+
+        <h2
+            id={`title-${post.slug}`}
+            class="mt-2 text-lg font-semibold tracking-normal text-brand-primary dark:text-white">
+            <a
+                href={post.slug}
+                class="focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 rounded">
+                <span
+                    class="bg-gradient-to-r from-green-200 to-green-100 dark:from-purple-800 dark:to-purple-900 bg-[length:0px_10px] bg-left-bottom bg-no-repeat transition-[background-size] duration-500 hover:bg-[length:100%_3px] group-hover:bg-[length:100%_10px]">
+                    {post.data.title}
+                </span>
+            </a>
+        </h2>
+
+        {
+            post.data.excerpt && (
+                <p class="mt-2 text-sm text-gray-600 dark:text-gray-300 line-clamp-2">
+                    <a
+                        href={"/blog/" + post.slug}
+                        class="focus:outline-none focus:ring-2 focus:ring-purple-500 focus:ring-offset-2 rounded">
+                        {post.data.excerpt}
+                    </a>
+                </p>
+            )
+        }
+
+        <div
+            class="flex items-center mt-3 space-x-3 text-gray-600 dark:text-gray-300"
+            aria-label="Artikel Metadaten">
+            <div class="flex items-center gap-3">
+                <div class="relative flex-shrink-0 w-5 h-5">
+                    {
+                        author?.image && (
+                            <img
+                                src={author.image}
+                                alt={`Profilbild von ${author.name}`}
+                                width={20}
+                                height={20}
+                                loading="lazy"
+                                class="rounded-full"
+                            />
+                        )
+                    }
+                </div>
+                <span class="text-sm">
+                    <span class="sr-only">Autor: </span>
+                    {author?.name}
+                </span>
+            </div>
+            <span
+                class="text-xs text-gray-300 dark:text-gray-600"
+                aria-hidden="true">
+                &bull;
+            </span>
+            <time
+                class="text-sm"
+                datetime={post.data.publishDate}
+                aria-label={`Veröffentlicht am ${getFormattedDate(post.data.publishDate)}`}>
+                {getFormattedDate(post.data.publishDate)}
+            </time>
+        </div>
+    </div>
+</article>

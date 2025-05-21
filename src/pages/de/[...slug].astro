@@ -203,11 +203,14 @@ https://ki-kantine.letscast.fm/`,
                     )
                 }
                 <br />
-                <PodcastPlayer
-                    coverImage={post.data.image || ""}
-                    audioUrl={post.data.audioUrl || ""}
-                />
-
+                {
+                    post.data.audioUrl && (
+                        <PodcastPlayer
+                            coverImage={post.data.image || ""}
+                            audioUrl={post.data.audioUrl || ""}
+                        />
+                    )
+                }
                 <div
                     class="mt-8 prose prose-lg dark:prose-invert prose-img:rounded-md prose-headings:font-semibold prose-headings:tracking-tight prose-headings:text-brand-primary dark:prose-headings:text-white">
                     <Content />

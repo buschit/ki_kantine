@@ -15,7 +15,7 @@ export interface BlogPost {
   publishDate: string;
   author: string;
   category: string;
-  tags: string[];
+  tags?: string[];
   image?: string;
   excerpt?: string;
   description?: string;

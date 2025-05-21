@@ -11,5 +11,11 @@ export const categories: Category[] = [
     slug: "podcast",
     color: "purple",
     description: "KI Katine - Der Podcast für die Mittagspause"
+  },
+  {
+    title: "Blog",
+    slug: "blog",
+    color: "red",
+    description: "KI Katine - Der Podcast für die Mittagspause"
   }
 ];
