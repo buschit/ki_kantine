@@ -124,6 +124,31 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/08-ki-beim-coden-schnell-ist-nicht-gleich-schlau</loc>
+    <lastmod>2025-05-21T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/08-ki-beim-coden-schnell-ist-nicht-gleich-schlau"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/08-ki-beim-coden-schnell-ist-nicht-gleich-schlau"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/08-ki-beim-coden-schnell-ist-nicht-gleich-schlau.jpg</image:loc>
+      <image:title>KI beim Coden: Schnell ist nicht gleich schlau</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht es um ein unangenehmes Thema: Wie KI-Tools wie Copilot, ChatGPT oder Cursor unsere Programmiergeschwindigkeit steigern – aber dabei unser Verständnis und unser Hand...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/test</loc>
+    <lastmod>2025-05-01T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/test"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/ein-regal-mit-vielen-akten-und-kartons--unsortiert.png</image:loc>
+      <image:title>MCP: Der Universal-Adapter für KI-Systeme</image:title>
+      <image:caption>In dieser Episode der KI Kantine gibt Buschi einen Einblick in seine ganz persönliche Tool-Sammlung. Er erzählt, mit welchen KI-Werkzeugen er täglich arbeitet – von ChatGPT bis Cursor – und wofür er s...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/en/00-buschi-learns-ki-the-ki-canteen-opens</loc>
     <lastmod>2025-04-02T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -232,6 +257,21 @@
       <image:title>MCP – The Universal Adapter for AI
 </image:title>
       <image:caption>In this episode of the KI Kantine, Buschi explains what the new MCP (Model Context Protocol) standard is all about.  Instead of just giving clever answers, AI models like ChatGPT or Claude can...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/08-ki-beim-coden-schnell-ist-nicht-gleich-schlau</loc>
+    <lastmod>2025-05-21T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/08-ki-beim-coden-schnell-ist-nicht-gleich-schlau"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/08-ki-beim-coden-schnell-ist-nicht-gleich-schlau"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/08-ki-beim-coden-schnell-ist-nicht-gleich-schlau.jpg</image:loc>
+      <image:title>KI in coding: Speed is not the same as intelligence
+</image:title>
+      <image:caption>In this episode of the KI Kantine, we discuss an uncomfortable topic: How KI tools like Copilot, ChatGPT, or Cursor increase our programming speed – but at the cost of our understanding and our hand...
 </image:caption>
     </image:image>
   </url>
