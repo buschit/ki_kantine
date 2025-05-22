@@ -1,0 +1,28 @@
+---
+import affiliateLinks from '../data/affiliate-links.json';
+
+export async function getStaticPaths() {
+  // Alle Keys aus der JSON als Shortlinks bereitstellen
+  return Object.keys(affiliateLinks).map((shortlink) => ({
+    params: { shortlink }
+  }));
+}
+
+const { shortlink } = Astro.params;
+const url = affiliateLinks[shortlink as keyof typeof affiliateLinks];
+console.log('Shortlink param:', shortlink);
+console.log('Gefundene URL:', url);
+// Sofortige Weiterleitung, falls Link existiert
+if (url) {
+  Astro.redirect(url, 302);
+}
+---
+<!-- Fallback-Content, falls kein Redirect -->
+
+{url && (
+  <script define:vars={{ url }}>
+    window.location.href = url;
+  </script>
+)}
+
+<p>Shortlink nicht gefunden.</p>
