@@ -6,7 +6,7 @@ excerpt: >-
   In dieser Episode der KI Kantine gibt Buschi einen Einblick in seine ganz
   persönliche Tool-Sammlung. Er erzählt, mit welchen KI-Werkzeugen er täglich
   arbeitet – von ChatGPT bis Cursor – und wofür er s...
-publishDate: '2025-05-01'
+publishDate: '2025-05-10'
 image: /Der Universal-Adapter für KI-Systeme.jpg
 category: blog
 author: michael_busch
@@ -40,6 +40,10 @@ Das System besteht aus zwei Hauptkomponenten:
 2. **MCP-Server**: Ein kleines Programm, das als Vermittler zwischen der KI und externen Systemen fungiert
 
 Die MCP-Server werden oft von den Herstellern der jeweiligen Dienste bereitgestellt und können in einem zentralen Verzeichnis gefunden werden. Diese Server ermöglichen es der KI, direkt mit Ihren Daten zu interagieren – sei es in Datenbanken, Dateisystemen oder anderen Diensten.
+
+<div>
+<script id="letscast-player-f0cd4e03" src="https://letscast.fm/podcasts/die-ki-kantine-der-entwickler-podcast-ueber-kuenstliche-intelligenz-9939bf3a/episodes/mcp-der-universaladapter-fuer-ki/player.js"></script>
+</div>
 
 ## Ein praktisches Beispiel
 

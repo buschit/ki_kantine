@@ -34,6 +34,8 @@ Ein besonders treffendes Zitat aus einem Artikel, der mich kürzlich zum Nachden
 
 > "Wir erschaffen eine Generation von Entwicklern, die sehr schnell im Shipping sind, aber sie können überhaupt nicht mehr erklären, warum der Code überhaupt funktioniert."
 
+<div><script id="letscast-player-69175a01" src="https://letscast.fm/podcasts/die-ki-kantine-der-entwickler-podcast-ueber-kuenstliche-intelligenz-9939bf3a/episodes/ki-beim-coden-schnell-ist-nicht-gleich-schlau/player.js"></script></div>
+
 ## Das Navi-Syndrom
 
 Dieses Phänomen erinnert an das Navigieren mit GPS: Du kommst am Ziel an, aber du hast keine Ahnung, wie du dort hingekommen bist. Du könntest den Weg nicht aus dem Gedächtnis nachfahren. Es ist ironisch, dass viele KI-Assistenten wie GitHub Copilot sich tatsächlich als "Co-Piloten" bezeichnen – denn genau wie bei einem Navi kann die ständige Abhängigkeit dazu führen, dass wir unsere eigenen Navigationsfähigkeiten verlieren.
