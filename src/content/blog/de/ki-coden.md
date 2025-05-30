@@ -7,7 +7,7 @@ excerpt: >-
   wie Copilot, ChatGPT oder Cursor unsere Programmiergeschwindigkeit steigern –
   aber dabei unser Verständnis und unser Handwerk ausbremsen. 
 publishDate: '2025-05-20'
-image: '/Schneller, aber flacher.jpg'
+image: '/images/Schneller_aber_flacher.jpg'
 category: blog
 author: michael_busch
 tags: []

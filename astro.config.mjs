@@ -25,4 +25,7 @@ export default defineConfig({
       },
     },
   },
+  redirects: {
+    '/de': '/',
+  },
 });

@@ -61,8 +61,8 @@ async function translateText(text) {
         {
           headers: {
             'Authorization': `Bearer ${process.env.OPENROUTER_API_KEY}`,
-            'HTTP-Referer': 'https://architektourist.de',
-            'X-Title': 'Architektourist'
+            'HTTP-Referer': 'https://ki-kantine.de',
+            'X-Title': 'Ki Kantine'
           }
         }
       );
@@ -95,10 +95,14 @@ async function translatePost(filename) {
 
   try {
     // Übersetze den Titel für den neuen Slug
-    const baseSlug = filename.match(/^\d+-(.+)\.md$/)[1];
+    const baseSlug = filename.match(/^\d+-(.+)\.md$/)?.[1] || slugify(data.title, {lower: true, strict: true, locale: 'en', remove: /[*+~.()'"!:@]/g});
     const translatedSlug = await translateAndSlugify(baseSlug);
-    const episodeNumber = filename.match(/^(\d+)-/)[1];
-    const newFilename = `${episodeNumber}-${translatedSlug}.md`;
+    const episodeNumber = data.episode;
+    if (typeof episodeNumber !== 'number') {
+      console.warn(`Skipping translation for ${filename} because episode number is not a number.`);
+      return;
+    }
+    const newFilename = `${String(episodeNumber).padStart(2, '0')}-${translatedSlug}.md`;
     const enFilePath = path.join(EN_BLOG_DIR, newFilename);
 
     // Translate frontmatter
@@ -159,10 +163,16 @@ async function main() {
   const files = fs.readdirSync(DE_BLOG_DIR);
   const newFiles = files.filter(file => {
     if (file.endsWith('.md')) {
-      const match = file.match(/^(\d+)-/);
-      if (match) {
-        const episodeNumber = parseInt(match[1], 10);
-        return !existingEnEpisodeNumbers.includes(episodeNumber);
+      try {
+        const filePath = path.join(DE_BLOG_DIR, file);
+        const fileContent = fs.readFileSync(filePath, 'utf-8');
+        const { data } = matter(fileContent);
+        const episodeNumber = data.episode;
+        // Only translate if episode number exists and is not already translated
+        return typeof episodeNumber === 'number' && !existingEnEpisodeNumbers.includes(episodeNumber);
+      } catch (error) {
+        console.error(`Error reading file ${file} for filtering:`, error);
+        return false; // Exclude file if reading fails
       }
     }
     return false;

@@ -6,7 +6,7 @@ excerpt: >-
   Buschi erzählt, wie er KI-Tools wie ChatGPT, Claude, v0, Cursor & Co. im
   Alltag nutzt
 publishDate: '2025-05-01'
-image: /ein-werkzeugkoffer-in-der-ecke.jpg
+image: /images/ki_werkzeuge.jpg
 category: blog
 author: michael_busch
 tags: []

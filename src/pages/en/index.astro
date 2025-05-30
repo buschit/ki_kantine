@@ -10,11 +10,13 @@ export async function getStaticPaths() {
 }
 
 const posts = await getCollection("blog", ({ id }) => id.startsWith("en/"));
-const latestPosts = posts.sort(
-    (a, b) =>
-        new Date(b.data.publishDate).valueOf() -
-        new Date(a.data.publishDate).valueOf()
-);
+const latestPosts = posts
+    .filter((post) => post.data.display !== 0)
+    .sort(
+        (a, b) =>
+            new Date(b.data.publishDate).valueOf() -
+            new Date(a.data.publishDate).valueOf()
+    );
 
 interface Props {
     posts: { data: BlogPost; slug: string }[];

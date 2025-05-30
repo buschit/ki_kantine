@@ -137,15 +137,63 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ki-kantine.de/de/test</loc>
+    <loc>https://ki-kantine.de/de/09-die-letzte-website-wie-ki-das-internet-umbaut</loc>
+    <lastmod>2025-05-28T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/09-die-letzte-website-wie-ki-das-internet-umbaut"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/09-die-letzte-website-wie-ki-das-internet-umbaut.jpg</image:loc>
+      <image:title>Die letzte Website – Wie KI das Internet umbaut</image:title>
+      <image:caption>&nbsp;ChatGPT gehört inzwischen zu den meistbesuchten Websites der Welt – während klassische Webseiten immer mehr Besucher verlieren. In dieser Folge der KI Kantine erklärt Buschi, warum KI-Chatbots w...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/2025-05-27-prompt-engineering</loc>
+    <lastmod>2025-05-27T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/2025-05-27-prompt-engineering"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/die_ki_kantine_cover.jpg</image:loc>
+      <image:title>Prompt Engineering</image:title>
+      <image:caption></image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/ki-coden</loc>
+    <lastmod>2025-05-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/ki-coden"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/Schneller_aber_flacher.jpg</image:loc>
+      <image:title>KI und Coding: Werden wir schneller, aber flacher?</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht es um ein unangenehmes Thema: Wie KI-Tools wie Copilot, ChatGPT oder Cursor unsere Programmiergeschwindigkeit steigern – aber dabei unser Verständnis und unser Handwerk ausbremsen. </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/mcp</loc>
+    <lastmod>2025-05-10T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/mcp"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/Der-Universal-Adapter-fur-KI-Systeme.jpg</image:loc>
+      <image:title>MCP: Der Universal-Adapter für KI-Systeme</image:title>
+      <image:caption>In dieser Episode der KI Kantine gibt Buschi einen Einblick in seine ganz persönliche Tool-Sammlung. Er erzählt, mit welchen KI-Werkzeugen er täglich arbeitet – von ChatGPT bis Cursor – und wofür er s...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/meine-ki-tools</loc>
     <lastmod>2025-05-01T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/test"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/meine-ki-tools"/>
     <image:image>
-      <image:loc>https://ki-kantine.de/ein-regal-mit-vielen-akten-und-kartons--unsortiert.png</image:loc>
-      <image:title>MCP: Der Universal-Adapter für KI-Systeme</image:title>
-      <image:caption>In dieser Episode der KI Kantine gibt Buschi einen Einblick in seine ganz persönliche Tool-Sammlung. Er erzählt, mit welchen KI-Werkzeugen er täglich arbeitet – von ChatGPT bis Cursor – und wofür er s...</image:caption>
+      <image:loc>https://ki-kantine.de/images/ki_werkzeuge.jpg</image:loc>
+      <image:title>Mein KI Tools</image:title>
+      <image:caption>Buschi erzählt, wie er KI-Tools wie ChatGPT, Claude, v0, Cursor & Co. im Alltag nutzt</image:caption>
     </image:image>
   </url>
   <url>
@@ -273,6 +321,75 @@
 </image:title>
       <image:caption>In this episode of the KI Kantine, we discuss an uncomfortable topic: How KI tools like Copilot, ChatGPT, or Cursor increase our programming speed – but at the cost of our understanding and our hand...
 </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/09-the-last-website-how-ki-rebuilds-the-internet</loc>
+    <lastmod>2025-05-28T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/09-the-last-website-how-ki-rebuilds-the-internet"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/09-die-letzte-website-wie-ki-das-internet-umbaut.jpg</image:loc>
+      <image:title>The Last Website – How AI is Rebuilding the Internet
+</image:title>
+      <image:caption>ChatGPT is now among the most visited websites in the world – while classic websites are losing more and more visitors. In this episode of the AI Kantine, Buschi explains why AI chatbots w...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/100-mcp-the-universal-adapter-for-ki-systems</loc>
+    <lastmod>2025-05-10T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/100-mcp-the-universal-adapter-for-ki-systems"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/Der-Universal-Adapter-fur-KI-Systeme.jpg</image:loc>
+      <image:title>MCP: The Universal Adapter for AI Systems
+</image:title>
+      <image:caption>In this episode of the KI Kantine, Buschi provides an insight into his very personal tool collection. He discusses the AI tools he works with daily – from ChatGPT to Cursor – and what he uses them for...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/101-ki-und-coding-werden-wir-schneller-aber-flacher</loc>
+    <lastmod>2025-05-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/101-ki-und-coding-werden-wir-schneller-aber-flacher"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/Schneller_aber_flacher.jpg</image:loc>
+      <image:title>KI and Coding: Will we become faster, but flatter?
+</image:title>
+      <image:caption>This episode of the AI Kantine tackles an uncomfortable topic: how KI tools like Copilot, ChatGPT, or Cursor increase our programming speed – but simultaneously hinder our understanding and craftsmanship.
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/102-my-ki-tools</loc>
+    <lastmod>2025-05-01T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/102-my-ki-tools"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/ki_werkzeuge.jpg</image:loc>
+      <image:title>My KI Tools
+</image:title>
+      <image:caption>Buschi tells how he uses AI tools like ChatGPT, Claude, v0, Cursor, & Co. in his daily life.
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/103-05-27-prompt-engineering</loc>
+    <lastmod>2025-05-27T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/103-05-27-prompt-engineering"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/die_ki_kantine_cover.jpg</image:loc>
+      <image:title>Prompt Engineering
+</image:title>
+      <image:caption></image:caption>
     </image:image>
   </url>
 </urlset>

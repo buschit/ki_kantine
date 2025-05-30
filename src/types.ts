@@ -23,6 +23,7 @@ export interface BlogPost {
   link?: string;
   episode?: number;
   audioUrl?: string;
+  display?: number; // Optional display field
 }
 
 export interface Menu {

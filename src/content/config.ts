@@ -13,7 +13,8 @@ const blog = defineCollection({
     duration: z.string().optional(),
     link: z.string().optional(),
     episode: z.number().optional(),
-    audioUrl: z.string().optional()
+    audioUrl: z.string().optional(),
+    display: z.number().optional()
   }),
 });
 

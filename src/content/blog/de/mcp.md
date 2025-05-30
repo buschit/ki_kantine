@@ -7,7 +7,7 @@ excerpt: >-
   persönliche Tool-Sammlung. Er erzählt, mit welchen KI-Werkzeugen er täglich
   arbeitet – von ChatGPT bis Cursor – und wofür er s...
 publishDate: '2025-05-10'
-image: /Der Universal-Adapter für KI-Systeme.jpg
+image: /images/Der-Universal-Adapter-fur-KI-Systeme.jpg
 category: blog
 author: michael_busch
 tags: []

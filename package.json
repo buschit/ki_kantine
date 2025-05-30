@@ -11,13 +11,13 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^4.2.5",
-    "@astrojs/sitemap": "^3.3.1",
+    "@astrojs/mdx": "^4.3.0",
+    "@astrojs/sitemap": "^3.4.0",
     "@astrojs/tailwind": "^6.0.2",
     "@astrojs/ts-plugin": "^1.10.4",
     "@fontsource-variable/inter": "^5.0.18",
     "@iconify-json/heroicons": "^1.1.21",
-    "astro": "^5.7.5",
+    "astro": "^5.8.0",
     "astro-color-scheme": "^1.1.5",
     "astro-icon": "^1.1.0",
     "astro-seo": "^0.8.4",
