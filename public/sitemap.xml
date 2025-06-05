@@ -149,6 +149,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/11-taeuschung-erpressung-abschaltverweigerung-ki-wird-unheimlich</loc>
+    <lastmod>2025-06-04T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/11-taeuschung-erpressung-abschaltverweigerung-ki-wird-unheimlich"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/11-taeuschung-erpressung-abschaltverweigerung-ki-wird-unheimlich.jpg</image:loc>
+      <image:title>Täuschung, Erpressung, Abschaltverweigerung – KI wird unheimlich</image:title>
+      <image:caption>&nbsp;In dieser Folge der KI Kantine wird es ernst: Buschi berichtet von neuen Studien zu fortgeschrittenen KI-Modellen, die sich alles andere als harmlos verhalten. Es geht um Täuschung, Erpressung u...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/2025-05-27-prompt-engineering</loc>
     <lastmod>2025-05-27T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -390,6 +402,20 @@
       <image:title>Prompt Engineering
 </image:title>
       <image:caption></image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/11-deception-extortion-refusal-to-switch-off-ai-is-becoming-uncanny</loc>
+    <lastmod>2025-06-04T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/11-deception-extortion-refusal-to-switch-off-ai-is-becoming-uncanny"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/11-taeuschung-erpressung-abschaltverweigerung-ki-wird-unheimlich.jpg</image:loc>
+      <image:title>Deception, extortion, denial of service – AI is becoming unsettling.
+</image:title>
+      <image:caption>In this episode of the KI Kantine, things get serious: Buschi reports on new studies of advanced AI models that are anything but harmless.  It's about deception, extortion and...
+</image:caption>
     </image:image>
   </url>
 </urlset>
