@@ -1,6 +1,6 @@
 ---
 title: "Die letzte Website – Wie KI das Internet umbaut"
-excerpt: "&nbsp;ChatGPT gehört inzwischen zu den meistbesuchten Websites der Welt – während klassische Webseiten immer mehr Besucher verlieren. In dieser Folge der KI Kantine erklärt Buschi, warum KI-Chatbots w..."
+excerpt: "ChatGPT gehört inzwischen zu den meistbesuchten Websites der Welt – während klassische Webseiten immer mehr Besucher verlieren. In dieser Folge der KI Kantine erklärt Buschi, warum KI-Chatbots w..."
 description: "KI Kantine Podcast: Die letzte Website – Wie KI das Internet umbaut - Ein Podcast für die Mittagspause, der hilft, bei Themen wie ki, künstliche intelligenz, chatgpt, perplexity, e-commerce, zukunft des webs, seo, bing, content-erstellung, agenten, chatbots, ki-kantine, buschi lernt ki am Ball zu bleiben."
 publishDate: "2025-05-28"
 image: "/images/episodes/09-die-letzte-website-wie-ki-das-internet-umbaut.jpg"
