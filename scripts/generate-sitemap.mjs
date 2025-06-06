@@ -126,8 +126,8 @@ async function generateSitemap() {
             if (post.image) {
                 sitemap += `    <image:image>
       <image:loc>${post.image.startsWith('http') ? post.image : `${BASE_URL}${post.image}`}</image:loc>
-      <image:title>${post.title}</image:title>
-      <image:caption>${post.excerpt || ''}</image:caption>
+      <image:title>${post.title.replace(/&nbsp;/g, ' ').replace(/&/g, '+')}</image:title>
+      <image:caption>${(post.excerpt || '').replace(/&nbsp;/g, ' ').replace(/&/g, '+')}</image:caption>
     </image:image>\n`;
             }
 
