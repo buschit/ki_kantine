@@ -149,6 +149,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/10-was-machen-eigentlich-grosse-sprachmodelle</loc>
+    <lastmod>2025-06-11T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/10-was-machen-eigentlich-grosse-sprachmodelle"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/10-was-machen-eigentlich-grosse-sprachmodelle.jpg</image:loc>
+      <image:title>Was machen eigentlich große Sprachmodelle?</image:title>
+      <image:caption> In dieser Folge der KI Kantine erklärt Buschi, wie große Sprachmodelle wie GPT unter der Haube funktionieren. Es geht um die Transformer-Architektur, um Tokenisierung, Embeddings und hochdimensi...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/11-taeuschung-erpressung-abschaltverweigerung-ki-wird-unheimlich</loc>
     <lastmod>2025-06-04T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -158,6 +170,18 @@
       <image:loc>https://ki-kantine.de/images/episodes/11-taeuschung-erpressung-abschaltverweigerung-ki-wird-unheimlich.jpg</image:loc>
       <image:title>Täuschung, Erpressung, Abschaltverweigerung – KI wird unheimlich</image:title>
       <image:caption>In dieser Folge der KI Kantine wird es ernst: Buschi berichtet von neuen Studien zu fortgeschrittenen KI-Modellen, die sich alles andere als harmlos verhalten. Es geht um Täuschung, Erpressung u...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/12-boomer-fragen-gen-z-promptet</loc>
+    <lastmod>2025-06-18T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/12-boomer-fragen-gen-z-promptet"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/12-boomer-fragen-gen-z-promptet.jpg</image:loc>
+      <image:title>Boomer fragen, Gen Z promptet</image:title>
+      <image:caption>In dieser Folge der KI Kantine spricht Buschi darüber, wie unterschiedlich verschiedene Generationen mit KI umgehen. Während die Boomer ChatGPT vor allem als clevere Suchmaschine nutzen, bauen sich St...</image:caption>
     </image:image>
   </url>
   <url>
@@ -350,6 +374,20 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/en/10-what-do-large-language-models-actually-do</loc>
+    <lastmod>2025-06-11T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/10-what-do-large-language-models-actually-do"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/10-was-machen-eigentlich-grosse-sprachmodelle.jpg</image:loc>
+      <image:title>What do large language models actually do?
+</image:title>
+      <image:caption>In this episode of the AI Kantine, Buschi explains how large language models like GPT work under the hood.  It covers the Transformer architecture, tokenization, embeddings, and high-dimensional...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/en/100-mcp-the-universal-adapter-for-ki-systems</loc>
     <lastmod>2025-05-10T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -415,6 +453,20 @@
       <image:title>Deception, extortion, denial of service – AI is becoming unsettling.
 </image:title>
       <image:caption>In this episode of the KI Kantine, things get serious: Buschi reports on new studies of advanced AI models that are anything but harmless.  It's about deception, extortion and...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/12-boomer-questions-gen-z-prompted</loc>
+    <lastmod>2025-06-18T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/12-boomer-questions-gen-z-prompted"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/12-boomer-fragen-gen-z-promptet.jpg</image:loc>
+      <image:title>Boomers ask, Gen Z prompts.
+</image:title>
+      <image:caption>In this episode of the KI Kantine, Buschi talks about how different generations interact with AI.  While Boomers primarily use ChatGPT as a clever search engine, Gen Z...
 </image:caption>
     </image:image>
   </url>
