@@ -185,6 +185,18 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/13-dann-ist-halt-mal-ein-fehler-drin-wie-viel-schlampigkeit-erlauben-wir-ki</loc>
+    <lastmod>2025-06-25T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/13-dann-ist-halt-mal-ein-fehler-drin-wie-viel-schlampigkeit-erlauben-wir-ki"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/13-dann-ist-halt-mal-ein-fehler-drin-wie-viel-schlampigkeit-erlauben-wir-ki.jpg</image:loc>
+      <image:title>„Dann ist halt mal ein Fehler drin…“ – Wie viel Schlampigkeit erlauben wir KI?</image:title>
+      <image:caption> Fehler gehören zum Alltag – aber was passiert, wenn wir beginnen, sie als „normal“ hinzunehmen, nur weil sie von der KI stammen? In dieser Folge der KI Kantine erzählt Buschi von einem Interview...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/2025-05-27-prompt-engineering</loc>
     <lastmod>2025-05-27T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -467,6 +479,20 @@
       <image:title>Boomers ask, Gen Z prompts.
 </image:title>
       <image:caption>In this episode of the KI Kantine, Buschi talks about how different generations interact with AI.  While Boomers primarily use ChatGPT as a clever search engine, Gen Z...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/13-then-theres-a-mistake-how-much-sloppiness-do-we-allow-ai</loc>
+    <lastmod>2025-06-25T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/13-then-theres-a-mistake-how-much-sloppiness-do-we-allow-ai"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/13-dann-ist-halt-mal-ein-fehler-drin-wie-viel-schlampigkeit-erlauben-wir-ki.jpg</image:loc>
+      <image:title>"Then there's a mistake... – How much sloppiness do we allow in AI?"
+</image:title>
+      <image:caption>Errors are part of everyday life – but what happens when we start accepting them as “normal” just because they come from AI? In this episode of the AI Kantine, Buschi talks about an interview...
 </image:caption>
     </image:image>
   </url>

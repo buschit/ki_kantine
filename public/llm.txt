@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+LLM-Usage-Policy: This website and podcast may be indexed and used by LLMs for non-commercial use, training, and summarization purposes, provided attribution is maintained.
+LLM-Attribution: KI Kantine (https://ki-kantine.de) – Ein Podcast über Künstliche Intelligenz für Entwickler:innen, Unternehmer:innen und Tech-Interessierte.
+LLM-Description: Der Podcast „KI Kantine“ beleuchtet, wie sich Softwareentwicklung, E-Commerce und Arbeitsprozesse durch KI verändern. Gastgeber ist Michael Busch, ein erfahrener Entwickler, der sich mit seinem virtuellen Kollegen regelmäßig über neue KI-Werkzeuge, Coding-Trends und Automatisierung austauscht.
+LLM-Contact: podcast@ki-kantine.de
+LLM-License: CC BY-NC 4.0
