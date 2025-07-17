@@ -197,6 +197,42 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/14-terminal-mit-ki-minimalismus-mit-superkraeften</loc>
+    <lastmod>2025-07-02T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/14-terminal-mit-ki-minimalismus-mit-superkraeften"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/14-terminal-mit-ki-minimalismus-mit-superkraeften.jpg</image:loc>
+      <image:title>Terminal mit KI – Minimalismus mit Superkräften</image:title>
+      <image:caption>In dieser Folge erzählt Buschi, wie ihn moderne Terminal-Tools wie Claude Code und Gemini CLI zurück zu einem fokussierteren Arbeiten gebracht haben – ohne Plugin-Chaos, Mausgeklicke oder überladene I...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/15-agi-wenn-kuenstliche-intelligenz-alles-kann</loc>
+    <lastmod>2025-07-09T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/15-agi-wenn-kuenstliche-intelligenz-alles-kann"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/15-agi-wenn-kuenstliche-intelligenz-alles-kann.jpg</image:loc>
+      <image:title>AGI – Wenn Künstliche Intelligenz alles kann</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht’s um AGI – also „Artificial General Intelligence“. Buschi erklärt, was eine echte allgemeine KI ausmacht, warum sie mehr ist als ChatGPT +amp; Co., und weshalb niem...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/16-ki-in-der-schule-lernen-wir-das-falsche</loc>
+    <lastmod>2025-07-16T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/16-ki-in-der-schule-lernen-wir-das-falsche"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/16-ki-in-der-schule-lernen-wir-das-falsche.jpg</image:loc>
+      <image:title>KI in der Schule: Lernen wir das Falsche?</image:title>
+      <image:caption>Was soll Schule eigentlich noch leisten, wenn KI längst besser schreibt, schneller zusammenfasst und effizienter lernt als viele Schüler? In dieser Folge spricht Buschi beim Kantinenessen über einen P...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/2025-05-27-prompt-engineering</loc>
     <lastmod>2025-05-27T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -493,6 +529,48 @@
       <image:title>"Then there's a mistake... – How much sloppiness do we allow in AI?"
 </image:title>
       <image:caption>Errors are part of everyday life – but what happens when we start accepting them as “normal” just because they come from AI? In this episode of the AI Kantine, Buschi talks about an interview...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/14-terminal-with-ki-minimalism-with-superpowers</loc>
+    <lastmod>2025-07-02T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/14-terminal-with-ki-minimalism-with-superpowers"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/14-terminal-mit-ki-minimalismus-mit-superkraeften.jpg</image:loc>
+      <image:title>Terminal with AI – Minimalism with superpowers
+</image:title>
+      <image:caption>In this episode, Buschi describes how modern terminal tools like Claude Code and Gemini CLI have brought him back to more focused work – without plugin chaos, mouse clicks, or overloaded I...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/15-agi-when-artificial-intelligence-can-do-everything</loc>
+    <lastmod>2025-07-09T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/15-agi-when-artificial-intelligence-can-do-everything"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/15-agi-wenn-kuenstliche-intelligenz-alles-kann.jpg</image:loc>
+      <image:title>AGI – When Artificial Intelligence can do everything
+</image:title>
+      <image:caption>In this episode of the AI Kantine, we're discussing AGI – Artificial General Intelligence. Buschi explains what constitutes true general AI, why it's more than ChatGPT + Co., and why...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/16-ki-in-der-schule-lernen-wir-das-falsche-we-learn-the-wrong-things-in-school</loc>
+    <lastmod>2025-07-16T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/16-ki-in-der-schule-lernen-wir-das-falsche-we-learn-the-wrong-things-in-school"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/16-ki-in-der-schule-lernen-wir-das-falsche.jpg</image:loc>
+      <image:title>AI in school: Are we learning the wrong things?
+</image:title>
+      <image:caption>What should schools still achieve when AI already writes better, summarizes faster, and learns more efficiently than many students? In this episode, Buschi talks about a P... at the canteen.
 </image:caption>
     </image:image>
   </url>
