@@ -233,6 +233,30 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/17-tempolimit-fuer-senior-developer-warum-ki-nicht-alle-schneller-macht</loc>
+    <lastmod>2025-07-23T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/17-tempolimit-fuer-senior-developer-warum-ki-nicht-alle-schneller-macht"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/17-tempolimit-fuer-senior-developer-warum-ki-nicht-alle-schneller-macht.jpg</image:loc>
+      <image:title>Tempolimit für Senior Developer? Warum KI nicht alle schneller macht</image:title>
+      <image:caption>In dieser Folge der KI Kantine fragt sich Buschi, warum er mit KI manchmal langsamer ist als ohne. Anlass ist eine aktuelle Studie, die zeigt: Erfahrene Entwickler verlieren im Schnitt 19 % an Effizie...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/18-automatisieren-wie-ein-nerd-aber-mit-business-nutzen</loc>
+    <lastmod>2025-07-30T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/18-automatisieren-wie-ein-nerd-aber-mit-business-nutzen"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/18-automatisieren-wie-ein-nerd-aber-mit-business-nutzen.jpg</image:loc>
+      <image:title>Automatisieren wie ein Nerd – aber mit Business-Nutzen</image:title>
+      <image:caption>In dieser Folge erzählt Buschi von seinem aktuellen Automatisierungsprojekt mit n8n und crawl4ai. Er extrahiert Artikeldaten aus einer Sitemap – vollautomatisch. Klingt nerdig? Ist es auch. Aber es ze...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/2025-05-27-prompt-engineering</loc>
     <lastmod>2025-05-27T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -571,6 +595,34 @@
       <image:title>AI in school: Are we learning the wrong things?
 </image:title>
       <image:caption>What should schools still achieve when AI already writes better, summarizes faster, and learns more efficiently than many students? In this episode, Buschi talks about a P... at the canteen.
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/17-tempo-limit-for-senior-developer-why-ai-doesnt-make-everyone-faster</loc>
+    <lastmod>2025-07-23T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/17-tempo-limit-for-senior-developer-why-ai-doesnt-make-everyone-faster"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/17-tempolimit-fuer-senior-developer-warum-ki-nicht-alle-schneller-macht.jpg</image:loc>
+      <image:title>Speed limit for Senior Developer? Why AI won't make everyone faster
+</image:title>
+      <image:caption>In this episode of the KI Kantine, Buschi wonders why he's sometimes slower with AI than without.  The impetus is a recent study showing: experienced developers lose an average of 19% in efficiency...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/18-automate-like-a-nerd-but-with-business-benefit</loc>
+    <lastmod>2025-07-30T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/18-automate-like-a-nerd-but-with-business-benefit"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/18-automatisieren-wie-ein-nerd-aber-mit-business-nutzen.jpg</image:loc>
+      <image:title>Automate like a nerd – but with business benefits.
+</image:title>
+      <image:caption>In this episode, Buschi talks about his current automation project with n8n and crawl4ai. He extracts article data from a sitemap – fully automatically. Sounds nerdy? It is. But it shows...
 </image:caption>
     </image:image>
   </url>
