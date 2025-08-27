@@ -257,6 +257,30 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/19-boerse-ohne-bauchgefuehl-wie-ki-rational-investiert</loc>
+    <lastmod>2025-08-06T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/19-boerse-ohne-bauchgefuehl-wie-ki-rational-investiert"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/19-boerse-ohne-bauchgefuehl-wie-ki-rational-investiert.jpg</image:loc>
+      <image:title>Börse ohne Bauchgefühl – wie KI rational investiert</image:title>
+      <image:caption>Kann ChatGPT helfen, bessere Entscheidungen an der Börse zu treffen? In dieser Folge der KI Kantine erzählt Buschi von seinen eigenen Erfahrungen im Aktienhandel mit KI-Unterstützung – rational, emoti...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/20-gpt-5-ist-da-aber-warum-fuehlt-es-sich-duemmer-an</loc>
+    <lastmod>2025-08-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/20-gpt-5-ist-da-aber-warum-fuehlt-es-sich-duemmer-an"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/20-gpt-5-ist-da-aber-warum-fuehlt-es-sich-duemmer-an.jpg</image:loc>
+      <image:title>GPT-5 ist da – aber warum fühlt es sich dümmer an?</image:title>
+      <image:caption>In dieser Folge der KI Kantine erzählt Buschi ungefiltert von seinen ersten Tagen mit GPT-5 – und warum ihn das neue Modell zunächst eher enttäuscht hat. Er spricht darüber, wie schwer es ist, das „ri...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/2025-05-27-prompt-engineering</loc>
     <lastmod>2025-05-27T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -266,6 +290,30 @@
       <image:loc>https://ki-kantine.de/images/die_ki_kantine_cover.jpg</image:loc>
       <image:title>Prompt Engineering</image:title>
       <image:caption></image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/21-von-seo-zu-geo-warum-du-jetzt-fuer-maschinen-schreiben-solltest</loc>
+    <lastmod>2025-08-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/21-von-seo-zu-geo-warum-du-jetzt-fuer-maschinen-schreiben-solltest"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/21-von-seo-zu-geo-warum-du-jetzt-fuer-maschinen-schreiben-solltest.jpg</image:loc>
+      <image:title>Von SEO zu GEO: Warum du jetzt für Maschinen schreiben solltest</image:title>
+      <image:caption>Früher haben wir für Menschen geschrieben und gehofft, dass Google das versteht. Heute schreiben wir für Maschinen, damit sie es den Menschen erklären.  In dieser Folge erzählt Buschi in der...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/22-95-scheitern-oder-einfach-nur-schlecht-gemessen</loc>
+    <lastmod>2025-08-27T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/22-95-scheitern-oder-einfach-nur-schlecht-gemessen"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/22-95-scheitern-oder-einfach-nur-schlecht-gemessen.jpg</image:loc>
+      <image:title>95 % scheitern – oder einfach nur schlecht gemessen?</image:title>
+      <image:caption>„95 % der GenAI-Projekte scheitern!“ – diese Schlagzeile wurde tausendfach auf LinkedIn geteilt und hat sogar die Börsenkurse bewegt. Doch was steht eigentlich wirklich in dem viel zitierten MIT-Beric...</image:caption>
     </image:image>
   </url>
   <url>
@@ -623,6 +671,62 @@
       <image:title>Automate like a nerd – but with business benefits.
 </image:title>
       <image:caption>In this episode, Buschi talks about his current automation project with n8n and crawl4ai. He extracts article data from a sitemap – fully automatically. Sounds nerdy? It is. But it shows...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/19-exchange-without-gut-feeling-how-ki-invests-rationally</loc>
+    <lastmod>2025-08-06T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/19-exchange-without-gut-feeling-how-ki-invests-rationally"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/19-boerse-ohne-bauchgefuehl-wie-ki-rational-investiert.jpg</image:loc>
+      <image:title>Stock exchange without gut feeling – how AI invests rationally
+</image:title>
+      <image:caption>Can ChatGPT help make better stock market decisions? In this episode of the AI Kantine, Buschi tells about his own experiences in stock trading with AI assistance – rational, emoti...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/20-gpt-5-is-here-but-why-does-it-feel-stupider</loc>
+    <lastmod>2025-08-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/20-gpt-5-is-here-but-why-does-it-feel-stupider"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/20-gpt-5-ist-da-aber-warum-fuehlt-es-sich-duemmer-an.jpg</image:loc>
+      <image:title>GPT-5 is here – but why does it feel dumber?
+</image:title>
+      <image:caption>In this episode of the AI Kantine, Buschi talks unfiltered about his first days with GPT-5 – and why the new model initially disappointed him. He discusses how difficult it is to get the "ri...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/21-from-seo-to-geo-why-you-should-write-for-machines-now</loc>
+    <lastmod>2025-08-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/21-from-seo-to-geo-why-you-should-write-for-machines-now"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/21-von-seo-zu-geo-warum-du-jetzt-fuer-maschinen-schreiben-solltest.jpg</image:loc>
+      <image:title>From SEO to GEO: Why you should write for machines now
+</image:title>
+      <image:caption>Previously, we wrote for people and hoped Google would understand. Today, we write for machines so they can explain it to people.  In this episode, Buschi talks in the...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/22-95-failure-or-simply-poorly-measured</loc>
+    <lastmod>2025-08-27T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/22-95-failure-or-simply-poorly-measured"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/22-95-scheitern-oder-einfach-nur-schlecht-gemessen.jpg</image:loc>
+      <image:title>95% fail – or simply poorly measured?
+</image:title>
+      <image:caption>"95% of GenAI projects fail!" – this headline was shared thousands of times on LinkedIn and even moved stock prices. But what does the much-cited MIT report actually say...?
 </image:caption>
     </image:image>
   </url>
