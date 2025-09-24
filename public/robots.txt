@@ -6,4 +6,4 @@ Allow: /de/
 Allow: /en/
 
 # Sitemap
-Sitemap: https://ki-kantine.de/sitemap.xml
+Sitemap: https://ki-kantine.de/sitemap.xml 
