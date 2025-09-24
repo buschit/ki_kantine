@@ -317,6 +317,54 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/23-spezialisten-fuers-sprachmodell-lora-und-finetuning-erklaert</loc>
+    <lastmod>2025-09-03T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/23-spezialisten-fuers-sprachmodell-lora-und-finetuning-erklaert"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/23-spezialisten-fuers-sprachmodell-lora-und-finetuning-erklaert.jpg</image:loc>
+      <image:title>Spezialisten fürs Sprachmodell – LoRA und Finetuning erklärt</image:title>
+      <image:caption>In dieser Folge der KI Kantine erklärt Buschi, warum man ein Sprachmodell nicht immer komplett neu trainieren muss, um es schlauer zu machen. Statt alle Mitarbeiter in einem riesigen Bürogebäude umzus...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/24-von-deepseek-zu-vibe-coding-das-neue-genai-ranking</loc>
+    <lastmod>2025-09-10T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/24-von-deepseek-zu-vibe-coding-das-neue-genai-ranking"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/24-von-deepseek-zu-vibe-coding-das-neue-genai-ranking.jpg</image:loc>
+      <image:title>Von Deepseek zu Vibe Coding – das neue GenAI-Ranking</image:title>
+      <image:caption>Vor sechs Monaten war Deepseek noch der Shootingstar, heute spricht kaum noch jemand davon. Stattdessen erlebt Google ein starkes Comeback mit gleich vier Apps in den Top 50 – darunter Gemini und Note...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/25-nano-banana-googles-neue-bild-ki-in-der-kantine</loc>
+    <lastmod>2025-09-17T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/25-nano-banana-googles-neue-bild-ki-in-der-kantine"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/25-nano-banana-googles-neue-bild-ki-in-der-kantine.jpg</image:loc>
+      <image:title>Nano Banana: Googles neue Bild-KI in der Kantine</image:title>
+      <image:caption>In dieser Folge der KI Kantine spricht Buschi mit seinem Kollegen über „Nano Banana“, Googles neue Bild-KI auf Basis von Gemini 2.5 Flash Image. Was zunächst nach Obst klingt, entpuppt sich als ein mä...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/26-chatgpt-vs-claude-was-wir-wirklich-mit-ki-machen</loc>
+    <lastmod>2025-09-24T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/26-chatgpt-vs-claude-was-wir-wirklich-mit-ki-machen"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/26-chatgpt-vs-claude-was-wir-wirklich-mit-ki-machen.jpg</image:loc>
+      <image:title>ChatGPT vs. Claude – Was wir wirklich mit KI machen</image:title>
+      <image:caption>In dieser Folge der KI Kantine spricht Buschi mit seinem Kollegen beim Mittagessen über die neue OpenAI-Studie zum Nutzungsverhalten von ChatGPT – und den Vergleich mit Claude von Anthropic. Sie schau...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/ki-coden</loc>
     <lastmod>2025-05-20T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -727,6 +775,62 @@
       <image:title>95% fail – or simply poorly measured?
 </image:title>
       <image:caption>"95% of GenAI projects fail!" – this headline was shared thousands of times on LinkedIn and even moved stock prices. But what does the much-cited MIT report actually say...?
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/23-specialists-for-language-model-lora-and-finetuning-explained</loc>
+    <lastmod>2025-09-03T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/23-specialists-for-language-model-lora-and-finetuning-explained"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/23-spezialisten-fuers-sprachmodell-lora-und-finetuning-erklaert.jpg</image:loc>
+      <image:title>Specialists for the language model – LoRA and fine-tuning explained
+</image:title>
+      <image:caption>In this episode of the AI Kantine, Buschi explains why you don't always need to completely retrain a language model to make it smarter. Instead of moving all the employees to a massive office building...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/24-von-deepseek-to-vibe-coding-the-new-genai-ranking</loc>
+    <lastmod>2025-09-10T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/24-von-deepseek-to-vibe-coding-the-new-genai-ranking"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/24-von-deepseek-zu-vibe-coding-das-neue-genai-ranking.jpg</image:loc>
+      <image:title>From Deepseek to Vibe Coding – the new GenAI ranking
+</image:title>
+      <image:caption>Six months ago, Deepseek was the rising star; today, hardly anyone mentions it.  Instead, Google is experiencing a strong comeback, with four apps in the top 50 – including Gemini and Note.
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/25-nano-banana-googles-new-image-ai-in-the-canteen</loc>
+    <lastmod>2025-09-17T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/25-nano-banana-googles-new-image-ai-in-the-canteen"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/25-nano-banana-googles-neue-bild-ki-in-der-kantine.jpg</image:loc>
+      <image:title>Nano Banana: Google's new image AI in the canteen
+</image:title>
+      <image:caption>In this episode of the AI Kantine, Buschi talks to his colleague about "Nano Banana," Google's new image AI based on Gemini 2.5 Flash Image.  What initially sounds like fruit, turns out to be a rather...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/26-chatgpt-vs-claude-what-we-really-do-with-ai</loc>
+    <lastmod>2025-09-24T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/26-chatgpt-vs-claude-what-we-really-do-with-ai"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/26-chatgpt-vs-claude-was-wir-wirklich-mit-ki-machen.jpg</image:loc>
+      <image:title>ChatGPT vs. Claude – What we really do with AI
+</image:title>
+      <image:caption>In this episode of the KI Kantine, Buschi talks to his colleague at lunch about the new OpenAI study on ChatGPT usage patterns – and the comparison with Claude from Anthropic. They look...
 </image:caption>
     </image:image>
   </url>
