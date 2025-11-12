@@ -1,0 +1,120 @@
+{
+  "name": "KI Kantine – Wochenbriefing (n8n 1.118+)",
+  "nodes": [
+    {
+      "parameters": {
+        "triggerTimes": [
+          {
+            "hour": 9,
+            "minute": 0,
+            "weekday": "4"
+          }
+        ]
+      },
+      "id": "Cron1",
+      "name": "Donnerstag 09:00",
+      "type": "n8n-nodes-base.cron",
+      "typeVersion": 2,
+      "position": [260, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://news.google.com/rss/search?q=%22KI%22%20OR%20%22GPT%22%20OR%20%22Large%20Language%20Model%22%20when%3A7d&hl=de&gl=DE&ceid=DE%3Ade",
+        "responseFormat": "string"
+      },
+      "id": "HttpRequest1",
+      "name": "Google News RSS (KI)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4,
+      "position": [520, 300]
+    },
+    {
+      "parameters": {
+        "action": "xmlToJson",
+        "propertyName": "body"
+      },
+      "id": "Xml1",
+      "name": "XML → JSON",
+      "type": "n8n-nodes-base.xml",
+      "typeVersion": 3,
+      "position": [740, 300]
+    },
+    {
+      "parameters": {
+        "functionCode": "const itemsRaw = $json.body?.rss?.channel?.item || [];\nconst cleaned = itemsRaw.slice(0,20).map(i => ({\n  title: Array.isArray(i.title)? i.title[0] : i.title,\n  link: Array.isArray(i.link)? i.link[0] : i.link,\n  source: Array.isArray(i.source)? (i.source[0]?._ || i.source[0]) : i.source,\n  pubDate: Array.isArray(i.pubDate)? i.pubDate[0] : i.pubDate\n}));\nreturn [{ json: { list: cleaned } }];"
+      },
+      "id": "Function1",
+      "name": "Feeds bereinigen",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 2,
+      "position": [950, 300]
+    },
+    {
+      "parameters": {
+        "model": "gpt-5",
+        "systemPrompt": "Du bist Redaktionsassistent der Podcast-Reihe 'KI Kantine'. Wähle aus der Liste die 3–5 wichtigsten KI-Themen der Woche für Entwickler, Unternehmer und Technikinteressierte. Schreibe ein 5-minütiges Feierabend-Skript im Stil von Buschi (Thomas holt ihn ab, kurze Gespräche, sachlich-locker, deutsch).",
+        "userMessage": "Hier ist die Nachrichtenliste:\\n{{ $json.list.map(i => `• ${i.title} — ${i.source||\"\"} — ${i.link}`).join('\\n') }}"
+      },
+      "id": "OpenAI1",
+      "name": "GPT-5: Themenauswahl & Skript",
+      "type": "n8n-nodes-base.aiChat",
+      "typeVersion": 2,
+      "position": [1180, 300],
+      "credentials": {
+        "openAiApi": {
+          "id": "YOUR_OPENAI_CREDENTIAL_ID"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "fromEmail": "podcast@ki-kantine.de",
+        "toEmail": "podcast@ki-kantine.de",
+        "subject": "KI Kantine – Wochenthemen",
+        "text": "{{ $json.text }}"
+      },
+      "id": "Email1",
+      "name": "E-Mail versenden",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 3,
+      "position": [1400, 300],
+      "credentials": {
+        "smtp": {
+          "id": "YOUR_SMTP_CREDENTIAL_ID"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "functionCode": "return [{ json: { text: $json.completion || $json.text || $json.output || $json.response || 'Kein Text erhalten' } }];"
+      },
+      "id": "NormalizeAI",
+      "name": "AI-Output normalisieren",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 2,
+      "position": [1320, 300]
+    }
+  ],
+  "connections": {
+    "Donnerstag 09:00": {
+      "main": [[{ "node": "Google News RSS (KI)", "type": "main", "index": 0 }]]
+    },
+    "Google News RSS (KI)": {
+      "main": [[{ "node": "XML → JSON", "type": "main", "index": 0 }]]
+    },
+    "XML → JSON": {
+      "main": [[{ "node": "Feeds bereinigen", "type": "main", "index": 0 }]]
+    },
+    "Feeds bereinigen": {
+      "main": [[{ "node": "GPT-5: Themenauswahl & Skript", "type": "main", "index": 0 }]]
+    },
+    "GPT-5: Themenauswahl & Skript": {
+      "main": [[{ "node": "AI-Output normalisieren", "type": "main", "index": 0 }]]
+    },
+    "AI-Output normalisieren": {
+      "main": [[{ "node": "E-Mail versenden", "type": "main", "index": 0 }]]
+    }
+  },
+  "active": true
+}
+

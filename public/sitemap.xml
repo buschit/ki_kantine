@@ -365,6 +365,97 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/27-mein-ki-projekt-teil-1-vom-prompt-zur-plattform</loc>
+    <lastmod>2025-10-01T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/27-mein-ki-projekt-teil-1-vom-prompt-zur-plattform"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/27-mein-ki-projekt-teil-1-vom-prompt-zur-plattform"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/27-mein-ki-projekt-teil-1-vom-prompt-zur-plattform.jpg</image:loc>
+      <image:title>Mein KI-Projekt (Teil 1): Vom Prompt zur Plattform</image:title>
+      <image:caption>In dieser Folge nimmt Buschi uns mit auf die Reise seines aktuellen KI-Projekts – von der ersten Idee über die Tools bis zum funktionierenden MVP. Er erklärt, warum die vermeintlichen „2-Stunden-SaaS“...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/28-ki-workflow-so-funktioniert-mein-empfehlungssystem-teil-2</loc>
+    <lastmod>2025-10-08T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/28-ki-workflow-so-funktioniert-mein-empfehlungssystem-teil-2"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/28-ki-workflow-so-funktioniert-mein-empfehlungssystem-teil-2"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/28-ki-workflow-so-funktioniert-mein-empfehlungssystem-teil-2.jpg</image:loc>
+      <image:title>KI-Workflow: So funktioniert mein Empfehlungssystem (Teil 2)</image:title>
+      <image:caption>In dieser Folge der KI Kantine erklärt Buschi, wie sein KI-gestütztes Empfehlungssystem für Online-Shops technisch funktioniert. Er beschreibt die Rolle von Embeddings, Payload-Filtern und Vektordaten...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/29-die-ki-blase-6-anzeichen-die-zur-vorsicht-mahnen</loc>
+    <lastmod>2025-10-15T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/29-die-ki-blase-6-anzeichen-die-zur-vorsicht-mahnen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/29-die-ki-blase-6-anzeichen-die-zur-vorsicht-mahnen"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/29-die-ki-blase-6-anzeichen-die-zur-vorsicht-mahnen.jpg</image:loc>
+      <image:title>Die KI-Blase – 6 Anzeichen, die zur Vorsicht mahnen</image:title>
+      <image:caption>In dieser Folge der KI Kantine spricht Buschi mit seinem Kollegen über die wachsende Sorge, dass der aktuelle KI-Hype an der Börse zu einer Spekulationsblase führen könnte. Anhand von klaren Warn...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/30-doch-keine-blase-warum-der-ki-boom-real-ist</loc>
+    <lastmod>2025-10-22T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/30-doch-keine-blase-warum-der-ki-boom-real-ist"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/30-doch-keine-blase-warum-der-ki-boom-real-ist"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/30-doch-keine-blase-warum-der-ki-boom-real-ist.jpg</image:loc>
+      <image:title>Doch keine Blase – warum der KI-Boom real ist</image:title>
+      <image:caption>Nach der letzten Folge über die möglichen Warnzeichen einer KI-Blase widmet sich Buschi diesmal der Gegenseite: den Argumenten, die gegen eine spekulative Überhitzung sprechen. Er zeigt, warum da...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/31-atlas-comet-die-neue-generation-der-ki-browser</loc>
+    <lastmod>2025-10-29T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/31-atlas-comet-die-neue-generation-der-ki-browser"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/31-atlas-comet-die-neue-generation-der-ki-browser"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/31-atlas-comet-die-neue-generation-der-ki-browser.jpg</image:loc>
+      <image:title>Atlas + Comet – die neue Generation der KI-Browser</image:title>
+      <image:caption>Buschi erinnert sich an die alten Zeiten des Internets – von Mosaic über Netscape bis Chrome – und entdeckt, dass sich das Browser-Rad wieder neu dreht. Diesmal heißen die Konkurrenten nicht Firefox o...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/32-vom-prompt-zum-kontext-wie-ki-jetzt-wirklich-versteht-worum-es-geht</loc>
+    <lastmod>2025-11-05T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/32-vom-prompt-zum-kontext-wie-ki-jetzt-wirklich-versteht-worum-es-geht"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/32-vom-prompt-zum-kontext-wie-ki-jetzt-wirklich-versteht-worum-es-geht"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/32-vom-prompt-zum-kontext-wie-ki-jetzt-wirklich-versteht-worum-es-geht.jpg</image:loc>
+      <image:title>Vom Prompt zum Kontext – wie KI jetzt wirklich versteht, worum es geht</image:title>
+      <image:caption>Die Art, wie wir mit KI arbeiten, verändert sich grundlegend. Statt immer neue Prompts zu schreiben, lernen wir, den gesamten Kontext zu gestalten, in dem KI arbeitet – also das, was sie weiß, bevor s...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/33-cursor-20-zwischen-denken-und-delegieren</loc>
+    <lastmod>2025-11-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/33-cursor-20-zwischen-denken-und-delegieren"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/33-cursor-20-zwischen-denken-und-delegieren"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/33-cursor-20-zwischen-denken-und-delegieren.jpg</image:loc>
+      <image:title>Cursor 2.0 – Zwischen Denken und Delegieren</image:title>
+      <image:caption>In dieser Folge der KI Kantine spricht Buschi beim Mittagessen über das große Update von Cursor 2.0 – den KI-Editor, der jetzt mit einem Schwarm aus bis zu acht Agenten arbeitet. Während die neue Vers...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/ki-coden</loc>
     <lastmod>2025-05-20T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -832,6 +923,97 @@
 </image:title>
       <image:caption>In this episode of the KI Kantine, Buschi talks to his colleague at lunch about the new OpenAI study on ChatGPT usage patterns – and the comparison with Claude from Anthropic. They look...
 </image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/27-mein-ki-projekt-teil-1-vom-prompt-zur-plattform</loc>
+    <lastmod>2025-10-01T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/27-mein-ki-projekt-teil-1-vom-prompt-zur-plattform"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/27-mein-ki-projekt-teil-1-vom-prompt-zur-plattform"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/27-mein-ki-projekt-teil-1-vom-prompt-zur-plattform.jpg</image:loc>
+      <image:title>Mein KI-Projekt (Teil 1): Vom Prompt zur Plattform</image:title>
+      <image:caption>In dieser Folge nimmt Buschi uns mit auf die Reise seines aktuellen KI-Projekts – von der ersten Idee über die Tools bis zum funktionierenden MVP. Er erklärt, warum die vermeintlichen „2-Stunden-SaaS“...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/28-ki-workflow-so-funktioniert-mein-empfehlungssystem-teil-2</loc>
+    <lastmod>2025-10-08T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/28-ki-workflow-so-funktioniert-mein-empfehlungssystem-teil-2"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/28-ki-workflow-so-funktioniert-mein-empfehlungssystem-teil-2"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/28-ki-workflow-so-funktioniert-mein-empfehlungssystem-teil-2.jpg</image:loc>
+      <image:title>KI-Workflow: So funktioniert mein Empfehlungssystem (Teil 2)</image:title>
+      <image:caption>In dieser Folge der KI Kantine erklärt Buschi, wie sein KI-gestütztes Empfehlungssystem für Online-Shops technisch funktioniert. Er beschreibt die Rolle von Embeddings, Payload-Filtern und Vektordaten...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/29-die-ki-blase-6-anzeichen-die-zur-vorsicht-mahnen</loc>
+    <lastmod>2025-10-15T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/29-die-ki-blase-6-anzeichen-die-zur-vorsicht-mahnen"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/29-die-ki-blase-6-anzeichen-die-zur-vorsicht-mahnen"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/29-die-ki-blase-6-anzeichen-die-zur-vorsicht-mahnen.jpg</image:loc>
+      <image:title>Die KI-Blase – 6 Anzeichen, die zur Vorsicht mahnen</image:title>
+      <image:caption>In dieser Folge der KI Kantine spricht Buschi mit seinem Kollegen über die wachsende Sorge, dass der aktuelle KI-Hype an der Börse zu einer Spekulationsblase führen könnte. Anhand von klaren Warn...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/30-doch-keine-blase-warum-der-ki-boom-real-ist</loc>
+    <lastmod>2025-10-22T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/30-doch-keine-blase-warum-der-ki-boom-real-ist"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/30-doch-keine-blase-warum-der-ki-boom-real-ist"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/30-doch-keine-blase-warum-der-ki-boom-real-ist.jpg</image:loc>
+      <image:title>Doch keine Blase – warum der KI-Boom real ist</image:title>
+      <image:caption>Nach der letzten Folge über die möglichen Warnzeichen einer KI-Blase widmet sich Buschi diesmal der Gegenseite: den Argumenten, die gegen eine spekulative Überhitzung sprechen. Er zeigt, warum da...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/31-atlas-comet-die-neue-generation-der-ki-browser</loc>
+    <lastmod>2025-10-29T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/31-atlas-comet-die-neue-generation-der-ki-browser"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/31-atlas-comet-die-neue-generation-der-ki-browser"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/31-atlas-comet-die-neue-generation-der-ki-browser.jpg</image:loc>
+      <image:title>Atlas + Comet – die neue Generation der KI-Browser</image:title>
+      <image:caption>Buschi erinnert sich an die alten Zeiten des Internets – von Mosaic über Netscape bis Chrome – und entdeckt, dass sich das Browser-Rad wieder neu dreht. Diesmal heißen die Konkurrenten nicht Firefox o...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/32-vom-prompt-zum-kontext-wie-ki-jetzt-wirklich-versteht-worum-es-geht</loc>
+    <lastmod>2025-11-05T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/32-vom-prompt-zum-kontext-wie-ki-jetzt-wirklich-versteht-worum-es-geht"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/32-vom-prompt-zum-kontext-wie-ki-jetzt-wirklich-versteht-worum-es-geht"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/32-vom-prompt-zum-kontext-wie-ki-jetzt-wirklich-versteht-worum-es-geht.jpg</image:loc>
+      <image:title>Vom Prompt zum Kontext – wie KI jetzt wirklich versteht, worum es geht</image:title>
+      <image:caption>Die Art, wie wir mit KI arbeiten, verändert sich grundlegend. Statt immer neue Prompts zu schreiben, lernen wir, den gesamten Kontext zu gestalten, in dem KI arbeitet – also das, was sie weiß, bevor s...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/33-cursor-20-zwischen-denken-und-delegieren</loc>
+    <lastmod>2025-11-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/33-cursor-20-zwischen-denken-und-delegieren"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/33-cursor-20-zwischen-denken-und-delegieren"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/33-cursor-20-zwischen-denken-und-delegieren.jpg</image:loc>
+      <image:title>Cursor 2.0 – Zwischen Denken und Delegieren</image:title>
+      <image:caption>In dieser Folge der KI Kantine spricht Buschi beim Mittagessen über das große Update von Cursor 2.0 – den KI-Editor, der jetzt mit einem Schwarm aus bis zu acht Agenten arbeitet. Während die neue Vers...</image:caption>
     </image:image>
   </url>
 </urlset>

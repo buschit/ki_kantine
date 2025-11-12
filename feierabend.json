@@ -1,0 +1,168 @@
+{
+  "name": "KI-Kantine Wochenbriefing",
+  "nodes": [
+    {
+      "parameters": {
+        "triggerTimes": [
+          {
+            "hour": 9,
+            "weekday": "4"
+          }
+        ]
+      },
+      "name": "Jeden Donnerstag 9:00",
+      "type": "n8n-nodes-base.cron",
+      "typeVersion": 1,
+      "position": [300, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://bensbites.beehiiv.com/feed"
+      },
+      "name": "Ben’s Bites RSS",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1,
+      "position": [550, 150]
+    },
+    {
+      "parameters": {
+        "url": "https://the-decoder.de/feed/"
+      },
+      "name": "The Decoder RSS",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1,
+      "position": [550, 300]
+    },
+    {
+      "parameters": {
+        "url": "https://www.heise.de/rss/heise-ki-277.xml"
+      },
+      "name": "Heise KI RSS",
+      "type": "n8n-nodes-base.rssFeedRead",
+      "typeVersion": 1,
+      "position": [550, 450]
+    },
+    {
+      "parameters": {
+        "functionCode": "const all = [];\nfor (const item of items) {\n  for (const e of item.json.items.slice(0, 10)) {\n    all.push({json: {title: e.title, link: e.link}});\n  }\n}\nreturn [{json: {text: all.map(i => `• ${i.json.title} — ${i.json.link}`).join('\\n')}}];"
+      },
+      "name": "Feeds zusammenführen",
+      "type": "n8n-nodes-base.function",
+      "typeVersion": 1,
+      "position": [800, 300]
+    },
+    {
+      "parameters": {
+        "model": "gpt-5",
+        "systemMessage": "Du bist Redaktionsassistent der KI Kantine. Erstelle aus den folgenden KI-News eine kompakte Auswahl der 3–5 wichtigsten Themen dieser Woche. Richte dich an Entwickler, Unternehmer und Technikinteressierte. Schreibe ein kurzes Podcast-Skript im Stil von Buschi: \n1. Ein lockeres Feierabend-Intro (z.B. 'Thomas, Feierabend...')\n2. Danach 3–5 Themen mit Überschrift und 2-Satz-Kommentar, gern mit trockenem Humor.\n3. Kurzes Schlusswort ('So, Thomas, Wochenende!').\nSprache: deutsch, sachlich-locker, ohne Jugendslang.",
+        "prompt": "Hier sind die News der Woche:\\n\\n{{$json[\"text\"]}}"
+      },
+      "name": "GPT-5 Themenauswahl & Skript",
+      "type": "n8n-nodes-base.openAiChat",
+      "typeVersion": 2,
+      "position": [1050, 300],
+      "credentials": {
+        "openAiApi": {
+          "id": "YOUR_OPENAI_CREDENTIAL_ID"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "fromEmail": "podcast@ki-kantine.de",
+        "toEmail": "podcast@ki-kantine.de",
+        "subject": "KI Kantine – Wochenthemen",
+        "text": "{{$json[\"choices\"][0][\"message\"][\"content\"]}}"
+      },
+      "name": "E-Mail versenden",
+      "type": "n8n-nodes-base.emailSend",
+      "typeVersion": 1,
+      "position": [1300, 300],
+      "credentials": {
+        "smtp": {
+          "id": "YOUR_SMTP_CREDENTIAL_ID"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Jeden Donnerstag 9:00": {
+      "main": [
+        [
+          {
+            "node": "Ben’s Bites RSS",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "The Decoder RSS",
+            "type": "main",
+            "index": 0
+          },
+          {
+            "node": "Heise KI RSS",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ben’s Bites RSS": {
+      "main": [
+        [
+          {
+            "node": "Feeds zusammenführen",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "The Decoder RSS": {
+      "main": [
+        [
+          {
+            "node": "Feeds zusammenführen",
+            "type": "main",
+            "index": 1
+          }
+        ]
+      ]
+    },
+    "Heise KI RSS": {
+      "main": [
+        [
+          {
+            "node": "Feeds zusammenführen",
+            "type": "main",
+            "index": 2
+          }
+        ]
+      ]
+    },
+    "Feeds zusammenführen": {
+      "main": [
+        [
+          {
+            "node": "GPT-5 Themenauswahl & Skript",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "GPT-5 Themenauswahl & Skript": {
+      "main": [
+        [
+          {
+            "node": "E-Mail versenden",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": true
+}
+
