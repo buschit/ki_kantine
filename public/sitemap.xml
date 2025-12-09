@@ -456,6 +456,44 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/35-alle-modelle-gleich-warum-tools-jetzt-wichtiger-sind-als-ki-benchmarks</loc>
+    <lastmod>2025-12-03T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/35-alle-modelle-gleich-warum-tools-jetzt-wichtiger-sind-als-ki-benchmarks"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/35-alle-modelle-gleich-warum-tools-jetzt-wichtiger-sind-als-ki-benchmarks.jpg</image:loc>
+      <image:title>Alle Modelle gleich? Warum Tools jetzt wichtiger sind als KI-Benchmarks</image:title>
+      <image:caption> In dieser Folge der KI Kantine spreche ich darüber, warum wir die einzelnen KI-Modelle kaum noch auseinanderhalten können – und warum das plötzlich überhaupt kein Problem mehr ist. Die Modelle k...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt</loc>
+    <lastmod>2025-11-26T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt.jpg</image:loc>
+      <image:title>Die KI gibt es nicht – warum der Begriff uns in die Irre führt</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht es um eine grundlegende, aber oft übersehene Frage: Was meinen wir eigentlich, wenn wir „die KI“ sagen? Buschi spricht während der Mittagspause darüber, wie wi...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt</loc>
+    <lastmod>2025-11-19T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt.jpg</image:loc>
+      <image:title>GPT-5.1: Warum das Update plötzlich „menschlicher“ wirkt</image:title>
+      <image:caption>In dieser Mittagspausen-Folge der KI Kantine spricht Buschi mit seinem gewohnt einsilbigen Kollegen über die unerwarteten Neuerungen von GPT-5.1. Statt reiner Benchmark-Siege bringt das Update einen d...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/ki-coden</loc>
     <lastmod>2025-05-20T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -1014,6 +1052,45 @@
       <image:loc>https://ki-kantine.de/images/episodes/33-cursor-20-zwischen-denken-und-delegieren.jpg</image:loc>
       <image:title>Cursor 2.0 – Zwischen Denken und Delegieren</image:title>
       <image:caption>In dieser Folge der KI Kantine spricht Buschi beim Mittagessen über das große Update von Cursor 2.0 – den KI-Editor, der jetzt mit einem Schwarm aus bis zu acht Agenten arbeitet. Während die neue Vers...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/35-all-models-the-same-why-tools-are-now-more-important-than-ai-benchmarks</loc>
+    <lastmod>2025-12-03T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/35-all-models-the-same-why-tools-are-now-more-important-than-ai-benchmarks"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/35-alle-modelle-gleich-warum-tools-jetzt-wichtiger-sind-als-ki-benchmarks.jpg</image:loc>
+      <image:title>Alle Modelle gleich? Warum Tools jetzt wichtiger sind als KI-Benchmarks</image:title>
+      <image:caption>In this episode of the KI Kantine, I talk about why we can hardly tell the individual AI models apart anymore – and why that's suddenly not a problem at all. The models k...
+</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt</loc>
+    <lastmod>2025-11-26T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt.jpg</image:loc>
+      <image:title>Die KI gibt es nicht – warum der Begriff uns in die Irre führt</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht es um eine grundlegende, aber oft übersehene Frage: Was meinen wir eigentlich, wenn wir „die KI“ sagen? Buschi spricht während der Mittagspause darüber, wie wi...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt</loc>
+    <lastmod>2025-11-19T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt.jpg</image:loc>
+      <image:title>GPT-5.1: Warum das Update plötzlich „menschlicher“ wirkt</image:title>
+      <image:caption>In dieser Mittagspausen-Folge der KI Kantine spricht Buschi mit seinem gewohnt einsilbigen Kollegen über die unerwarteten Neuerungen von GPT-5.1. Statt reiner Benchmark-Siege bringt das Update einen d...</image:caption>
     </image:image>
   </url>
 </urlset>
