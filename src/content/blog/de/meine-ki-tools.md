@@ -15,7 +15,7 @@ link: ' '
 episode: 102
 ---
 
-# KI-Tools: Dein digitaler Werkzeugkasten für den Alltag
+# KI-Tools: Dein digitaler Werkzeugkasten für den Alltag1
 
 *Ein Beitrag aus der KI-Kantine von Michael Busch*
 
