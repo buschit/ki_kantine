@@ -469,18 +469,6 @@
     </image:image>
   </url>
   <url>
-    <loc>https://ki-kantine.de/de/35-alle-modelle-gleich-warum-tools-jetzt-wichtiger-sind-als-ki-benchmarks</loc>
-    <lastmod>2025-12-03T00:00:00.000Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/35-alle-modelle-gleich-warum-tools-jetzt-wichtiger-sind-als-ki-benchmarks"/>
-    <image:image>
-      <image:loc>https://ki-kantine.de/images/episodes/35-alle-modelle-gleich-warum-tools-jetzt-wichtiger-sind-als-ki-benchmarks.jpg</image:loc>
-      <image:title>Alle Modelle gleich? Warum Tools jetzt wichtiger sind als KI-Benchmarks</image:title>
-      <image:caption> In dieser Folge der KI Kantine spreche ich darüber, warum wir die einzelnen KI-Modelle kaum noch auseinanderhalten können – und warum das plötzlich überhaupt kein Problem mehr ist. Die Modelle k...</image:caption>
-    </image:image>
-  </url>
-  <url>
     <loc>https://ki-kantine.de/de/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt</loc>
     <lastmod>2025-11-26T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
@@ -491,19 +479,6 @@
       <image:loc>https://ki-kantine.de/images/episodes/35-die-ki-gibt-es-nicht-warum-der-begriff-uns-in-die-irre-fuehrt.jpg</image:loc>
       <image:title>Die KI gibt es nicht – warum der Begriff uns in die Irre führt</image:title>
       <image:caption>In dieser Folge der KI Kantine geht es um eine grundlegende, aber oft übersehene Frage: Was meinen wir eigentlich, wenn wir „die KI“ sagen? Buschi spricht während der Mittagspause darüber, wie wi...</image:caption>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://ki-kantine.de/de/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt</loc>
-    <lastmod>2025-11-19T00:00:00.000Z</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt"/>
-    <image:image>
-      <image:loc>https://ki-kantine.de/images/episodes/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt.jpg</image:loc>
-      <image:title>GPT-5.1: Warum das Update plötzlich „menschlicher“ wirkt</image:title>
-      <image:caption>In dieser Mittagspausen-Folge der KI Kantine spricht Buschi mit seinem gewohnt einsilbigen Kollegen über die unerwarteten Neuerungen von GPT-5.1. Statt reiner Benchmark-Siege bringt das Update einen d...</image:caption>
     </image:image>
   </url>
   <url>
@@ -634,6 +609,54 @@
       <image:loc>https://ki-kantine.de/images/episodes/45-der-covid-moment-der-ki.jpg</image:loc>
       <image:title>Der COVID-Moment der KI</image:title>
       <image:caption>Sag mal, erinnerst du dich noch an die ersten Corona-Wochen? Genau dieses Gefühl beschreibt ein viraler Thread eines US-KI-Gründers: Man sieht, was passiert – glaubt aber noch nicht, dass es einen sel...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/46-die-angst-vor-der-leeren-ki-box</loc>
+    <lastmod>2026-02-25T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/46-die-angst-vor-der-leeren-ki-box"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/46-die-angst-vor-der-leeren-ki-box.jpg</image:loc>
+      <image:title>Die Angst vor der leeren KI-Box</image:title>
+      <image:caption>Du sitzt vor der leeren KI-Eingabebox und findest einfach keinen ersten Satz.  In dieser Folge der KI Kantine geht es um genau dieses Gefühl: den Druck, sofort das perfekte Prompt formuliere...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/47-wer-wird-zuerst-ersetzt-die-wahrheit-hinter-der-ki-job-timeline-reupload</loc>
+    <lastmod>2026-03-05T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/47-wer-wird-zuerst-ersetzt-die-wahrheit-hinter-der-ki-job-timeline-reupload"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/47-wer-wird-zuerst-ersetzt-die-wahrheit-hinter-der-ki-job-timeline-reupload.jpg</image:loc>
+      <image:title>Wer wird zuerst ersetzt? – Die Wahrheit hinter der KI-Job-Timeline (ReUpload)</image:title>
+      <image:caption>4.000 Entlassungen bei Block – offiziell mit KI begründet. Gleichzeitig kursiert eine provokante „AI Job-Replacement Timeline“, die Coder ab 2028, Ärzte ab 2030 und Juristen ab 2031 ersetzen sieht.+nb...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/48-pentagon-vs-anthropic-wenn-ki-ethik-auf-militaerlogik-trifft</loc>
+    <lastmod>2026-03-11T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/48-pentagon-vs-anthropic-wenn-ki-ethik-auf-militaerlogik-trifft"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/48-pentagon-vs-anthropic-wenn-ki-ethik-auf-militaerlogik-trifft.jpg</image:loc>
+      <image:title>Pentagon vs. Anthropic – Wenn KI-Ethik auf Militärlogik trifft</image:title>
+      <image:caption>In dieser Folge der KI Kantine erzählt Buschi von einem ungewöhnlichen Konflikt zwischen dem KI-Unternehmen Anthropic und dem US-Verteidigungsministerium. Ausgelöst durch eine scheinbar harmlose Nachf...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/49-wie-zalando-mit-ki-den-e-commerce-neu-definiert</loc>
+    <lastmod>2026-03-18T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/49-wie-zalando-mit-ki-den-e-commerce-neu-definiert"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/49-wie-zalando-mit-ki-den-e-commerce-neu-definiert.jpg</image:loc>
+      <image:title>Wie Zalando mit KI den E-Commerce neu definiert</image:title>
+      <image:caption>Zalando hat kürzlich starke Geschäftszahlen präsentiert – und ein Großteil des Erfolgs lässt sich auf den gezielten Einsatz von KI zurückführen. In dieser Folge der KI Kantine schaut sich Buschi an, w...</image:caption>
     </image:image>
   </url>
   <url>
@@ -1242,7 +1265,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt"/>
     <image:image>
       <image:loc>https://ki-kantine.de/images/episodes/35-gpt-51-warum-das-update-ploetzlich-menschlicher-wirkt.jpg</image:loc>
       <image:title>GPT-5.1: Warum das Update plötzlich „menschlicher“ wirkt</image:title>
