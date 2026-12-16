@@ -1821,4 +1821,472 @@
       <image:caption>Sag mal, erinnerst du dich noch an die ersten Corona-Wochen? Genau dieses Gefühl beschreibt ein viraler Thread eines US-KI-Gründers: Man sieht, was passiert – glaubt aber noch nicht, dass es einen sel...</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://ki-kantine.de/en/46-the-fear-of-the-empty-ai-box</loc>
+    <lastmod>2026-02-25T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/46-the-fear-of-the-empty-ai-box"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/46-die-angst-vor-der-leeren-ki-box.jpg</image:loc>
+      <image:title>The fear of the empty AI box</image:title>
+      <image:caption>You sit in front of the empty AI input box and simply can't find a first sentence.  In this episode of the AI Canteen, it's all about exactly this feeling: the pressure to immediately formulate the perfect prompt...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/47-who-will-be-replaced-first-the-truth-behind-the-ai-job-timeline-reupload</loc>
+    <lastmod>2026-03-05T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/47-who-will-be-replaced-first-the-truth-behind-the-ai-job-timeline-reupload"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/47-wer-wird-zuerst-ersetzt-die-wahrheit-hinter-der-ki-job-timeline-reupload.jpg</image:loc>
+      <image:title>Who will be replaced first? – The truth behind the AI job timeline (ReUpload)</image:title>
+      <image:caption>4,000 layoffs at Block – officially attributed to AI. At the same time, a provocative “AI Job-Replacement Timeline” is circulating, which envisions coders being replaced from 2028, doctors from 2030, and lawyers from 2031.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/48-pentagon-vs-anthropic-when-ai-ethics-meets-military-logic</loc>
+    <lastmod>2026-03-11T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/48-pentagon-vs-anthropic-when-ai-ethics-meets-military-logic"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/48-pentagon-vs-anthropic-wenn-ki-ethik-auf-militaerlogik-trifft.jpg</image:loc>
+      <image:title>Pentagon vs. Anthropic – When AI Ethics Meets Military Logic</image:title>
+      <image:caption>In this episode of the AI Canteen, Buschi tells of an unusual conflict between the AI company Anthropic and the US Department of Defense. Triggered by a seemingly harmless inquiry...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/49-how-zalando-is-redefining-e-commerce-with-ai</loc>
+    <lastmod>2026-03-18T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/49-how-zalando-is-redefining-e-commerce-with-ai"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/49-wie-zalando-mit-ki-den-e-commerce-neu-definiert.jpg</image:loc>
+      <image:title>How Zalando is redefining e-commerce with AI</image:title>
+      <image:caption>Zalando recently presented strong business figures – and a large part of the success can be attributed to the targeted use of AI. In this episode of the AI Canteen, Buschi takes a look at w...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/50-markdown-the-underestimated-language-of-ai</loc>
+    <lastmod>2026-03-25T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/50-markdown-the-underestimated-language-of-ai"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/50-markdown-die-unterschaetzte-sprache-der-ki.jpg</image:loc>
+      <image:title>Markdown – The underestimated language of AI</image:title>
+      <image:caption>Markdown has been around for over 20 years – and yet it is currently experiencing a completely new significance. In this episode of the AI Canteen, Buschi talks about why this simple text format today is a central...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/51-81000-votes-what-we-really-expect-from-ai</loc>
+    <lastmod>2026-04-01T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/51-81000-votes-what-we-really-expect-from-ai"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/51-81000-stimmen-was-wir-wirklich-von-ki-erwarten.jpg</image:loc>
+      <image:title>81,000 voices: What we really expect from AI</image:title>
+      <image:caption>In this episode of the AI Canteen, Buschi explores an exciting question: What do we really expect from Artificial Intelligence?  Based on a large-scale study by Anth...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/52-openclaw-vs-claude-when-ai-tools-suddenly-work-against-you</loc>
+    <lastmod>2026-04-08T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/52-openclaw-vs-claude-when-ai-tools-suddenly-work-against-you"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/52-openclaw-vs-claude-wenn-ki-tools-ploetzlich-gegen-dich-arbeiten.jpg</image:loc>
+      <image:title>OpenClaw vs. Claude – When AI tools suddenly work against you</image:title>
+      <image:caption>In this episode of the AI Canteen, it’s about the frustration with current AI tools: OpenClaw is becoming increasingly unpredictable through updates, while inexpensive models often do not deliver the desired per…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/53-myth-ai-between-breakthrough-and-staging</loc>
+    <lastmod>2026-04-15T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/53-myth-ai-between-breakthrough-and-staging"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/53-mythos-ki-zwischen-durchbruch-und-inszenierung.jpg</image:loc>
+      <image:title>Myth AI: Between Breakthrough and Staging</image:title>
+      <image:caption>In this episode of the AI Canteen, the focus is on a new, mysterious AI model called "Mythos", which is allegedly so powerful that it cannot be released to the public. Bu...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/54-harness-engineering-why-ai-now-needs-hands</loc>
+    <lastmod>2026-04-22T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/54-harness-engineering-why-ai-now-needs-hands"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/54-harness-engineering-warum-ki-jetzt-haende-braucht.jpg</image:loc>
+      <image:title>Harness Engineering – Why AI Now Needs Hands</image:title>
+      <image:caption>In this episode of the AI Canteen, it's about the next big buzzword after Prompt and Context Engineering: Harness Engineering. Buschi explains why modern AI systems are no longer limited by a lack of intell...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/55-when-ai-suddenly-becomes-more-expensive-tool-hopping-instead-of-the-subscription-trap</loc>
+    <lastmod>2026-04-29T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/55-when-ai-suddenly-becomes-more-expensive-tool-hopping-instead-of-the-subscription-trap"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/55-wenn-ki-ploetzlich-teurer-wird-tool-hopping-statt-abo-falle.jpg</image:loc>
+      <image:title>If AI suddenly gets more expensive: Tool-hopping instead of subscription trap</image:title>
+      <image:caption>In this episode of the AI Canteen, it's about a development that has surprised many: possibly, the functionality of AI programming tools like Claude Code will disappear from low-cost subscriptions in the future...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/56-diy-agents-why-ai-feels-like-pc-tinkering-again</loc>
+    <lastmod>2026-05-06T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/56-diy-agents-why-ai-feels-like-pc-tinkering-again"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/56-diy-agenten-warum-ki-sich-wieder-wie-pc-basteln-anfuehlt.jpg</image:loc>
+      <image:title>DIY Agents: Why AI Feels Like PC Tinkering Again</image:title>
+      <image:caption>In this episode of the AI Canteen, it’s back to the 90s – at least it feels that way. Buschi compares tinkering with modern AI agents to working on old PCs: complex, sometimes frustrating, but…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/57-html-instead-of-markdown-why-ai-agents-suddenly-love-websites-again</loc>
+    <lastmod>2026-05-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/57-html-instead-of-markdown-why-ai-agents-suddenly-love-websites-again"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/57-html-statt-markdown-warum-ki-agenten-ploetzlich-wieder-webseiten-lieben.jpg</image:loc>
+      <image:title>HTML instead of Markdown? Why AI agents suddenly love websites again</image:title>
+      <image:caption>Markdown has long been considered the perfect format for AI systems: compact, simple, and token-efficient. But with ever-larger context windows and more complex AI agents, priorities are shifting. In d...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/58-google-io-2026-ai-agents-take-command</loc>
+    <lastmod>2026-05-20T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/58-google-io-2026-ai-agents-take-command"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/58-google-io-2026-ki-agenten-uebernehmen-das-kommando.jpg</image:loc>
+      <image:title>Google I/O 2026: AI agents take command</image:title>
+      <image:caption>In this episode of the AI Canteen, Buschi talks about the most important announcements of the Google I/O Keynote 2026. The focus is on Google's new Agentic strategy around Gemini 3.5 Flash – a model,...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/59-when-ai-prompts-itself</loc>
+    <lastmod>2026-05-27T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/59-when-ai-prompts-itself"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/59-wenn-ki-sich-selbst-promptet.jpg</image:loc>
+      <image:title>When AI prompts itself</image:title>
+      <image:caption>In this episode of the AI Canteen, there's an exciting interview with Boris Cherny, Head of Claude Code. Buschi talks about how AI systems are now controlling other AI systems, delegating tasks...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/60-skill-demonstrations-why-robots-now-learn-from-cleaning-staff</loc>
+    <lastmod>2026-06-03T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/60-skill-demonstrations-why-robots-now-learn-from-cleaning-staff"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/60-skill-demonstrations-warum-roboter-jetzt-von-reinigungskraeften-lernen.jpg</image:loc>
+      <image:title>Skill Demonstrations: Why Robots Are Now Learning from Cleaning Staff</image:title>
+      <image:caption>In this episode of the AI Canteen, Buschi talks about a concept that is becoming increasingly important in robotics: Skill Demonstrations. In this context, AI systems observe people at work to derive movements...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/61-wwdc-2026-apple-finally-gets-in-on-ai</loc>
+    <lastmod>2026-06-10T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/61-wwdc-2026-apple-finally-gets-in-on-ai"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/61-wwdc-2026-apple-spielt-bei-ki-endlich-mit.jpg</image:loc>
+      <image:title>WWDC 2026: Apple finally joins the AI race</image:title>
+      <image:caption>At this year's WWDC, Apple presented its AI strategy in much more concrete terms. In this episode of the AI Canteen, Buschi talks about Apple Intelligence, the new Siri, and the question of whether Apple actua...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/62-spacex-is-now-an-ai-company-what-really-lies-behind-the-ipo</loc>
+    <lastmod>2026-06-17T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/62-spacex-is-now-an-ai-company-what-really-lies-behind-the-ipo"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/62-spacex-ist-jetzt-ein-ki-unternehmen-was-wirklich-hinter-dem-boersengang-steckt.jpg</image:loc>
+      <image:title>Is SpaceX now an AI company? What’s really behind the IPO</image:title>
+      <image:caption>SpaceX is often perceived as a spaceflight company. But behind the rockets lies an entirely different business: AI infrastructure. In this episode of the AI Canteen, Buschi talks about…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/63-myth-fable-and-the-fear-of-too-smart-ai</loc>
+    <lastmod>2026-06-24T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/63-myth-fable-and-the-fear-of-too-smart-ai"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/63-mythos-fable-und-die-angst-vor-zu-schlauer-ki.jpg</image:loc>
+      <image:title>Myth, Fable, and the Fear of Too-Smart AI</image:title>
+      <image:caption>An AI model is considered the best tool for detecting security vulnerabilities – and is shortly thereafter severely restricted by political intervention. In this episode of the AI Canteen, it's about the hist</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/64-kimi-k3-attacks-is-the-race-for-the-best-ai-suddenly-open-again</loc>
+    <lastmod>2026-07-22T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/64-kimi-k3-attacks-is-the-race-for-the-best-ai-suddenly-open-again"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/64-kimi-k3-greift-an-ist-das-rennen-um-die-beste-ki-ploetzlich-wieder-offen.jpg</image:loc>
+      <image:title>Kimi K3 attacks: Is the race for the best AI suddenly open again?</image:title>
+      <image:caption>Hardly is the vacation over before news from the AI world comes thick and fast. Anthropic releases Claude Fable 5, OpenAI follows with GPT-5.6, and Meta and xAI are also introducing new models...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/65-eu-ai-act-from-august-2-you-must-label-ai-whats-coming-your-way</loc>
+    <lastmod>2026-07-29T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/65-eu-ai-act-from-august-2-you-must-label-ai-whats-coming-your-way"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/65-eu-ai-act-ab-2-august-musst-du-ki-kennzeichnen-was-jetzt-auf-dich-zukommt.jpg</image:loc>
+      <image:title>EU AI Act: From August 2, you must label AI – what lies ahead for you now</image:title>
+      <image:caption>Starting August 2, Article 50 of the EU AI Act introduces the obligation to label certain AI-generated content. But who exactly is affected? In this episode, Buschi explains the differences...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/66-ai-breakout-what-really-lies-behind-the-attack-on-hugging-face</loc>
+    <lastmod>2026-08-05T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/66-ai-breakout-what-really-lies-behind-the-attack-on-hugging-face"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/66-ki-ausgebrochen-was-hinter-dem-angriff-auf-hugging-face-wirklich-steckt.jpg</image:loc>
+      <image:title>AI Breakout? What Really Lies Behind the Attack on Hugging Face</image:title>
+      <image:caption>The headlines sounded dramatic: An AI had broken out and attacked Hugging Face. But behind the media portrayal lies a much more nuanced story. In this episode...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/67-brain-drain-at-google-deepmind-loses-its-ai-elite</loc>
+    <lastmod>2026-08-12T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/67-brain-drain-at-google-deepmind-loses-its-ai-elite"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/67-brain-drain-bei-google-verliert-deepmind-seine-ki-elite.jpg</image:loc>
+      <image:title>Brain drain at Google: Is DeepMind losing its AI elite?</image:title>
+      <image:caption>There is movement in Google's AI department: Several key figures are leaving the company or changing roles. Particularly noticeable is Demis Hassabis's departure from the CEO posi...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/68-watermarking-the-secret-message-in-your-ai-text</loc>
+    <lastmod>2026-08-19T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/68-watermarking-the-secret-message-in-your-ai-text"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/68-watermarking-die-geheime-nachricht-in-deinem-ki-text.jpg</image:loc>
+      <image:title>Watermarking: The secret message in your AI text</image:title>
+      <image:caption>AI-generated texts could become easier to detect in the future: Anthropic is working with watermarking mechanisms in which certain words within a text are statistically favored more frequently....</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/69-when-ai-takes-the-fun-out-of-programming</loc>
+    <lastmod>2026-08-26T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/69-when-ai-takes-the-fun-out-of-programming"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/69-wenn-die-ki-den-spass-am-programmieren-nimmt.jpg</image:loc>
+      <image:title>If AI takes the fun out of programming</image:title>
+      <image:caption>For many developers of the first generation, programming was above all one thing: tinkering. From typing in BASIC listings on the TI-99/4A via assembler and Pascal all the way to C, PHP and JavaScript mea...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/70-metas-10x-experiment-when-ai-produces-more-code-but-less-innovation</loc>
+    <lastmod>2026-09-02T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/70-metas-10x-experiment-when-ai-produces-more-code-but-less-innovation"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/70-metas-10x-experiment-wenn-ki-mehr-code-aber-weniger-innovation-produziert.jpg</image:loc>
+      <image:title>Meta's 10x Experiment: When AI produces more code, but less innovation</image:title>
+      <image:caption>Mark Zuckerberg wanted to transform Meta — that is, Facebook and Instagram — into an AI-native company with the so-called Project OT (“Organization Transformation”). The idea: established structures…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/71-gpt-6-when-ai-can-do-everything-what-do-we-do-then</loc>
+    <lastmod>2026-09-09T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/71-gpt-6-when-ai-can-do-everything-what-do-we-do-then"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/71-gpt-6-wenn-die-ki-alles-kann-was-machen-wir-dann.jpg</image:loc>
+      <image:title>GPT-6: If AI can do everything, what do we do then?</image:title>
+      <image:caption>GPT-6 is already being moved close to AGI by leading minds in the AI industry. Particularly impressive benchmark results support this assessment – at the same time, the question remains of how meaningful...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/72-recursive-ai-self-improvement-when-the-ai-trains-itself</loc>
+    <lastmod>2026-09-16T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/72-recursive-ai-self-improvement-when-the-ai-trains-itself"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/72-rekursive-ki-selbstverbesserung-wenn-die-ki-sich-selbst-trainiert.jpg</image:loc>
+      <image:title>Recursive AI self-improvement — when AI trains itself</image:title>
+      <image:caption>Recursion is known from programming: A function calls itself again. In AI, “Recursive Self-Improvement” is understood to mean the idea that an AI continues its own development in…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/73-jev-the-ai-that-is-not-a-chatterbox</loc>
+    <lastmod>2026-09-23T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/73-jev-the-ai-that-is-not-a-chatterbox"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/73-jev-die-ki-die-kein-schwaetzer-ist.jpg</image:loc>
+      <image:title>Jev – the AI that isn't a chatterbox</image:title>
+      <image:caption>Large language models are trained to communicate as well as possible with humans. Jev takes a different approach: The AI is not supposed to produce long texts, but rather decisions in a clear str...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/74-cline-the-free-choice-in-ai-coding</loc>
+    <lastmod>2026-10-07T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/74-cline-the-free-choice-in-ai-coding"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/74-cline-die-freie-wahl-beim-ki-coding.jpg</image:loc>
+      <image:title>Cline – the free choice for AI coding</image:title>
+      <image:caption>AI is changing not only programming itself, but also development environments. Instead of classic IDEs with file browser and editor, chat and agent are increasingly at the center.</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/75-kolibri-a-german-ai-model-with-its-own-strengths</loc>
+    <lastmod>2026-10-14T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/75-kolibri-a-german-ai-model-with-its-own-strengths"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/75-kolibri-ein-deutsches-ki-modell-mit-eigenen-staerken.jpg</image:loc>
+      <image:title>Kolibri: A German AI model with its own strengths</image:title>
+      <image:caption>What powerful language models are there actually from Europe? Besides the French provider Mistral, there is also Colibri 1, a new open-weight model from Aleph Alpha in Heidelberg. It is supposed to...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/76-model-distillation-when-ai-learns-from-ai</loc>
+    <lastmod>2026-10-21T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/76-model-distillation-when-ai-learns-from-ai"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/76-model-distillation-wenn-ki-von-ki-lernt.jpg</image:loc>
+      <image:title>Model Distillation: When AI learns from AI</image:title>
+      <image:caption>In model distillation, the knowledge of a large AI model is used to train smaller, specialized models. What is common practice within a company becomes problem...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/77-php2shell-when-ai-turns-old-bugs-into-real-weapons</loc>
+    <lastmod>2026-10-28T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/77-php2shell-when-ai-turns-old-bugs-into-real-weapons"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/77-php2shell-wenn-ki-aus-alten-bugs-echte-waffen-macht.jpg</image:loc>
+      <image:title>PHP2Shell: When AI Turns Old Bugs into Real Weapons</image:title>
+      <image:caption>A PHP vulnerability, known in similar form for around 20 years, suddenly became a serious threat. What security experts long considered practically unexploitable...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/78-anthropic-66-million-dollar-revenue-per-employee-how-does-that-work</loc>
+    <lastmod>2026-11-04T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/78-anthropic-66-million-dollar-revenue-per-employee-how-does-that-work"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/78-anthropic-66-millionen-dollar-umsatz-pro-mitarbeiter-wie-funktioniert-das.jpg</image:loc>
+      <image:title>Anthropic: 6.6 million dollars in revenue per employee – how does that work?</image:title>
+      <image:caption>Anthropic plans to go public and must file extensive documents with the U.S. Securities and Exchange Commission for this purpose. The S-1 filing provides an unusually deep insight into the AI company's finances. Bes...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/79-us-midterms-ai-infrastructure-is-now-being-slowed-down</loc>
+    <lastmod>2026-11-11T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/79-us-midterms-ai-infrastructure-is-now-being-slowed-down"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/79-us-midterms-wird-ki-infrastruktur-jetzt-ausgebremst.jpg</image:loc>
+      <image:title>US Midterms: Will AI infrastructure now be slowed down?</image:title>
+      <image:caption>The US midterm elections have led to a surprising development: data centers and the associated AI infrastructure have become an important political issue. More and more people...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/80-nvidia-the-moat-is-crumbling</loc>
+    <lastmod>2026-11-18T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/80-nvidia-the-moat-is-crumbling"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/80-nvidia-broeckelt-der-burggraben.jpg</image:loc>
+      <image:title>Nvidia: Is the moat crumbling?</image:title>
+      <image:caption>Nvidia may be facing bigger problems than previously thought. At the center are reports about former CEO Jensen Wang, an alleged connection to a Chinese agent, and...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/81-dreaming-why-ai-also-needs-to-sleep-sometimes</loc>
+    <lastmod>2026-11-25T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/81-dreaming-why-ai-also-needs-to-sleep-sometimes"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/81-dreaming-warum-ki-auch-mal-schlafen-muss.jpg</image:loc>
+      <image:title>Dreaming: Why AI also needs to sleep</image:title>
+      <image:caption>Anyone who has been working with AI agents for a while knows the problem: You explain something, correct errors, and in the next conversation everything seems forgotten again. That's why Anthropic has teamed up with a</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/82-the-best-ai-users-are-better-bosses</loc>
+    <lastmod>2026-12-02T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/82-the-best-ai-users-are-better-bosses"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/82-die-besten-ki-nutzer-sind-bessere-chefs.jpg</image:loc>
+      <image:title>The best AI users are better bosses</image:title>
+      <image:caption>Why do some people achieve excellent results with AI while others make hardly any progress despite many attempts? Anthropic investigated this question and analyzed around 400,000 Claude Code sessions...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/83-ai-doesnt-take-away-our-jobsit-takes-away-our-career-ladder</loc>
+    <lastmod>2026-12-09T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/83-ai-doesnt-take-away-our-jobsit-takes-away-our-career-ladder"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/83-ki-nimmt-uns-nicht-die-jobs-weg-sie-nimmt-uns-die-karriereleiter.jpg</image:loc>
+      <image:title>AI doesn't take our jobs away. It takes away our career ladder.</image:title>
+      <image:caption>Artificial intelligence is changing the labor market. But possibly the greatest change does not lie in AI replacing existing jobs. Much more subtly, it could affect the entry opport…</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/en/84-alphafold-kinome-how-ai-decoded-the-secret-switches-of-our-cells</loc>
+    <lastmod>2026-12-16T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ki-kantine.de/en/84-alphafold-kinome-how-ai-decoded-the-secret-switches-of-our-cells"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/84-alphafold-kinome-wie-ki-die-geheimen-schalter-unserer-zellen-entschluesselt.jpg</image:loc>
+      <image:title>AlphaFold Kinome: How AI decodes the secret switches of our cells</image:title>
+      <image:caption>Artificial intelligence can do much more than write texts or complete program code. With AlphaFold Kinome, Google DeepMind has presented a model that helps researchers decipher the complex...</image:caption>
+    </image:image>
+  </url>
 </urlset>
