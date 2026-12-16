@@ -660,6 +660,102 @@
     </image:image>
   </url>
   <url>
+    <loc>https://ki-kantine.de/de/50-markdown-die-unterschaetzte-sprache-der-ki</loc>
+    <lastmod>2026-03-25T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/50-markdown-die-unterschaetzte-sprache-der-ki"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/50-markdown-die-unterschaetzte-sprache-der-ki.jpg</image:loc>
+      <image:title>Markdown – Die unterschätzte Sprache der KI</image:title>
+      <image:caption>Markdown gibt es seit über 20 Jahren – und trotzdem erlebt es gerade eine völlig neue Bedeutung. In dieser Folge der KI Kantine spricht Buschi darüber, warum dieses einfache Textformat heute eine zent...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/51-81000-stimmen-was-wir-wirklich-von-ki-erwarten</loc>
+    <lastmod>2026-04-01T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/51-81000-stimmen-was-wir-wirklich-von-ki-erwarten"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/51-81000-stimmen-was-wir-wirklich-von-ki-erwarten.jpg</image:loc>
+      <image:title>81.000 Stimmen: Was wir wirklich von KI erwarten</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht Buschi einer spannenden Frage nach: Was erwarten wir eigentlich wirklich von Künstlicher Intelligenz?  Basierend auf einer groß angelegten Studie von Anth...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/52-openclaw-vs-claude-wenn-ki-tools-ploetzlich-gegen-dich-arbeiten</loc>
+    <lastmod>2026-04-08T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/52-openclaw-vs-claude-wenn-ki-tools-ploetzlich-gegen-dich-arbeiten"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/52-openclaw-vs-claude-wenn-ki-tools-ploetzlich-gegen-dich-arbeiten.jpg</image:loc>
+      <image:title>OpenClaw vs. Claude – Wenn KI-Tools plötzlich gegen dich arbeiten</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht es um die Frustration mit aktuellen KI-Tools: OpenClaw entwickelt sich durch Updates zunehmend unberechenbar, während günstige Modelle oft nicht die gewünschte Leis...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/53-mythos-ki-zwischen-durchbruch-und-inszenierung</loc>
+    <lastmod>2026-04-15T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/53-mythos-ki-zwischen-durchbruch-und-inszenierung"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/53-mythos-ki-zwischen-durchbruch-und-inszenierung.jpg</image:loc>
+      <image:title>Mythos KI: Zwischen Durchbruch und Inszenierung</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht es um ein neues, geheimnisumwobenes KI-Modell namens „Mythos“, das angeblich so leistungsfähig ist, dass es nicht für die Öffentlichkeit freigegeben werden kann. Bu...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/54-harness-engineering-warum-ki-jetzt-haende-braucht</loc>
+    <lastmod>2026-04-22T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/54-harness-engineering-warum-ki-jetzt-haende-braucht"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/54-harness-engineering-warum-ki-jetzt-haende-braucht.jpg</image:loc>
+      <image:title>Harness Engineering – Warum KI jetzt Hände braucht</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht es um das nächste große Buzzword nach Prompt- und Context-Engineering: Harness Engineering. Buschi erklärt, warum moderne KI-Systeme nicht mehr an mangelnder Intell...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/55-wenn-ki-ploetzlich-teurer-wird-tool-hopping-statt-abo-falle</loc>
+    <lastmod>2026-04-29T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/55-wenn-ki-ploetzlich-teurer-wird-tool-hopping-statt-abo-falle"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/55-wenn-ki-ploetzlich-teurer-wird-tool-hopping-statt-abo-falle.jpg</image:loc>
+      <image:title>Wenn KI plötzlich teurer wird: Tool-Hopping statt Abo-Falle</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht es um eine Entwicklung, die viele überrascht hat: Möglicherweise wird der Funktionsumfang von KI-Programmiertools wie Claude Code künftig aus günstigen Abos verschw...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/56-diy-agenten-warum-ki-sich-wieder-wie-pc-basteln-anfuehlt</loc>
+    <lastmod>2026-05-06T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/56-diy-agenten-warum-ki-sich-wieder-wie-pc-basteln-anfuehlt"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/56-diy-agenten-warum-ki-sich-wieder-wie-pc-basteln-anfuehlt.jpg</image:loc>
+      <image:title>DIY-Agenten: Warum KI sich wieder wie PC-Basteln anfühlt</image:title>
+      <image:caption>In dieser Folge der KI Kantine geht es zurück in die 90er – zumindest gefühlt. Buschi vergleicht das Basteln an modernen KI-Agenten mit dem Schrauben an alten PCs: komplex, manchmal frustrierend, aber...</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ki-kantine.de/de/57-html-statt-markdown-warum-ki-agenten-ploetzlich-wieder-webseiten-lieben</loc>
+    <lastmod>2026-05-13T00:00:00.000Z</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://ki-kantine.de/de/57-html-statt-markdown-warum-ki-agenten-ploetzlich-wieder-webseiten-lieben"/>
+    <image:image>
+      <image:loc>https://ki-kantine.de/images/episodes/57-html-statt-markdown-warum-ki-agenten-ploetzlich-wieder-webseiten-lieben.jpg</image:loc>
+      <image:title>HTML statt Markdown? Warum KI-Agenten plötzlich wieder Webseiten lieben</image:title>
+      <image:caption>Markdown galt lange als das perfekte Format für KI-Systeme: kompakt, einfach und token-effizient. Doch mit immer größeren Kontextfenstern und komplexeren KI-Agenten verschiebt sich die Priorität. In d...</image:caption>
+    </image:image>
+  </url>
+  <url>
     <loc>https://ki-kantine.de/de/ki-coden</loc>
     <lastmod>2025-05-20T00:00:00.000Z</lastmod>
     <changefreq>weekly</changefreq>
