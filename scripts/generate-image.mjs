@@ -18,7 +18,7 @@ ctx.font = 'bold 60px Arial';
 ctx.fillStyle = 'white';
 ctx.textAlign = 'center';
 ctx.textBaseline = 'middle';
-ctx.fillText('Architektourist', 600, 315);
+ctx.fillText('KI Kantine', 600, 315);
 
 // Save the image
 const buffer = canvas.toBuffer('image/jpeg');

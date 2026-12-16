@@ -2,8 +2,6 @@
 import { defineConfig } from "astro/config";
 import tailwind from "@astrojs/tailwind";
 import mdx from "@astrojs/mdx";
-import sitemap from "@astrojs/sitemap";
-const sitemapConfig = {};
 import icon from "astro-icon";
 import path from "path";
 import rehypePluginImageNativeLazyLoading from 'rehype-plugin-image-native-lazy-loading';
@@ -17,7 +15,7 @@ export default defineConfig({
     rehypePlugins: [rehypePluginImageNativeLazyLoading],
     extendDefaultPlugins: true,
   },
-  integrations: [tailwind(), mdx(), sitemap(sitemapConfig), icon()],
+  integrations: [tailwind(), mdx(), icon()],
   vite: {
     resolve: {
       alias: {

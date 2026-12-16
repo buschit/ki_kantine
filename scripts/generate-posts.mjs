@@ -28,9 +28,10 @@ const BLOG_DIR = path.join(__dirname, '../src/content/blog/de');
 const IMAGES_DIR = path.join(__dirname, '../public/images/episodes');
 const CHANNEL_LOGO_PATH = path.join(__dirname, '../public/images/channel-logo.jpg');
 
-async function getExistingEpisodeNumbers() {
+async function getExistingData() {
   const files = await fsPromises.readdir(BLOG_DIR);
   const episodeNumbers = [];
+  const links = new Set();
 
   for (const file of files) {
     if (file.endsWith('.md')) {
@@ -41,13 +42,16 @@ async function getExistingEpisodeNumbers() {
         if (data.episode !== undefined && data.episode !== null) {
           episodeNumbers.push(Number(data.episode));
         }
+        if (data.link) {
+          links.add(String(data.link).trim());
+        }
       } catch (error) {
-        console.error(`Error reading episode number from ${file}:`, error);
+        console.error(`Error reading metadata from ${file}:`, error);
       }
     }
   }
 
-  return episodeNumbers;
+  return { episodeNumbers, links };
 }
 
 async function downloadImage(url, filename) {
@@ -184,10 +188,9 @@ function convertDurationToSeconds(duration) {
   return 0;
 }
 
-async function generatePost(item, index, feed) {
+async function generatePost(item, episodeNumber) {
   const slug = slugify(item.title);
   const date = formatDate(item.pubDate);
-  const episodeNumber = item.episode || (feed.items.length - index);
   const audioUrl = item.enclosure?.url || '';
   const durationInSeconds = convertDurationToSeconds(item.duration);
   
@@ -251,7 +254,7 @@ async function main() {
     const feed = await parser.parseURL(RSS_URL);
     console.log('Feed image URL:', feed.image?.url);
 
-    const existingEpisodeNumbers = await getExistingEpisodeNumbers();
+    const { episodeNumbers: existingEpisodeNumbers, links: existingLinks } = await getExistingData();
     console.log('Existing episode numbers:', existingEpisodeNumbers);
 
     // Download channel image
@@ -263,20 +266,30 @@ async function main() {
     }
 
     // Sort items by date, newest first
-    const sortedItems = feed.items.sort((a, b) =>
+    const sortedItems = [...feed.items].sort((a, b) =>
       new Date(b.pubDate).getTime() - new Date(a.pubDate).getTime()
     );
 
-    // Filter out existing episodes
+    // Skip items that already exist (by link or episode number)
+    const explicitNumbers = sortedItems
+      .map(item => Number(item.episode))
+      .filter(number => Number.isFinite(number));
+    let nextEpisodeNumber = Math.max(0, ...existingEpisodeNumbers, ...explicitNumbers) + 1;
+
     const newEpisodes = sortedItems.filter(item => {
-      let episodeNumber = item.episode || (feed.items.length - sortedItems.indexOf(item));
-      episodeNumber = Number(episodeNumber);
-      return !existingEpisodeNumbers.includes(episodeNumber);
+      const link = item.link ? String(item.link).trim() : '';
+      if (link && existingLinks.has(link)) return false;
+      const explicitNumber = Number(item.episode);
+      if (Number.isFinite(explicitNumber) && existingEpisodeNumbers.includes(explicitNumber)) return false;
+      return true;
     });
 
     console.log(`Processing ${newEpisodes.length} new episodes...`);
-    for (let i = 0; i < newEpisodes.length; i++) {
-      await generatePost(newEpisodes[i], i, feed);
+    // Process oldest first so episodes without a number get increasing numbers
+    for (const item of newEpisodes.reverse()) {
+      const explicitNumber = Number(item.episode);
+      const episodeNumber = Number.isFinite(explicitNumber) ? explicitNumber : nextEpisodeNumber++;
+      await generatePost(item, episodeNumber);
     }
 
     console.log('Blog posts generated successfully!');

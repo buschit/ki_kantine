@@ -50,7 +50,7 @@ async function translateText(text) {
           messages: [
             {
               role: 'system',
-              content: 'You are a professional translator. Translate the following text from German to English. Do not translate the word "Architektourist". Do not add any explanations or additional text.'
+              content: 'You are a professional translator. Translate the following text from German to English. Do not add any explanations or additional text.'
             },
             {
               role: 'user',
